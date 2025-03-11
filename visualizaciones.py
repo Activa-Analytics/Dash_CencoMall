@@ -335,7 +335,7 @@ def grafico_perfil_zona2(df, marca, titulo="Perfil por Zona"):
     
     return fig
 
-def grafico_perfil_regiones(df, marca, titulo="Perfil por Regiones"):
+def grafico_perfil_regiones(df, marca, titulo="Perfil por Ciudades"):
     """
     Crea un gráfico de barras para la distribución por regiones.
     
@@ -670,7 +670,7 @@ def obtener_tipos_segmentos(df, tipo_periodo=None, periodo_especifico=None, preg
         pregunta: Pregunta opcional para filtrar
         
     Returns:
-        Lista de tipos de segmentos disponibles
+        Lista de tipos de segmentos disponibles con nombres estéticos
     """
     if df is not None and 'TIPO_SEGMENTO' in df.columns:
         # Construir filtro dinámicamente
@@ -689,7 +689,24 @@ def obtener_tipos_segmentos(df, tipo_periodo=None, periodo_especifico=None, preg
             df_filtrado = df_filtrado[df_filtrado['PREGUNTA'].astype(str) == str(pregunta)]
         
         # Convertir valores a string y filtrar None
-        tipos_segmento = [str(tipo) for tipo in df_filtrado['TIPO_SEGMENTO'].dropna().unique()]
+        tipos_segmento_orig = [str(tipo) for tipo in df_filtrado['TIPO_SEGMENTO'].dropna().unique()]
+        
+        # Mapeo de nombres originales a nombres estéticos
+        mapeo_nombres = {
+            'ZONA2': 'ZONA: RM vs Regiones',
+            'ZONA_RM': 'Zona Metropolitana',
+            'ZONA_REGIONES': 'Zonas Ciudades',
+            'Total': 'Total'
+        }
+        
+        # Aplicar el mapeo manteniendo los valores originales en el DataFrame
+        tipos_segmento = []
+        for tipo in tipos_segmento_orig:
+            if tipo in mapeo_nombres:
+                tipos_segmento.append(mapeo_nombres[tipo])
+            else:
+                tipos_segmento.append(tipo)  # Mantener el valor original si no está en el mapeo
+        
         tipos_segmento = sorted(tipos_segmento)
         
         # Priorizar 'Total' si existe
@@ -710,12 +727,25 @@ def obtener_segmentos(df, tipo_periodo=None, periodo_especifico=None, pregunta=N
         tipo_periodo: Tipo de período opcional para filtrar
         periodo_especifico: Período específico opcional para filtrar
         pregunta: Pregunta opcional para filtrar
-        tipo_segmento: Tipo de segmento para filtrar
+        tipo_segmento: Tipo de segmento estético para filtrar
         
     Returns:
         Lista de segmentos disponibles
     """
     if df is not None and 'SEGMENTO' in df.columns:
+        # Mapeo inverso para convertir de nombres estéticos a valores originales
+        mapeo_inverso = {
+            'ZONA: RM vs Regiones': 'ZONA2',
+            'Zona Metropolitana': 'ZONA_RM',
+            'Zonas Ciudades': 'ZONA_REGIONES',
+            'Total': 'Total'
+        }
+        
+        # Convertir el tipo_segmento estético al valor original
+        tipo_segmento_original = tipo_segmento
+        if tipo_segmento in mapeo_inverso:
+            tipo_segmento_original = mapeo_inverso[tipo_segmento]
+        
         # Construir filtro dinámicamente
         df_filtrado = df.copy()
         
@@ -731,9 +761,9 @@ def obtener_segmentos(df, tipo_periodo=None, periodo_especifico=None, pregunta=N
             df_filtrado = df_filtrado.dropna(subset=['PREGUNTA'])
             df_filtrado = df_filtrado[df_filtrado['PREGUNTA'].astype(str) == str(pregunta)]
             
-        if tipo_segmento and 'TIPO_SEGMENTO' in df.columns:
+        if tipo_segmento_original and 'TIPO_SEGMENTO' in df.columns:
             df_filtrado = df_filtrado.dropna(subset=['TIPO_SEGMENTO'])
-            df_filtrado = df_filtrado[df_filtrado['TIPO_SEGMENTO'].astype(str) == str(tipo_segmento)]
+            df_filtrado = df_filtrado[df_filtrado['TIPO_SEGMENTO'].astype(str) == str(tipo_segmento_original)]
         
         # Convertir a string y filtrar None
         segmentos = [str(segmento) for segmento in df_filtrado['SEGMENTO'].dropna().unique()]
@@ -750,7 +780,7 @@ def grafico_por_marcas(df, tipo_periodo=None, periodo_especifico=None, pregunta=
         tipo_periodo: Tipo de período opcional para filtrar
         periodo_especifico: Período específico opcional para filtrar
         pregunta: Pregunta opcional para filtrar
-        tipo_segmento: Tipo de segmento opcional para filtrar
+        tipo_segmento: Tipo de segmento estético opcional para filtrar
         
     Returns:
         Figura de Plotly
@@ -761,6 +791,19 @@ def grafico_por_marcas(df, tipo_periodo=None, periodo_especifico=None, pregunta=
     
     if columnas_faltantes:
         return None  # No podemos crear el gráfico sin estas columnas
+    
+    # Mapeo inverso para convertir de nombres estéticos a valores originales
+    mapeo_inverso = {
+        'ZONA: RM vs Regiones': 'ZONA2',
+        'Zona Metropolitana': 'ZONA_RM',
+        'Zonas Ciudades': 'ZONA_REGIONES',
+        'Total': 'Total'
+    }
+    
+    # Convertir el tipo_segmento estético al valor original
+    tipo_segmento_original = tipo_segmento
+    if tipo_segmento in mapeo_inverso:
+        tipo_segmento_original = mapeo_inverso[tipo_segmento]
     
     # Construir filtro dinámicamente
     df_filtrado = df.copy()
@@ -777,9 +820,9 @@ def grafico_por_marcas(df, tipo_periodo=None, periodo_especifico=None, pregunta=
         df_filtrado = df_filtrado.dropna(subset=['PREGUNTA'])
         df_filtrado = df_filtrado[df_filtrado['PREGUNTA'].astype(str) == str(pregunta)]
         
-    if tipo_segmento and 'TIPO_SEGMENTO' in df.columns:
+    if tipo_segmento_original and 'TIPO_SEGMENTO' in df.columns:
         df_filtrado = df_filtrado.dropna(subset=['TIPO_SEGMENTO'])
-        df_filtrado = df_filtrado[df_filtrado['TIPO_SEGMENTO'].astype(str) == str(tipo_segmento)]
+        df_filtrado = df_filtrado[df_filtrado['TIPO_SEGMENTO'].astype(str) == str(tipo_segmento_original)]
     
     if df_filtrado.empty:
         return None
@@ -934,13 +977,26 @@ def grafico_evolucion_marcas(dfs, tipo_periodo, pregunta, tipo_segmento, segment
         dfs: Lista de DataFrames con datos
         tipo_periodo: Tipo de período para filtrar ('Mensual' o 'Bimensual')
         pregunta: Pregunta para filtrar
-        tipo_segmento: Tipo de segmento para filtrar
+        tipo_segmento: Tipo de segmento estético para filtrar
         segmento: Segmento específico para filtrar
         marcas_seleccionadas: Lista de marcas para incluir en el gráfico
         
     Returns:
         Figura de Plotly con el gráfico de evolución
     """
+    # Mapeo inverso para convertir de nombres estéticos a valores originales
+    mapeo_inverso = {
+        'ZONA: RM vs Regiones': 'ZONA2',
+        'Zona Metropolitana': 'ZONA_RM',
+        'Zonas Ciudades': 'ZONA_REGIONES',
+        'Total': 'Total'
+    }
+    
+    # Convertir el tipo_segmento estético al valor original
+    tipo_segmento_original = tipo_segmento
+    if tipo_segmento in mapeo_inverso:
+        tipo_segmento_original = mapeo_inverso[tipo_segmento]
+    
     # Combinar todos los DataFrames relevantes
     df_combinado = pd.DataFrame()
     
@@ -957,9 +1013,9 @@ def grafico_evolucion_marcas(dfs, tipo_periodo, pregunta, tipo_segmento, segment
                 df_filtrado = df_filtrado[df_filtrado['PREGUNTA'].astype(str) == str(pregunta)]
                 
             # Filtrar por tipo de segmento y segmento
-            if tipo_segmento != 'Total':
+            if tipo_segmento_original != 'Total':
                 if 'TIPO_SEGMENTO' in df_filtrado.columns:
-                    df_filtrado = df_filtrado[df_filtrado['TIPO_SEGMENTO'].astype(str) == str(tipo_segmento)]
+                    df_filtrado = df_filtrado[df_filtrado['TIPO_SEGMENTO'].astype(str) == str(tipo_segmento_original)]
                     
                 if 'SEGMENTO' in df_filtrado.columns:
                     df_filtrado = df_filtrado[df_filtrado['SEGMENTO'].astype(str) == str(segmento)]
@@ -1031,6 +1087,8 @@ def grafico_evolucion_marcas(dfs, tipo_periodo, pregunta, tipo_segmento, segment
     
     # Crear el gráfico
     titulo = f"Evolución de {pregunta}"
+    
+    # Usar el nombre estético del tipo de segmento en el título
     if tipo_segmento != 'Total':
         titulo += f" - {segmento} ({tipo_segmento})"
     
