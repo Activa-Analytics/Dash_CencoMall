@@ -26,8 +26,7 @@ st.set_page_config(
     page_title="Dashboard Cenco Mall",
     page_icon="📊",
     layout="wide",
-    initial_sidebar_state="expanded",
-    theme="dark"
+    initial_sidebar_state="expanded"
 )
 
 # Estilos generales que deben cargarse antes que cualquier elemento
