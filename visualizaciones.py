@@ -853,18 +853,17 @@ def grafico_por_marcas(df, tipo_periodo=None, periodo_especifico=None, pregunta=
         # Si hay un error, usar todas las marcas
         df_top = df_ordenado
     
-    # Obtener el tamaño muestral (N) para cada marca
-    n_values = {}
-    if 'N_MARCA' in df_filtrado.columns:
-        for marca in df_top['MARCA'].unique():
-            n_subset = df_top[df_top['MARCA'] == marca]['N_MARCA'].dropna()
-            if not n_subset.empty:
-                n_values[marca] = n_subset.iloc[0]
+    # Obtener el tamaño muestral (N) del segmento una sola vez
+    n_segmento = None
+    if 'N' in df_filtrado.columns and not df_filtrado.empty:
+        n_segmento = df_filtrado['N'].iloc[0]
+    elif 'N_MARCA' in df_filtrado.columns and not df_filtrado.empty:
+        n_segmento = df_filtrado['N_MARCA'].iloc[0]
     
-    # Agregar anotación sobre el tamaño muestral
+    # Agregar anotación sobre el tamaño muestral del segmento
     n_text = ""
-    if n_values:
-        n_text = "<br>N por marca: " + ", ".join([f"{marca}: {n}" for marca, n in n_values.items()])
+    if n_segmento:
+        n_text = f"<br>N segmento: {n_segmento}"
     
     # Construir título dinámicamente
     titulo = ""
@@ -1053,37 +1052,26 @@ def grafico_evolucion_marcas(dfs, tipo_periodo, pregunta, tipo_segmento, segment
     # Ordenar el DataFrame por período y marca
     df_combinado = df_combinado.sort_values(['MES_MED', 'MARCA'])
     
-    # Obtener el tamaño muestral (N) para cada marca y período
+    # Obtener el tamaño muestral (N) para cada período (no por marca)
     n_values = {}
-    if 'N_MARCA' in df_combinado.columns:
-        for marca in marcas_seleccionadas:
-            marca_data = df_combinado[df_combinado['MARCA'] == marca]
-            for periodo in ultimos_periodos:
-                periodo_data = marca_data[marca_data['MES_MED'] == periodo]
-                if not periodo_data.empty and not periodo_data['N_MARCA'].dropna().empty:
-                    key = f"{marca}-{periodo}"
-                    n_values[key] = periodo_data['N_MARCA'].iloc[0]
+    if 'N' in df_combinado.columns:
+        for periodo in ultimos_periodos:
+            periodo_data = df_combinado[df_combinado['MES_MED'] == periodo]
+            if not periodo_data.empty and not periodo_data['N'].dropna().empty:
+                n_values[periodo] = periodo_data['N'].iloc[0]
+    elif 'N_MARCA' in df_combinado.columns:
+        for periodo in ultimos_periodos:
+            periodo_data = df_combinado[df_combinado['MES_MED'] == periodo]
+            if not periodo_data.empty and not periodo_data['N_MARCA'].dropna().empty:
+                n_values[periodo] = periodo_data['N_MARCA'].iloc[0]
     
-    # Agregar anotación sobre el tamaño muestral
+    # Agregar anotación sobre el tamaño muestral del segmento
     n_text = ""
     if n_values:
-        # Agrupar por marca para hacer la anotación más legible
-        n_por_marca = {}
-        for key, value in n_values.items():
-            marca, _ = key.split('-', 1)
-            if marca not in n_por_marca:
-                n_por_marca[marca] = {}
-            n_por_marca[marca][key] = value
-        
-        n_lines = []
-        for marca, values in n_por_marca.items():
-            # Tomar el último N disponible para cada marca
-            last_n = list(values.values())[-1] if values else None
-            if last_n:
-                n_lines.append(f"{marca}: N={last_n}")
-        
-        if n_lines:
-            n_text = "<br>" + " | ".join(n_lines)
+        # Tomar solo el N del último período disponible para simplificar
+        ultimo_periodo = ultimos_periodos[-1] if ultimos_periodos else None
+        if ultimo_periodo and ultimo_periodo in n_values:
+            n_text = f"<br>N segmento: {n_values[ultimo_periodo]} (último período)"
     
     # Crear el gráfico
     titulo = f"Evolución de {pregunta}"
