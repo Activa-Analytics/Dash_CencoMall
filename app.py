@@ -53,7 +53,7 @@ def login_page():
         
         # ELIMINAMOS LA CARGA DEL LOGO AQUÍ
         
-        st.markdown("<h2 style='text-align: center; color: white;'>Dashboard s</h2>", unsafe_allow_html=True)
+        st.markdown("<h2 style='text-align: center; color: white;'>Dashboard Cenco Malls</h2>", unsafe_allow_html=True)
         st.markdown("<p style='text-align: center; color: #e0e1dd;'>Ingrese sus credenciales para acceder</p>", unsafe_allow_html=True)
         
         # Campos de ingreso de datos
