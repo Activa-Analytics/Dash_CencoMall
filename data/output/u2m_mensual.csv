@@ -1,4 +1,4 @@
-﻿PREGUNTA,MES_MED,SEGMENTO,TIPO_SEGMENTO,MARCA,FREC_PONDERADO,N_MARCA,TIPO_MES
+﻿PREGUNTA,MES_MED,SEGMENTO,TIPO_SEGMENTO,MARCA,FREC_PONDERADO,N,TIPO_MES
 U2M,Feb,RM ORIENTE,ZONA_RM,Cenco Mall,52.8,151,Mensual
 U2M,Feb,RM ORIENTE,ZONA_RM,Mallplaza,39.3,151,Mensual
 U2M,Feb,RM ORIENTE,ZONA_RM,Mall Arauco,40.9,151,Mensual
@@ -41,12 +41,12 @@ U2M,Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,15.6,61,Mensual
 U2M,Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,2.7,61,Mensual
 U2M,Feb,Antofagasta,ZONA_REGIONES,Mall Open,0.8,61,Mensual
 U2M,Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,15.7,61,Mensual
-U2M,Feb,Rancagua/Machalí,ZONA_REGIONES,Cenco Mall,39.8,61,Mensual
-U2M,Feb,Rancagua/Machalí,ZONA_REGIONES,Mallplaza,47.7,61,Mensual
-U2M,Feb,Rancagua/Machalí,ZONA_REGIONES,Mall Arauco,7.9,61,Mensual
-U2M,Feb,Rancagua/Machalí,ZONA_REGIONES,Mall Vivo,28.4,61,Mensual
-U2M,Feb,Rancagua/Machalí,ZONA_REGIONES,Mall Open,69.6,61,Mensual
-U2M,Feb,Rancagua/Machalí,ZONA_REGIONES,Mall Paseo,12.3,61,Mensual
+U2M,Feb,Rancagua,ZONA_REGIONES,Cenco Mall,39.8,61,Mensual
+U2M,Feb,Rancagua,ZONA_REGIONES,Mallplaza,47.7,61,Mensual
+U2M,Feb,Rancagua,ZONA_REGIONES,Mall Arauco,7.9,61,Mensual
+U2M,Feb,Rancagua,ZONA_REGIONES,Mall Vivo,28.4,61,Mensual
+U2M,Feb,Rancagua,ZONA_REGIONES,Mall Open,69.6,61,Mensual
+U2M,Feb,Rancagua,ZONA_REGIONES,Mall Paseo,12.3,61,Mensual
 U2M,Feb,Temuco,ZONA_REGIONES,Cenco Mall,76.6,60,Mensual
 U2M,Feb,Temuco,ZONA_REGIONES,Mallplaza,10.7,60,Mensual
 U2M,Feb,Temuco,ZONA_REGIONES,Mall Arauco,11.9,60,Mensual

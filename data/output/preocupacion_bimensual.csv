@@ -1,1 +1,331 @@
-﻿DIMENSION,TIPO_MES
+﻿PREGUNTA,MES_MED,SEGMENTO,TIPO_SEGMENTO,MARCA,FREC_PONDERADO,N,DIMENSION,TIPO_MES
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Cenco Mall,21.3,151,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mallplaza,24.6,151,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Arauco,19.2,151,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Vivo,9.4,151,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Open,9.8,151,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Paseo,8.9,151,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Cenco Mall,41.2,150,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,48.6,150,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,27.7,150,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,30.6,150,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,16.2,150,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,21.5,150,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Mall,37.0,150,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,46.1,150,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,38.0,150,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,21.0,150,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,14.6,150,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,17.4,150,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Cenco Mall,34.3,451,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mallplaza,41.2,451,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Arauco,29.0,451,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Vivo,21.5,451,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Open,13.9,451,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Paseo,16.6,451,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Cenco Mall,40.7,302,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mallplaza,37.5,302,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Arauco,21.1,302,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Vivo,16.9,302,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Open,18.6,302,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Paseo,20.5,302,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Mall,29.0,60,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,28.1,60,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,40.8,60,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,11.6,60,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,16.1,60,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,31.0,60,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Cenco Mall,22.9,61,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mallplaza,73.0,61,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,22.0,61,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,11.2,61,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Open,8.9,61,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,23.4,61,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Cenco Mall,35.9,61,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mallplaza,39.3,61,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Arauco,16.8,61,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Vivo,20.0,61,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Open,56.7,61,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Paseo,22.5,61,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Cenco Mall,55.5,60,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mallplaza,16.6,60,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Arauco,11.3,60,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Vivo,37.7,60,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Open,5.8,60,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Paseo,10.5,60,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Cenco Mall,63.3,60,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mallplaza,25.9,60,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Arauco,15.1,60,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Vivo,4.1,60,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Open,3.1,60,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Paseo,14.6,60,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Total,Total,Cenco Mall,36.7,753,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Total,Total,Mallplaza,39.9,753,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Arauco,26.1,753,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Vivo,19.8,753,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Open,15.7,753,Preocupación social,Bimensual
+Es diverso e inclusivo (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Paseo,18.1,753,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Cenco Mall,14.2,151,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mallplaza,17.4,151,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Arauco,12.4,151,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Vivo,6.0,151,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Open,7.9,151,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Paseo,4.1,151,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Cenco Mall,32.4,150,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,38.2,150,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,18.3,150,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,17.1,150,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,12.8,150,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,15.0,150,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Mall,20.4,150,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,23.2,150,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,23.4,150,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,11.7,150,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,7.1,150,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,6.1,150,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Cenco Mall,23.2,451,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mallplaza,27.3,451,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Arauco,18.5,451,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Vivo,12.2,451,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Open,9.5,451,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Paseo,8.9,451,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Cenco Mall,26.5,302,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mallplaza,27.3,302,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Arauco,22.0,302,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Vivo,12.7,302,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Open,13.3,302,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Paseo,15.2,302,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Mall,18.8,60,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,23.8,60,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,43.2,60,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,11.8,60,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,8.2,60,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,24.1,60,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Cenco Mall,18.7,61,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mallplaza,52.7,61,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,23.5,61,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,16.1,61,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Open,12.3,61,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,16.7,61,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Cenco Mall,21.1,61,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mallplaza,26.8,61,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Arauco,19.3,61,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Vivo,10.6,61,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Open,33.9,61,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Paseo,15.2,61,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Cenco Mall,33.7,60,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mallplaza,12.6,60,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Arauco,7.6,60,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Vivo,19.2,60,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Open,4.7,60,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Paseo,8.2,60,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Cenco Mall,42.0,60,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mallplaza,17.4,60,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Arauco,16.5,60,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Vivo,5.6,60,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Open,5.7,60,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Paseo,11.7,60,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Total,Total,Cenco Mall,24.5,753,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Total,Total,Mallplaza,27.3,753,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Arauco,19.8,753,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Vivo,12.4,753,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Open,10.9,753,Preocupación social,Bimensual
+Es responsable con conciencia social (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Paseo,11.3,753,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Cenco Mall,16.4,151,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mallplaza,17.7,151,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Arauco,12.2,151,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Vivo,9.8,151,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Open,8.5,151,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Paseo,4.8,151,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Cenco Mall,31.6,150,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,37.3,150,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,17.1,150,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,16.1,150,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,13.5,150,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,20.7,150,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Mall,21.0,150,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,22.3,150,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,23.2,150,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,6.8,150,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,6.5,150,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,8.3,150,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Cenco Mall,23.7,451,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mallplaza,26.7,451,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Arauco,17.9,451,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Vivo,11.1,451,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Open,9.7,451,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Paseo,12.0,451,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Cenco Mall,27.9,302,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mallplaza,27.2,302,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Arauco,20.1,302,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Vivo,11.6,302,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Open,10.7,302,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Paseo,14.0,302,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Mall,21.6,60,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,25.3,60,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,40.1,60,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,8.3,60,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,4.5,60,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,19.1,60,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Cenco Mall,17.0,61,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mallplaza,57.4,61,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,20.5,61,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,12.5,61,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Open,16.2,61,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,19.6,61,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Cenco Mall,19.6,61,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mallplaza,25.3,61,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Arauco,16.6,61,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Vivo,9.9,61,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Open,26.3,61,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Paseo,16.7,61,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Cenco Mall,39.7,60,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mallplaza,11.3,60,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Arauco,6.6,60,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Vivo,26.0,60,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Open,2.8,60,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Paseo,1.0,60,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Cenco Mall,44.1,60,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mallplaza,13.1,60,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Arauco,16.9,60,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Vivo,1.0,60,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Open,1.6,60,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Paseo,12.9,60,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Total,Total,Cenco Mall,25.3,753,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Total,Total,Mallplaza,26.9,753,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Arauco,18.7,753,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Vivo,11.3,753,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Open,10.1,753,Preocupación social,Bimensual
+Se preocupa por el medio ambiente (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Paseo,12.8,753,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Cenco Mall,17.9,151,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mallplaza,23.8,151,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Arauco,19.5,151,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Vivo,11.7,151,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Open,11.3,151,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Paseo,11.8,151,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Cenco Mall,28.2,150,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,33.8,150,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,16.2,150,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,13.8,150,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,14.4,150,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,17.3,150,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Mall,19.8,150,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,26.2,150,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,25.4,150,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,10.2,150,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,6.1,150,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,8.1,150,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Cenco Mall,22.5,451,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mallplaza,28.4,451,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Arauco,20.3,451,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Vivo,12.0,451,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Open,10.7,451,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Paseo,12.5,451,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Cenco Mall,25.1,302,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mallplaza,25.5,302,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Arauco,18.7,302,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Vivo,15.6,302,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Open,11.3,302,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Paseo,16.0,302,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Mall,16.4,60,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,13.3,60,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,38.7,60,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,6.5,60,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,1.8,60,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,23.0,60,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Cenco Mall,18.0,61,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mallplaza,62.3,61,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,23.6,61,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,17.5,61,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Open,8.9,61,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,24.5,61,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Cenco Mall,19.0,61,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mallplaza,20.5,61,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Arauco,12.0,61,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Vivo,17.8,61,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Open,32.7,61,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Paseo,9.4,61,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Cenco Mall,30.1,60,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mallplaza,11.2,60,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Arauco,4.5,60,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Vivo,29.9,60,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Open,4.9,60,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Paseo,6.1,60,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Cenco Mall,43.8,60,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mallplaza,16.1,60,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Arauco,14.6,60,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Vivo,5.5,60,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Open,6.6,60,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Paseo,16.5,60,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Total,Total,Cenco Mall,23.5,753,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Total,Total,Mallplaza,27.4,753,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Arauco,19.7,753,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Vivo,13.3,753,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Open,10.9,753,Preocupación social,Bimensual
+Preocupado por la comunidad (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Paseo,13.8,753,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Cenco Mall,17.2,151,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mallplaza,17.9,151,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Arauco,6.5,151,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Vivo,8.5,151,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Open,9.6,151,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Paseo,1.0,151,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Cenco Mall,31.2,150,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,38.8,150,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,18.0,150,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,15.6,150,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,16.4,150,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,13.9,150,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Mall,22.1,150,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,26.4,150,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,27.7,150,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,13.3,150,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,8.1,150,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,5.5,150,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Cenco Mall,24.2,451,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mallplaza,28.8,451,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Arauco,18.3,451,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Vivo,12.9,451,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Open,11.6,451,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,RM,ZONA2,Mall Paseo,7.4,451,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Cenco Mall,26.8,302,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mallplaza,26.0,302,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Arauco,18.7,302,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Vivo,10.7,302,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Open,8.3,302,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Regiones,ZONA2,Mall Paseo,11.2,302,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Mall,24.3,60,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,16.4,60,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,38.3,60,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,7.3,60,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,2.9,60,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,18.7,60,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Cenco Mall,22.7,61,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mallplaza,58.2,61,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,24.2,61,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,11.2,61,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Open,7.3,61,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,13.1,61,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Cenco Mall,18.6,61,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mallplaza,17.6,61,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Arauco,5.8,61,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Vivo,5.3,61,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Open,20.5,61,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Paseo,9.5,61,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Cenco Mall,31.4,60,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mallplaza,13.5,60,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Arauco,9.0,60,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Vivo,27.7,60,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Open,5.4,60,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Temuco,ZONA_REGIONES,Mall Paseo,8.2,60,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Cenco Mall,38.5,60,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mallplaza,20.8,60,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Arauco,16.7,60,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Vivo,2.0,60,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Open,4.2,60,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Osorno,ZONA_REGIONES,Mall Paseo,6.0,60,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Total,Total,Cenco Mall,25.2,753,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Total,Total,Mallplaza,27.7,753,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Arauco,18.4,753,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Vivo,12.1,753,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Open,10.4,753,Preocupación social,Bimensual
+Es sustentable (Dimensión preocupación social),Ene/Feb,Total,Total,Mall Paseo,8.8,753,Preocupación social,Bimensual

@@ -71,7 +71,7 @@ def login_page():
             # Puedes cambiar estas credenciales o agregar más según necesites
             users = {
                 "admin": make_hash("admin123"),
-                "usuario": make_hash("usuario123")
+                "user_cenco": make_hash("TrackingCenco_Activa")
             }
             
             if username in users and check_password(password, users[username]):
@@ -620,7 +620,7 @@ else:
                     if tipo_segmento_seleccionado:
                         descripcion += f", segmentada por {tipo_segmento_seleccionado}"
                     
-                    descripcion += ". Los datos se muestran como porcentajes ponderados."
+                    descripcion += ". Los datos se muestran como frecuencias ponderadas."
                     
                     st.markdown(descripcion)
                     

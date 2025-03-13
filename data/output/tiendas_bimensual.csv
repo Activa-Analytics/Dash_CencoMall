@@ -1,1 +1,67 @@
-﻿DIMENSION,TIPO_MES
+﻿PREGUNTA,MES_MED,SEGMENTO,TIPO_SEGMENTO,MARCA,FREC_PONDERADO,N,DIMENSION,TIPO_MES
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM ORIENTE,ZONA_RM,Cenco Mall,30.5,151,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM ORIENTE,ZONA_RM,Mallplaza,27.7,151,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Arauco,35.6,151,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Vivo,21.8,151,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Open,19.0,151,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Paseo,17.1,151,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Cenco Mall,50.4,150,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,55.3,150,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,30.6,150,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,30.1,150,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,19.4,150,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,22.7,150,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Mall,39.7,150,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,48.6,150,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,45.3,150,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,19.2,150,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,12.8,150,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,12.6,150,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM,ZONA2,Cenco Mall,41.2,451,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM,ZONA2,Mallplaza,45.5,451,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM,ZONA2,Mall Arauco,37.2,451,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM,ZONA2,Mall Vivo,24.0,451,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM,ZONA2,Mall Open,17.0,451,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,RM,ZONA2,Mall Paseo,17.6,451,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Regiones,ZONA2,Cenco Mall,42.4,302,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Regiones,ZONA2,Mallplaza,36.6,302,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Regiones,ZONA2,Mall Arauco,27.5,302,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Regiones,ZONA2,Mall Vivo,21.4,302,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Regiones,ZONA2,Mall Open,18.3,302,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Regiones,ZONA2,Mall Paseo,23.6,302,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Mall,32.1,60,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,33.2,60,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,47.0,60,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,8.2,60,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,9.0,60,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,30.2,60,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Antofagasta,ZONA_REGIONES,Cenco Mall,21.3,61,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Antofagasta,ZONA_REGIONES,Mallplaza,67.0,61,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,26.5,61,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,12.6,61,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Open,8.1,61,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,27.3,61,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Rancagua,ZONA_REGIONES,Cenco Mall,35.5,61,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Rancagua,ZONA_REGIONES,Mallplaza,38.1,61,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Arauco,21.1,61,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Vivo,29.4,61,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Open,59.7,61,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Paseo,28.5,61,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Temuco,ZONA_REGIONES,Cenco Mall,64.0,60,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Temuco,ZONA_REGIONES,Mallplaza,17.0,60,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Temuco,ZONA_REGIONES,Mall Arauco,22.4,60,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Temuco,ZONA_REGIONES,Mall Vivo,52.4,60,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Temuco,ZONA_REGIONES,Mall Open,9.1,60,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Temuco,ZONA_REGIONES,Mall Paseo,17.9,60,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Osorno,ZONA_REGIONES,Cenco Mall,62.5,60,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Osorno,ZONA_REGIONES,Mallplaza,23.6,60,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Osorno,ZONA_REGIONES,Mall Arauco,21.1,60,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Osorno,ZONA_REGIONES,Mall Vivo,4.3,60,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Osorno,ZONA_REGIONES,Mall Open,3.0,60,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Osorno,ZONA_REGIONES,Mall Paseo,13.0,60,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Total,Total,Cenco Mall,41.7,753,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Total,Total,Mallplaza,42.2,753,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Total,Total,Mall Arauco,33.6,753,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Total,Total,Mall Vivo,23.0,753,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Total,Total,Mall Open,17.5,753,Tiendas y Servicios,Bimensual
+Se encuentra impecable (Dimensión tiendas y servicios),Ene/Feb,Total,Total,Mall Paseo,19.9,753,Tiendas y Servicios,Bimensual

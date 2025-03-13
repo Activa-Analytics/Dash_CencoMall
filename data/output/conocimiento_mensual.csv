@@ -1,4 +1,4 @@
-﻿PREGUNTA,MES_MED,SEGMENTO,TIPO_SEGMENTO,MARCA,FREC_PONDERADO,N_MARCA,TIPO_MES
+﻿PREGUNTA,MES_MED,SEGMENTO,TIPO_SEGMENTO,MARCA,FREC_PONDERADO,N,TIPO_MES
 Conocimiento,Feb,RM ORIENTE,ZONA_RM,Cenco Mall,69.9,151,Mensual
 Conocimiento,Feb,RM ORIENTE,ZONA_RM,Mallplaza,69.9,151,Mensual
 Conocimiento,Feb,RM ORIENTE,ZONA_RM,Mall Arauco,63.0,151,Mensual
@@ -41,12 +41,12 @@ Conocimiento,Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,39.7,61,Mensual
 Conocimiento,Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,17.2,61,Mensual
 Conocimiento,Feb,Antofagasta,ZONA_REGIONES,Mall Open,9.2,61,Mensual
 Conocimiento,Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,31.4,61,Mensual
-Conocimiento,Feb,Rancagua/Machalí,ZONA_REGIONES,Cenco Mall,45.0,61,Mensual
-Conocimiento,Feb,Rancagua/Machalí,ZONA_REGIONES,Mallplaza,73.2,61,Mensual
-Conocimiento,Feb,Rancagua/Machalí,ZONA_REGIONES,Mall Arauco,40.9,61,Mensual
-Conocimiento,Feb,Rancagua/Machalí,ZONA_REGIONES,Mall Vivo,54.5,61,Mensual
-Conocimiento,Feb,Rancagua/Machalí,ZONA_REGIONES,Mall Open,92.2,61,Mensual
-Conocimiento,Feb,Rancagua/Machalí,ZONA_REGIONES,Mall Paseo,36.3,61,Mensual
+Conocimiento,Feb,Rancagua,ZONA_REGIONES,Cenco Mall,45.0,61,Mensual
+Conocimiento,Feb,Rancagua,ZONA_REGIONES,Mallplaza,73.2,61,Mensual
+Conocimiento,Feb,Rancagua,ZONA_REGIONES,Mall Arauco,40.9,61,Mensual
+Conocimiento,Feb,Rancagua,ZONA_REGIONES,Mall Vivo,54.5,61,Mensual
+Conocimiento,Feb,Rancagua,ZONA_REGIONES,Mall Open,92.2,61,Mensual
+Conocimiento,Feb,Rancagua,ZONA_REGIONES,Mall Paseo,36.3,61,Mensual
 Conocimiento,Feb,Temuco,ZONA_REGIONES,Cenco Mall,79.6,60,Mensual
 Conocimiento,Feb,Temuco,ZONA_REGIONES,Mallplaza,41.7,60,Mensual
 Conocimiento,Feb,Temuco,ZONA_REGIONES,Mall Arauco,38.0,60,Mensual
