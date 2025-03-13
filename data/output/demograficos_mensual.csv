@@ -1,22 +1,22 @@
 ﻿PREGUNTA,PERIODO,MARCA,VARIABLE,SEGMENTO,PORCENTAJE,N_SEGMENTO,N_MARCA,TIPO_MES
-Habitualidad,Feb,Cenco Mall,SEXO,Hombre,46.1,122,400,Mensual
-Habitualidad,Feb,Cenco Mall,SEXO,Mujer,53.9,278,400,Mensual
-Habitualidad,Feb,Cenco Mall,RANGOEDAD,18-34 años,34.0,123,400,Mensual
-Habitualidad,Feb,Cenco Mall,RANGOEDAD,35-49 años,33.2,158,400,Mensual
-Habitualidad,Feb,Cenco Mall,RANGOEDAD,50-65 años,32.8,119,400,Mensual
-Habitualidad,Feb,Cenco Mall,ZONA_RM,RM ORIENTE,29.8,89,400,Mensual
-Habitualidad,Feb,Cenco Mall,ZONA_RM,RM SUR ORIENTE,38.4,78,400,Mensual
-Habitualidad,Feb,Cenco Mall,ZONA_RM,RM CENTRO PONIENTE,31.8,70,400,Mensual
-Habitualidad,Feb,Cenco Mall,ZONA2,RM,62.4,237,400,Mensual
-Habitualidad,Feb,Cenco Mall,ZONA2,Regiones,37.6,163,400,Mensual
-Habitualidad,Feb,Cenco Mall,ZONA_REGIONES,Gran Valparaíso,13.5,23,400,Mensual
-Habitualidad,Feb,Cenco Mall,ZONA_REGIONES,Antofagasta,10.9,18,400,Mensual
-Habitualidad,Feb,Cenco Mall,ZONA_REGIONES,Rancagua,17.0,26,400,Mensual
-Habitualidad,Feb,Cenco Mall,ZONA_REGIONES,Temuco,30.2,50,400,Mensual
-Habitualidad,Feb,Cenco Mall,ZONA_REGIONES,Osorno,28.4,46,400,Mensual
-Habitualidad,Feb,Cenco Mall,NSEXESOMAR_COD,C1,28.1,173,400,Mensual
-Habitualidad,Feb,Cenco Mall,NSEXESOMAR_COD,C2,40.0,155,400,Mensual
-Habitualidad,Feb,Cenco Mall,NSEXESOMAR_COD,C3,31.9,72,400,Mensual
+Habitualidad,Feb,Cenco Malls,SEXO,Hombre,46.1,122,400,Mensual
+Habitualidad,Feb,Cenco Malls,SEXO,Mujer,53.9,278,400,Mensual
+Habitualidad,Feb,Cenco Malls,RANGOEDAD,18-34 años,34.0,123,400,Mensual
+Habitualidad,Feb,Cenco Malls,RANGOEDAD,35-49 años,33.2,158,400,Mensual
+Habitualidad,Feb,Cenco Malls,RANGOEDAD,50-65 años,32.8,119,400,Mensual
+Habitualidad,Feb,Cenco Malls,ZONA_RM,RM ORIENTE,29.8,89,400,Mensual
+Habitualidad,Feb,Cenco Malls,ZONA_RM,RM SUR ORIENTE,38.4,78,400,Mensual
+Habitualidad,Feb,Cenco Malls,ZONA_RM,RM CENTRO PONIENTE,31.8,70,400,Mensual
+Habitualidad,Feb,Cenco Malls,ZONA2,RM,62.4,237,400,Mensual
+Habitualidad,Feb,Cenco Malls,ZONA2,Regiones,37.6,163,400,Mensual
+Habitualidad,Feb,Cenco Malls,ZONA_REGIONES,Gran Valparaíso,13.5,23,400,Mensual
+Habitualidad,Feb,Cenco Malls,ZONA_REGIONES,Antofagasta,10.9,18,400,Mensual
+Habitualidad,Feb,Cenco Malls,ZONA_REGIONES,Rancagua,17.0,26,400,Mensual
+Habitualidad,Feb,Cenco Malls,ZONA_REGIONES,Temuco,30.2,50,400,Mensual
+Habitualidad,Feb,Cenco Malls,ZONA_REGIONES,Osorno,28.4,46,400,Mensual
+Habitualidad,Feb,Cenco Malls,NSEXESOMAR_COD,C1,28.1,173,400,Mensual
+Habitualidad,Feb,Cenco Malls,NSEXESOMAR_COD,C2,40.0,155,400,Mensual
+Habitualidad,Feb,Cenco Malls,NSEXESOMAR_COD,C3,31.9,72,400,Mensual
 Habitualidad,Feb,Mallplaza,SEXO,Hombre,54.2,135,361,Mensual
 Habitualidad,Feb,Mallplaza,SEXO,Mujer,45.8,226,361,Mensual
 Habitualidad,Feb,Mallplaza,RANGOEDAD,18-34 años,39.1,117,361,Mensual

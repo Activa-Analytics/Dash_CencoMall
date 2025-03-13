@@ -53,7 +53,7 @@ def login_page():
         
         # ELIMINAMOS LA CARGA DEL LOGO AQUÍ
         
-        st.markdown("<h2 style='text-align: center; color: white;'>Dashboard Cenco Mall</h2>", unsafe_allow_html=True)
+        st.markdown("<h2 style='text-align: center; color: white;'>Dashboard s</h2>", unsafe_allow_html=True)
         st.markdown("<p style='text-align: center; color: #e0e1dd;'>Ingrese sus credenciales para acceder</p>", unsafe_allow_html=True)
         
         # Campos de ingreso de datos
@@ -85,7 +85,7 @@ def login_page():
         st.markdown("<p style='text-align: center; color: #e0e1dd; font-size: 0.8em;'>Dashboard desarrollado por Activa Research</p>", unsafe_allow_html=True)
 # Configuración de la página
 st.set_page_config(
-    page_title="Dashboard Cenco Mall",
+    page_title="Dashboard Cenco Malls",
     page_icon="📊",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -243,7 +243,7 @@ if not st.session_state["authenticated"]:
     login_page()
 else:
     # Título principal del dashboard (solo visible después de iniciar sesión)
-    st.markdown("<h1 style='text-align: center;'>Dashboard Cenco Mall</h1>", unsafe_allow_html=True)
+    st.markdown("<h1 style='text-align: center;'>Dashboard Cenco Malls</h1>", unsafe_allow_html=True)
     #st.markdown("Lorem ipsum dolor sit amet, consectetur adipiscing elit.")
 
     # Función para cargar datos
@@ -462,12 +462,12 @@ else:
                     marca_seleccionada = st.selectbox(
                         "Seleccione una marca:",
                         options=marcas_disponibles,
-                        index=marcas_disponibles.index("Cenco Mall") if "Cenco Mall" in marcas_disponibles else 0,
+                        index=marcas_disponibles.index("Cenco Malls") if "Cenco Malls" in marcas_disponibles else 0,
                         key="selector_marca_perfil"
                     )
                 except Exception as e:
                     st.error(f"Error al cargar las marcas: {e}")
-                    marca_seleccionada = "Cenco Mall"
+                    marca_seleccionada = "Cenco Malls"
         
         # Descripción
         st.markdown("""
@@ -713,8 +713,8 @@ else:
                         
                         # Preseleccionar Cenco Mall y Mallplaza si están disponibles
                         marcas_default = []
-                        if "Cenco Mall" in todas_marcas:
-                            marcas_default.append("Cenco Mall")
+                        if "Cenco Malls" in todas_marcas:
+                            marcas_default.append("Cenco Malls")
                         if "Mallplaza" in todas_marcas:
                             marcas_default.append("Mallplaza")
                         
@@ -930,8 +930,8 @@ else:
                             
                             # Preseleccionar Cenco Mall y Mallplaza si están disponibles
                             marcas_default_netos = []
-                            if "Cenco Mall" in todas_marcas_netos:
-                                marcas_default_netos.append("Cenco Mall")
+                            if "Cenco Malls" in todas_marcas_netos:
+                                marcas_default_netos.append("Cenco Malls")
                             if "Mallplaza" in todas_marcas_netos:
                                 marcas_default_netos.append("Mallplaza")
                             
@@ -965,7 +965,7 @@ else:
 st.sidebar.markdown("---")
 st.sidebar.info(
     """
-    **Dashboard Cenco Mall**
+    **Dashboard Cenco Malls**
     
     Desarrollado por Activa Research
     """

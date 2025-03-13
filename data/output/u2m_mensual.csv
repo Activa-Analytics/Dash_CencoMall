@@ -1,65 +1,65 @@
 ﻿PREGUNTA,MES_MED,SEGMENTO,TIPO_SEGMENTO,MARCA,FREC_PONDERADO,N,TIPO_MES
-U2M,Feb,RM ORIENTE,ZONA_RM,Cenco Mall,52.8,151,Mensual
+U2M,Feb,RM ORIENTE,ZONA_RM,Cenco Malls,52.8,151,Mensual
 U2M,Feb,RM ORIENTE,ZONA_RM,Mallplaza,39.3,151,Mensual
 U2M,Feb,RM ORIENTE,ZONA_RM,Mall Arauco,40.9,151,Mensual
 U2M,Feb,RM ORIENTE,ZONA_RM,Mall Vivo,26.7,151,Mensual
 U2M,Feb,RM ORIENTE,ZONA_RM,Mall Open,15.2,151,Mensual
 U2M,Feb,RM ORIENTE,ZONA_RM,Mall Paseo,16.4,151,Mensual
-U2M,Feb,RM SUR ORIENTE,ZONA_RM,Cenco Mall,49.0,150,Mensual
+U2M,Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,49.0,150,Mensual
 U2M,Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,80.1,150,Mensual
 U2M,Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,18.3,150,Mensual
 U2M,Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,14.8,150,Mensual
 U2M,Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,4.0,150,Mensual
 U2M,Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,8.9,150,Mensual
-U2M,Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Mall,43.5,150,Mensual
+U2M,Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,43.5,150,Mensual
 U2M,Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,41.6,150,Mensual
 U2M,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,51.4,150,Mensual
 U2M,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,25.5,150,Mensual
 U2M,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,4.7,150,Mensual
 U2M,Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,8.0,150,Mensual
-U2M,Feb,RM,ZONA2,Cenco Mall,48.1,451,Mensual
+U2M,Feb,RM,ZONA2,Cenco Malls,48.1,451,Mensual
 U2M,Feb,RM,ZONA2,Mallplaza,55.5,451,Mensual
 U2M,Feb,RM,ZONA2,Mall Arauco,36.1,451,Mensual
 U2M,Feb,RM,ZONA2,Mall Vivo,21.8,451,Mensual
 U2M,Feb,RM,ZONA2,Mall Open,7.3,451,Mensual
 U2M,Feb,RM,ZONA2,Mall Paseo,10.6,451,Mensual
-U2M,Feb,Regiones,ZONA2,Cenco Mall,49.1,302,Mensual
+U2M,Feb,Regiones,ZONA2,Cenco Malls,49.1,302,Mensual
 U2M,Feb,Regiones,ZONA2,Mallplaza,39.7,302,Mensual
 U2M,Feb,Regiones,ZONA2,Mall Arauco,18.8,302,Mensual
 U2M,Feb,Regiones,ZONA2,Mall Vivo,17.0,302,Mensual
 U2M,Feb,Regiones,ZONA2,Mall Open,16.4,302,Mensual
 U2M,Feb,Regiones,ZONA2,Mall Paseo,17.0,302,Mensual
-U2M,Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Mall,34.6,60,Mensual
+U2M,Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,34.6,60,Mensual
 U2M,Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,17.4,60,Mensual
 U2M,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,51.9,60,Mensual
 U2M,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,0.9,60,Mensual
 U2M,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,5.2,60,Mensual
 U2M,Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,33.1,60,Mensual
-U2M,Feb,Antofagasta,ZONA_REGIONES,Cenco Mall,24.7,61,Mensual
+U2M,Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,24.7,61,Mensual
 U2M,Feb,Antofagasta,ZONA_REGIONES,Mallplaza,95.4,61,Mensual
 U2M,Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,15.6,61,Mensual
 U2M,Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,2.7,61,Mensual
 U2M,Feb,Antofagasta,ZONA_REGIONES,Mall Open,0.8,61,Mensual
 U2M,Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,15.7,61,Mensual
-U2M,Feb,Rancagua,ZONA_REGIONES,Cenco Mall,39.8,61,Mensual
+U2M,Feb,Rancagua,ZONA_REGIONES,Cenco Malls,39.8,61,Mensual
 U2M,Feb,Rancagua,ZONA_REGIONES,Mallplaza,47.7,61,Mensual
 U2M,Feb,Rancagua,ZONA_REGIONES,Mall Arauco,7.9,61,Mensual
 U2M,Feb,Rancagua,ZONA_REGIONES,Mall Vivo,28.4,61,Mensual
 U2M,Feb,Rancagua,ZONA_REGIONES,Mall Open,69.6,61,Mensual
 U2M,Feb,Rancagua,ZONA_REGIONES,Mall Paseo,12.3,61,Mensual
-U2M,Feb,Temuco,ZONA_REGIONES,Cenco Mall,76.6,60,Mensual
+U2M,Feb,Temuco,ZONA_REGIONES,Cenco Malls,76.6,60,Mensual
 U2M,Feb,Temuco,ZONA_REGIONES,Mallplaza,10.7,60,Mensual
 U2M,Feb,Temuco,ZONA_REGIONES,Mall Arauco,11.9,60,Mensual
 U2M,Feb,Temuco,ZONA_REGIONES,Mall Vivo,52.0,60,Mensual
 U2M,Feb,Temuco,ZONA_REGIONES,Mall Open,2.8,60,Mensual
 U2M,Feb,Temuco,ZONA_REGIONES,Mall Paseo,10.4,60,Mensual
-U2M,Feb,Osorno,ZONA_REGIONES,Cenco Mall,74.0,60,Mensual
+U2M,Feb,Osorno,ZONA_REGIONES,Cenco Malls,74.0,60,Mensual
 U2M,Feb,Osorno,ZONA_REGIONES,Mallplaza,19.5,60,Mensual
 U2M,Feb,Osorno,ZONA_REGIONES,Mall Arauco,7.9,60,Mensual
 U2M,Feb,Osorno,ZONA_REGIONES,Mall Vivo,1.3,60,Mensual
 U2M,Feb,Osorno,ZONA_REGIONES,Mall Open,0.6,60,Mensual
 U2M,Feb,Osorno,ZONA_REGIONES,Mall Paseo,14.0,60,Mensual
-U2M,Feb,Total,Total,Cenco Mall,48.5,753,Mensual
+U2M,Feb,Total,Total,Cenco Malls,48.5,753,Mensual
 U2M,Feb,Total,Total,Mallplaza,49.6,753,Mensual
 U2M,Feb,Total,Total,Mall Arauco,29.7,753,Mensual
 U2M,Feb,Total,Total,Mall Vivo,20.0,753,Mensual

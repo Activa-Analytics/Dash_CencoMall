@@ -406,7 +406,7 @@ def grafico_perfil_regiones(df, marca, titulo="Perfil por Ciudades"):
     
     return fig
 
-def mostrar_perfil_demografico_completo(df, marca="Cenco Mall", tipo_periodo="Mensual", periodo_especifico=None):
+def mostrar_perfil_demografico_completo(df, marca="Cenco Malls", tipo_periodo="Mensual", periodo_especifico=None):
     """
     Muestra todos los gráficos demográficos para una marca, tipo de período y período específico.
     
@@ -544,7 +544,7 @@ def obtener_marcas_disponibles(df, tipo_periodo="Mensual", periodo_especifico=No
             return sorted(df_filtrado['MARCA'].unique())
     
     # Valores predeterminados en caso de que no se puedan cargar los datos
-    return ["Cenco Mall", "Mallplaza", "Mall Arauco", "Mall Vivo", "Otros"]
+    return ["Cenco Malls", "Mallplaza", "Mall Arauco", "Mall Vivo", "Otros"]
 
 # Funciones para la sección "Gráfico por Marcas"
 def obtener_tipos_periodos_graficos(df):
