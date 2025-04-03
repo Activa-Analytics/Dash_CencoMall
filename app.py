@@ -532,222 +532,9 @@ else:
                     tiene_pregunta = 'PREGUNTA' in df_completo.columns
                     tiene_tipo_segmento = 'TIPO_SEGMENTO' in df_completo.columns
                     
-                    # Crear los filtros dinámicamente según los datos disponibles
-                    filtros = []
-                    
-                    # Crear contenedor de filtros
-                    filtro_container = st.container()
-                    
-                    with filtro_container:
-                        # Primera fila de filtros - 2 columnas
-                        col1, col2 = st.columns(2)
-                        
-                        # Filtro de tipo de período si está disponible
-                        tipo_analisis = None
-                        if tiene_tipo_periodo:
-                            with col1:
-                                tipos_periodos = obtener_tipos_periodos_graficos(df_completo)
-                                if tipos_periodos:
-                                    tipo_analisis = st.selectbox(
-                                        "Tipo de período", 
-                                        options=tipos_periodos,
-                                        index=0,
-                                        key="graficos_tipo_periodo"
-                                    )
-                                    filtros.append(("tipo_periodo", tipo_analisis))
-                        
-                        # Filtro de período específico si está disponible
-                        periodo_seleccionado = None
-                        if tiene_periodo:
-                            with col2:
-                                periodos_disponibles = obtener_periodos_especificos_graficos(df_completo, tipo_analisis)
-                                if periodos_disponibles:
-                                    periodo_seleccionado = st.selectbox(
-                                        "Período específico", 
-                                        options=periodos_disponibles,
-                                        index=0,
-                                        key="graficos_periodo_especifico"
-                                    )
-                                    filtros.append(("periodo_especifico", periodo_seleccionado))
-                        
-                        # Segunda fila de filtros - 2 columnas
-                        col3, col4 = st.columns(2)
-                        
-                        # Filtro de pregunta si está disponible
-                        pregunta_seleccionada = None
-                        if tiene_pregunta:
-                            with col3:
-                                preguntas_disponibles = obtener_preguntas_disponibles(
-                                    df_completo, tipo_analisis, periodo_seleccionado
-                                )
-                                if preguntas_disponibles:
-                                    pregunta_seleccionada = st.selectbox(
-                                        "Atributo", 
-                                        options=preguntas_disponibles,
-                                        index=0,
-                                        key="graficos_pregunta"
-                                    )
-                                    filtros.append(("pregunta", pregunta_seleccionada))
-                        
-                        # Filtro de tipo de segmento si está disponible
-                        tipo_segmento_seleccionado = None
-                        if tiene_tipo_segmento:
-                            with col4:
-                                tipos_segmentos = obtener_tipos_segmentos(
-                                    df_completo, tipo_analisis, periodo_seleccionado, pregunta_seleccionada
-                                )
-                                if tipos_segmentos:
-                                    tipo_segmento_seleccionado = st.selectbox(
-                                        "Tipo de segmento", 
-                                        options=tipos_segmentos,
-                                        index=0,
-                                        key="graficos_tipo_segmento"
-                                    )
-                                    filtros.append(("tipo_segmento", tipo_segmento_seleccionado))
-                    
-                    # Descripción dinámica basada en los filtros seleccionados
-                    descripcion = "Esta sección muestra la valoración de las distintas marcas"
-                    
-                    if pregunta_seleccionada:
-                        descripcion += f" para '{pregunta_seleccionada}'"
-                    
-                    if periodo_seleccionado:
-                        descripcion += f" en el período {periodo_seleccionado}"
-                        
-                        if tipo_analisis:
-                            descripcion += f" ({tipo_analisis})"
-                    
-                    if tipo_segmento_seleccionado:
-                        descripcion += f", segmentada por {tipo_segmento_seleccionado}"
-                    
-                    descripcion += ". Los datos se muestran como frecuencias ponderadas."
-                    
-                    st.markdown(descripcion)
-                    
-                    # Construir subtítulo dinámicamente
-                    subtitulo = "Valoración de marcas"
-                    if pregunta_seleccionada:
-                        subtitulo += f": {pregunta_seleccionada}"
-                    
-                    st.subheader(subtitulo)
-                    
-                    # Crear un diccionario con los filtros seleccionados para pasarlo a la función
-                    filtros_dict = {k: v for k, v in filtros}
-                    
-                    # Generar y mostrar el gráfico
-                    fig = grafico_por_marcas(df_completo, **filtros_dict)
-                    
-                    if fig:
-                        st.plotly_chart(fig, use_container_width=True)
-                    else:
-                        st.warning("No hay datos disponibles para los filtros seleccionados.")
-               
-                    st.markdown("---")
-                    
                     # -------------------------------------------------
-                    # MODIFICADO: Gráfico Evolutivo de Marca - Sin incluir "netos"
+                    # SECCIÓN DE GRÁFICOS DE DIMENSIONES (AHORA PRIMERO)
                     # -------------------------------------------------
-                    st.header("Gráfico Evolutivo de Marca")
-                    
-                    # Descripción del gráfico evolutivo
-                    st.markdown("""
-                    Esta sección muestra la evolución temporal de las marcas seleccionadas para una pregunta específica.
-                    Se muestran los últimos 10 períodos disponibles.
-                    """)
-                    
-                    # Filtros para el gráfico evolutivo
-                    evol_container = st.container()
-                    
-                    with evol_container:
-                        # Primera fila de filtros
-                        col1, col2 = st.columns(2)
-                        
-                        # Filtro de tipo de período
-                        with col1:
-                            evol_tipo_periodo = st.selectbox(
-                                "Tipo de período",
-                                options=tipos_periodos,
-                                index=0,
-                                key="evolucion_tipo_periodo"
-                            )
-                        
-                        # Filtro de pregunta
-                        with col2:
-                            evol_preguntas = obtener_preguntas_disponibles(df_completo, evol_tipo_periodo)
-                            evol_pregunta = st.selectbox(
-                                "Atributo",
-                                options=evol_preguntas,
-                                index=0 if evol_preguntas else 0,
-                                key="evolucion_pregunta"
-                            )
-                        
-                        # Segunda fila de filtros
-                        col3, col4 = st.columns(2)
-                        
-                        # Filtro de tipo de segmento
-                        with col3:
-                            evol_tipos_segmento = obtener_tipos_segmentos(df_completo, evol_tipo_periodo, pregunta=evol_pregunta)
-                            evol_tipo_segmento = st.selectbox(
-                                "Tipo de segmento",
-                                options=evol_tipos_segmento,
-                                index=0 if evol_tipos_segmento else 0,
-                                key="evolucion_tipo_segmento"
-                            )
-                        
-                        # Filtro de segmento específico
-                        with col4:
-                            evol_segmentos = obtener_segmentos(df_completo, evol_tipo_periodo, pregunta=evol_pregunta, tipo_segmento=evol_tipo_segmento)
-                            # Si no hay segmentos disponibles, usar "Total"
-                            if not evol_segmentos:
-                                evol_segmentos = ["Total"]
-                                
-                            evol_segmento = st.selectbox(
-                                "Segmento",
-                                options=evol_segmentos,
-                                index=0,
-                                key="evolucion_segmento"
-                            )
-                        
-                        # Selección de marcas (multiselect) - Usando dfs_disponibles, sin netos
-                        todas_marcas = obtener_marcas_para_evolucion(dfs_disponibles)
-                        
-                        # Preseleccionar Cenco Mall y Mallplaza si están disponibles
-                        marcas_default = []
-                        if "Cenco Malls" in todas_marcas:
-                            marcas_default.append("Cenco Malls")
-                        if "Mallplaza" in todas_marcas:
-                            marcas_default.append("Mallplaza")
-                        
-                        evol_marcas = st.multiselect(
-                            "Marcas a mostrar",
-                            options=todas_marcas,
-                            default=marcas_default,
-                            key="evolucion_marcas"
-                        )
-                    
-                    # Si no se seleccionó ninguna marca, mostrar advertencia
-                    if not evol_marcas:
-                        st.warning("Seleccione al menos una marca para mostrar el gráfico.")
-                    else:
-                        # Generar y mostrar el gráfico evolutivo - Usando dfs_disponibles, sin netos
-                        fig_evol = grafico_evolucion_marcas(
-                            dfs_disponibles, 
-                            evol_tipo_periodo, 
-                            evol_pregunta, 
-                            evol_tipo_segmento, 
-                            evol_segmento, 
-                            evol_marcas
-                        )
-                        
-                        if fig_evol:
-                            st.plotly_chart(fig_evol, use_container_width=True)
-                        else:
-                            st.warning("No hay suficientes datos disponibles para generar el gráfico evolutivo con los filtros seleccionados.")
-                    
-                    # -------------------------------------------------
-                    # SECCIÓN SEPARADA: GRÁFICOS DE DIMENSIONES (DENTRO DE LA MISMA PESTAÑA)
-                    # -------------------------------------------------
-                    st.markdown("---")
                     st.header("Gráficos de Dimensiones")
                     
                     # Descripción general de la sección de dimensiones
@@ -960,6 +747,224 @@ else:
                                 st.plotly_chart(fig_evol_netos, use_container_width=True)
                             else:
                                 st.warning("No hay suficientes datos disponibles para generar el gráfico evolutivo de dimensiones con los filtros seleccionados.")
+                    
+                    # -------------------------------------------------
+                    # SECCIÓN DE GRÁFICOS DE ATRIBUTOS (AHORA DESPUÉS)
+                    # -------------------------------------------------
+                    st.markdown("---")
+                    st.header("Gráficos de Atributos")
+                    
+                    # Crear los filtros dinámicamente según los datos disponibles
+                    filtros = []
+                    
+                    # Crear contenedor de filtros
+                    filtro_container = st.container()
+                    
+                    with filtro_container:
+                        # Primera fila de filtros - 2 columnas
+                        col1, col2 = st.columns(2)
+                        
+                        # Filtro de tipo de período si está disponible
+                        tipo_analisis = None
+                        if tiene_tipo_periodo:
+                            with col1:
+                                tipos_periodos = obtener_tipos_periodos_graficos(df_completo)
+                                if tipos_periodos:
+                                    tipo_analisis = st.selectbox(
+                                        "Tipo de período", 
+                                        options=tipos_periodos,
+                                        index=0,
+                                        key="graficos_tipo_periodo"
+                                    )
+                                    filtros.append(("tipo_periodo", tipo_analisis))
+                        
+                        # Filtro de período específico si está disponible
+                        periodo_seleccionado = None
+                        if tiene_periodo:
+                            with col2:
+                                periodos_disponibles = obtener_periodos_especificos_graficos(df_completo, tipo_analisis)
+                                if periodos_disponibles:
+                                    periodo_seleccionado = st.selectbox(
+                                        "Período específico", 
+                                        options=periodos_disponibles,
+                                        index=0,
+                                        key="graficos_periodo_especifico"
+                                    )
+                                    filtros.append(("periodo_especifico", periodo_seleccionado))
+                        
+                        # Segunda fila de filtros - 2 columnas
+                        col3, col4 = st.columns(2)
+                        
+                        # Filtro de pregunta si está disponible
+                        pregunta_seleccionada = None
+                        if tiene_pregunta:
+                            with col3:
+                                preguntas_disponibles = obtener_preguntas_disponibles(
+                                    df_completo, tipo_analisis, periodo_seleccionado
+                                )
+                                if preguntas_disponibles:
+                                    pregunta_seleccionada = st.selectbox(
+                                        "Atributo", 
+                                        options=preguntas_disponibles,
+                                        index=0,
+                                        key="graficos_pregunta"
+                                    )
+                                    filtros.append(("pregunta", pregunta_seleccionada))
+                        
+                        # Filtro de tipo de segmento si está disponible
+                        tipo_segmento_seleccionado = None
+                        if tiene_tipo_segmento:
+                            with col4:
+                                tipos_segmentos = obtener_tipos_segmentos(
+                                    df_completo, tipo_analisis, periodo_seleccionado, pregunta_seleccionada
+                                )
+                                if tipos_segmentos:
+                                    tipo_segmento_seleccionado = st.selectbox(
+                                        "Tipo de segmento", 
+                                        options=tipos_segmentos,
+                                        index=0,
+                                        key="graficos_tipo_segmento"
+                                    )
+                                    filtros.append(("tipo_segmento", tipo_segmento_seleccionado))
+                    
+                    # Descripción dinámica basada en los filtros seleccionados
+                    descripcion = "Esta sección muestra la valoración de las distintas marcas"
+                    
+                    if pregunta_seleccionada:
+                        descripcion += f" para '{pregunta_seleccionada}'"
+                    
+                    if periodo_seleccionado:
+                        descripcion += f" en el período {periodo_seleccionado}"
+                        
+                        if tipo_analisis:
+                            descripcion += f" ({tipo_analisis})"
+                    
+                    if tipo_segmento_seleccionado:
+                        descripcion += f", segmentada por {tipo_segmento_seleccionado}"
+                    
+                    descripcion += ". Los datos se muestran como frecuencias ponderadas."
+                    
+                    st.markdown(descripcion)
+                    
+                    # Construir subtítulo dinámicamente
+                    subtitulo = "Valoración de marcas"
+                    if pregunta_seleccionada:
+                        subtitulo += f": {pregunta_seleccionada}"
+                    
+                    st.subheader(subtitulo)
+                    
+                    # Crear un diccionario con los filtros seleccionados para pasarlo a la función
+                    filtros_dict = {k: v for k, v in filtros}
+                    
+                    # Generar y mostrar el gráfico
+                    fig = grafico_por_marcas(df_completo, **filtros_dict)
+                    
+                    if fig:
+                        st.plotly_chart(fig, use_container_width=True)
+                    else:
+                        st.warning("No hay datos disponibles para los filtros seleccionados.")
+               
+                    st.markdown("---")
+                    
+                    # -------------------------------------------------
+                    # Gráfico Evolutivo de Marca - Sin incluir "netos"
+                    # -------------------------------------------------
+                    st.subheader("Gráfico Evolutivo de Marca")
+                    
+                    # Descripción del gráfico evolutivo
+                    st.markdown("""
+                    Esta sección muestra la evolución temporal de las marcas seleccionadas para una pregunta específica.
+                    Se muestran los últimos 10 períodos disponibles.
+                    """)
+                    
+                    # Filtros para el gráfico evolutivo
+                    evol_container = st.container()
+                    
+                    with evol_container:
+                        # Primera fila de filtros
+                        col1, col2 = st.columns(2)
+                        
+                        # Filtro de tipo de período
+                        with col1:
+                            evol_tipo_periodo = st.selectbox(
+                                "Tipo de período",
+                                options=tipos_periodos,
+                                index=0,
+                                key="evolucion_tipo_periodo"
+                            )
+                        
+                        # Filtro de pregunta
+                        with col2:
+                            evol_preguntas = obtener_preguntas_disponibles(df_completo, evol_tipo_periodo)
+                            evol_pregunta = st.selectbox(
+                                "Atributo",
+                                options=evol_preguntas,
+                                index=0 if evol_preguntas else 0,
+                                key="evolucion_pregunta"
+                            )
+                        
+                        # Segunda fila de filtros
+                        col3, col4 = st.columns(2)
+                        
+                        # Filtro de tipo de segmento
+                        with col3:
+                            evol_tipos_segmento = obtener_tipos_segmentos(df_completo, evol_tipo_periodo, pregunta=evol_pregunta)
+                            evol_tipo_segmento = st.selectbox(
+                                "Tipo de segmento",
+                                options=evol_tipos_segmento,
+                                index=0 if evol_tipos_segmento else 0,
+                                key="evolucion_tipo_segmento"
+                            )
+                        
+                        # Filtro de segmento específico
+                        with col4:
+                            evol_segmentos = obtener_segmentos(df_completo, evol_tipo_periodo, pregunta=evol_pregunta, tipo_segmento=evol_tipo_segmento)
+                            # Si no hay segmentos disponibles, usar "Total"
+                            if not evol_segmentos:
+                                evol_segmentos = ["Total"]
+                                
+                            evol_segmento = st.selectbox(
+                                "Segmento",
+                                options=evol_segmentos,
+                                index=0,
+                                key="evolucion_segmento"
+                            )
+                        
+                        # Selección de marcas (multiselect) - Usando dfs_disponibles, sin netos
+                        todas_marcas = obtener_marcas_para_evolucion(dfs_disponibles)
+                        
+                        # Preseleccionar Cenco Mall y Mallplaza si están disponibles
+                        marcas_default = []
+                        if "Cenco Malls" in todas_marcas:
+                            marcas_default.append("Cenco Malls")
+                        if "Mallplaza" in todas_marcas:
+                            marcas_default.append("Mallplaza")
+                        
+                        evol_marcas = st.multiselect(
+                            "Marcas a mostrar",
+                            options=todas_marcas,
+                            default=marcas_default,
+                            key="evolucion_marcas"
+                        )
+                    
+                    # Si no se seleccionó ninguna marca, mostrar advertencia
+                    if not evol_marcas:
+                        st.warning("Seleccione al menos una marca para mostrar el gráfico.")
+                    else:
+                        # Generar y mostrar el gráfico evolutivo - Usando dfs_disponibles, sin netos
+                        fig_evol = grafico_evolucion_marcas(
+                            dfs_disponibles, 
+                            evol_tipo_periodo, 
+                            evol_pregunta, 
+                            evol_tipo_segmento, 
+                            evol_segmento, 
+                            evol_marcas
+                        )
+                        
+                        if fig_evol:
+                            st.plotly_chart(fig_evol, use_container_width=True)
+                        else:
+                            st.warning("No hay suficientes datos disponibles para generar el gráfico evolutivo con los filtros seleccionados.")
 
 # Información sobre el dashboard
 st.sidebar.markdown("---")
