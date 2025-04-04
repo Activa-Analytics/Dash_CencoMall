@@ -65,3 +65,69 @@ U2M,Ene/Feb,Total,Total,Mall Arauco,29.7,753,Bimensual
 U2M,Ene/Feb,Total,Total,Mall Vivo,20.0,753,Bimensual
 U2M,Ene/Feb,Total,Total,Mall Open,10.7,753,Bimensual
 U2M,Ene/Feb,Total,Total,Mall Paseo,13.0,753,Bimensual
+U2M,Mar/Abr,RM ORIENTE,ZONA_RM,Cenco Malls,53.0,75,Bimensual
+U2M,Mar/Abr,RM ORIENTE,ZONA_RM,Mallplaza,42.7,75,Bimensual
+U2M,Mar/Abr,RM ORIENTE,ZONA_RM,Mall Arauco,37.9,75,Bimensual
+U2M,Mar/Abr,RM ORIENTE,ZONA_RM,Mall Vivo,15.5,75,Bimensual
+U2M,Mar/Abr,RM ORIENTE,ZONA_RM,Mall Open,9.2,75,Bimensual
+U2M,Mar/Abr,RM ORIENTE,ZONA_RM,Mall Paseo,6.4,75,Bimensual
+U2M,Mar/Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,39.9,75,Bimensual
+U2M,Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,76.1,75,Bimensual
+U2M,Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,6.2,75,Bimensual
+U2M,Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,8.7,75,Bimensual
+U2M,Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,6.1,75,Bimensual
+U2M,Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,14.7,75,Bimensual
+U2M,Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,26.2,75,Bimensual
+U2M,Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,45.8,75,Bimensual
+U2M,Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,37.9,75,Bimensual
+U2M,Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,24.7,75,Bimensual
+U2M,Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,5.7,75,Bimensual
+U2M,Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,2.9,75,Bimensual
+U2M,Mar/Abr,RM,ZONA2,Cenco Malls,39.1,225,Bimensual
+U2M,Mar/Abr,RM,ZONA2,Mallplaza,56.0,225,Bimensual
+U2M,Mar/Abr,RM,ZONA2,Mall Arauco,26.3,225,Bimensual
+U2M,Mar/Abr,RM,ZONA2,Mall Vivo,16.1,225,Bimensual
+U2M,Mar/Abr,RM,ZONA2,Mall Open,6.9,225,Bimensual
+U2M,Mar/Abr,RM,ZONA2,Mall Paseo,8.3,225,Bimensual
+U2M,Mar/Abr,Regiones,ZONA2,Cenco Malls,43.4,150,Bimensual
+U2M,Mar/Abr,Regiones,ZONA2,Mallplaza,42.1,150,Bimensual
+U2M,Mar/Abr,Regiones,ZONA2,Mall Arauco,21.9,150,Bimensual
+U2M,Mar/Abr,Regiones,ZONA2,Mall Vivo,15.3,150,Bimensual
+U2M,Mar/Abr,Regiones,ZONA2,Mall Open,17.4,150,Bimensual
+U2M,Mar/Abr,Regiones,ZONA2,Mall Paseo,18.4,150,Bimensual
+U2M,Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,29.3,30,Bimensual
+U2M,Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,31.2,30,Bimensual
+U2M,Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,56.9,30,Bimensual
+U2M,Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,3.3,30,Bimensual
+U2M,Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,16.3,30,Bimensual
+U2M,Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,40.2,30,Bimensual
+U2M,Mar/Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,18.5,30,Bimensual
+U2M,Mar/Abr,Antofagasta,ZONA_REGIONES,Mallplaza,91.9,30,Bimensual
+U2M,Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,5.5,30,Bimensual
+U2M,Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,0.0,30,Bimensual
+U2M,Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Open,0.0,30,Bimensual
+U2M,Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,8.1,30,Bimensual
+U2M,Mar/Abr,Rancagua,ZONA_REGIONES,Cenco Malls,54.1,30,Bimensual
+U2M,Mar/Abr,Rancagua,ZONA_REGIONES,Mallplaza,22.2,30,Bimensual
+U2M,Mar/Abr,Rancagua,ZONA_REGIONES,Mall Arauco,3.9,30,Bimensual
+U2M,Mar/Abr,Rancagua,ZONA_REGIONES,Mall Vivo,31.0,30,Bimensual
+U2M,Mar/Abr,Rancagua,ZONA_REGIONES,Mall Open,58.6,30,Bimensual
+U2M,Mar/Abr,Rancagua,ZONA_REGIONES,Mall Paseo,5.0,30,Bimensual
+U2M,Mar/Abr,Temuco,ZONA_REGIONES,Cenco Malls,60.9,30,Bimensual
+U2M,Mar/Abr,Temuco,ZONA_REGIONES,Mallplaza,29.3,30,Bimensual
+U2M,Mar/Abr,Temuco,ZONA_REGIONES,Mall Arauco,26.6,30,Bimensual
+U2M,Mar/Abr,Temuco,ZONA_REGIONES,Mall Vivo,42.4,30,Bimensual
+U2M,Mar/Abr,Temuco,ZONA_REGIONES,Mall Open,12.2,30,Bimensual
+U2M,Mar/Abr,Temuco,ZONA_REGIONES,Mall Paseo,9.5,30,Bimensual
+U2M,Mar/Abr,Osorno,ZONA_REGIONES,Cenco Malls,64.0,30,Bimensual
+U2M,Mar/Abr,Osorno,ZONA_REGIONES,Mallplaza,24.7,30,Bimensual
+U2M,Mar/Abr,Osorno,ZONA_REGIONES,Mall Arauco,13.7,30,Bimensual
+U2M,Mar/Abr,Osorno,ZONA_REGIONES,Mall Vivo,5.9,30,Bimensual
+U2M,Mar/Abr,Osorno,ZONA_REGIONES,Mall Open,3.9,30,Bimensual
+U2M,Mar/Abr,Osorno,ZONA_REGIONES,Mall Paseo,28.0,30,Bimensual
+U2M,Mar/Abr,Total,Total,Cenco Malls,40.7,375,Bimensual
+U2M,Mar/Abr,Total,Total,Mallplaza,50.8,375,Bimensual
+U2M,Mar/Abr,Total,Total,Mall Arauco,24.7,375,Bimensual
+U2M,Mar/Abr,Total,Total,Mall Vivo,15.8,375,Bimensual
+U2M,Mar/Abr,Total,Total,Mall Open,10.8,375,Bimensual
+U2M,Mar/Abr,Total,Total,Mall Paseo,12.0,375,Bimensual
