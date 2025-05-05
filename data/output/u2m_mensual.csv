@@ -131,3 +131,69 @@ U2M,Mar,Total,Total,Mall Arauco,24.7,375,Mensual
 U2M,Mar,Total,Total,Mall Vivo,15.8,375,Mensual
 U2M,Mar,Total,Total,Mall Open,10.8,375,Mensual
 U2M,Mar,Total,Total,Mall Paseo,12.0,375,Mensual
+U2M,Abr,RM ORIENTE,ZONA_RM,Cenco Malls,55.0,75,Mensual
+U2M,Abr,RM ORIENTE,ZONA_RM,Mallplaza,48.6,75,Mensual
+U2M,Abr,RM ORIENTE,ZONA_RM,Mall Arauco,40.7,75,Mensual
+U2M,Abr,RM ORIENTE,ZONA_RM,Mall Vivo,16.1,75,Mensual
+U2M,Abr,RM ORIENTE,ZONA_RM,Mall Open,12.4,75,Mensual
+U2M,Abr,RM ORIENTE,ZONA_RM,Mall Paseo,5.6,75,Mensual
+U2M,Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,32.1,75,Mensual
+U2M,Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,79.5,75,Mensual
+U2M,Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,13.6,75,Mensual
+U2M,Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,14.8,75,Mensual
+U2M,Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,3.4,75,Mensual
+U2M,Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,9.1,75,Mensual
+U2M,Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,34.9,75,Mensual
+U2M,Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,44.7,75,Mensual
+U2M,Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,29.9,75,Mensual
+U2M,Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,23.7,75,Mensual
+U2M,Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,3.5,75,Mensual
+U2M,Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,9.2,75,Mensual
+U2M,Abr,RM,ZONA2,Cenco Malls,40.1,225,Mensual
+U2M,Abr,RM,ZONA2,Mallplaza,57.4,225,Mensual
+U2M,Abr,RM,ZONA2,Mall Arauco,27.8,225,Mensual
+U2M,Abr,RM,ZONA2,Mall Vivo,18.4,225,Mensual
+U2M,Abr,RM,ZONA2,Mall Open,6.2,225,Mensual
+U2M,Abr,RM,ZONA2,Mall Paseo,8.1,225,Mensual
+U2M,Abr,Regiones,ZONA2,Cenco Malls,35.8,151,Mensual
+U2M,Abr,Regiones,ZONA2,Mallplaza,40.8,151,Mensual
+U2M,Abr,Regiones,ZONA2,Mall Arauco,21.0,151,Mensual
+U2M,Abr,Regiones,ZONA2,Mall Vivo,15.3,151,Mensual
+U2M,Abr,Regiones,ZONA2,Mall Open,21.8,151,Mensual
+U2M,Abr,Regiones,ZONA2,Mall Paseo,18.8,151,Mensual
+U2M,Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,32.8,30,Mensual
+U2M,Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,9.3,30,Mensual
+U2M,Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,41.4,30,Mensual
+U2M,Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,0.0,30,Mensual
+U2M,Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,25.7,30,Mensual
+U2M,Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,30.3,30,Mensual
+U2M,Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,3.2,31,Mensual
+U2M,Abr,Antofagasta,ZONA_REGIONES,Mallplaza,90.4,31,Mensual
+U2M,Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,10.7,31,Mensual
+U2M,Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,0.0,31,Mensual
+U2M,Abr,Antofagasta,ZONA_REGIONES,Mall Open,0.0,31,Mensual
+U2M,Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,11.0,31,Mensual
+U2M,Abr,Rancagua,ZONA_REGIONES,Cenco Malls,31.7,30,Mensual
+U2M,Abr,Rancagua,ZONA_REGIONES,Mallplaza,58.5,30,Mensual
+U2M,Abr,Rancagua,ZONA_REGIONES,Mall Arauco,23.0,30,Mensual
+U2M,Abr,Rancagua,ZONA_REGIONES,Mall Vivo,29.0,30,Mensual
+U2M,Abr,Rancagua,ZONA_REGIONES,Mall Open,62.5,30,Mensual
+U2M,Abr,Rancagua,ZONA_REGIONES,Mall Paseo,6.6,30,Mensual
+U2M,Abr,Temuco,ZONA_REGIONES,Cenco Malls,65.6,30,Mensual
+U2M,Abr,Temuco,ZONA_REGIONES,Mallplaza,10.5,30,Mensual
+U2M,Abr,Temuco,ZONA_REGIONES,Mall Arauco,5.8,30,Mensual
+U2M,Abr,Temuco,ZONA_REGIONES,Mall Vivo,43.7,30,Mensual
+U2M,Abr,Temuco,ZONA_REGIONES,Mall Open,0.0,30,Mensual
+U2M,Abr,Temuco,ZONA_REGIONES,Mall Paseo,0.0,30,Mensual
+U2M,Abr,Osorno,ZONA_REGIONES,Cenco Malls,53.8,30,Mensual
+U2M,Abr,Osorno,ZONA_REGIONES,Mallplaza,22.2,30,Mensual
+U2M,Abr,Osorno,ZONA_REGIONES,Mall Arauco,23.0,30,Mensual
+U2M,Abr,Osorno,ZONA_REGIONES,Mall Vivo,7.6,30,Mensual
+U2M,Abr,Osorno,ZONA_REGIONES,Mall Open,13.7,30,Mensual
+U2M,Abr,Osorno,ZONA_REGIONES,Mall Paseo,45.2,30,Mensual
+U2M,Abr,Total,Total,Cenco Malls,38.5,376,Mensual
+U2M,Abr,Total,Total,Mallplaza,51.3,376,Mensual
+U2M,Abr,Total,Total,Mall Arauco,25.3,376,Mensual
+U2M,Abr,Total,Total,Mall Vivo,17.3,376,Mensual
+U2M,Abr,Total,Total,Mall Open,12.0,376,Mensual
+U2M,Abr,Total,Total,Mall Paseo,12.0,376,Mensual

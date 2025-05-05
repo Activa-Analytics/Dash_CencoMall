@@ -142,3 +142,73 @@ Habitualidad,Mar,Mall Vivo,ZONA_REGIONES,Osorno,6.9,2,63,Mensual
 Habitualidad,Mar,Mall Vivo,NSEXESOMAR_COD,C1,28.9,25,63,Mensual
 Habitualidad,Mar,Mall Vivo,NSEXESOMAR_COD,C2,35.5,23,63,Mensual
 Habitualidad,Mar,Mall Vivo,NSEXESOMAR_COD,C3,35.6,15,63,Mensual
+Habitualidad,Abr,Cenco Malls,SEXO,Hombre,52.7,61,150,Mensual
+Habitualidad,Abr,Cenco Malls,SEXO,Mujer,47.3,89,150,Mensual
+Habitualidad,Abr,Cenco Malls,RANGOEDAD,18-34 años,33.4,55,150,Mensual
+Habitualidad,Abr,Cenco Malls,RANGOEDAD,35-49 años,39.2,68,150,Mensual
+Habitualidad,Abr,Cenco Malls,RANGOEDAD,50-65 años,27.4,27,150,Mensual
+Habitualidad,Abr,Cenco Malls,ZONA_RM,RM ORIENTE,42.0,39,150,Mensual
+Habitualidad,Abr,Cenco Malls,ZONA_RM,RM SUR ORIENTE,26.6,26,150,Mensual
+Habitualidad,Abr,Cenco Malls,ZONA_RM,RM CENTRO PONIENTE,31.4,27,150,Mensual
+Habitualidad,Abr,Cenco Malls,ZONA2,RM,65.5,92,150,Mensual
+Habitualidad,Abr,Cenco Malls,ZONA2,Regiones,34.5,58,150,Mensual
+Habitualidad,Abr,Cenco Malls,ZONA_REGIONES,Gran Valparaíso,17.3,8,150,Mensual
+Habitualidad,Abr,Cenco Malls,ZONA_REGIONES,Antofagasta,1.9,2,150,Mensual
+Habitualidad,Abr,Cenco Malls,ZONA_REGIONES,Rancagua,20.1,11,150,Mensual
+Habitualidad,Abr,Cenco Malls,ZONA_REGIONES,Temuco,30.3,19,150,Mensual
+Habitualidad,Abr,Cenco Malls,ZONA_REGIONES,Osorno,30.4,18,150,Mensual
+Habitualidad,Abr,Cenco Malls,NSEXESOMAR_COD,C1,27.8,65,150,Mensual
+Habitualidad,Abr,Cenco Malls,NSEXESOMAR_COD,C2,36.9,52,150,Mensual
+Habitualidad,Abr,Cenco Malls,NSEXESOMAR_COD,C3,35.3,33,150,Mensual
+Habitualidad,Abr,Mallplaza,SEXO,Hombre,46.6,69,188,Mensual
+Habitualidad,Abr,Mallplaza,SEXO,Mujer,53.4,119,188,Mensual
+Habitualidad,Abr,Mallplaza,RANGOEDAD,18-34 años,35.3,73,188,Mensual
+Habitualidad,Abr,Mallplaza,RANGOEDAD,35-49 años,36.0,79,188,Mensual
+Habitualidad,Abr,Mallplaza,RANGOEDAD,50-65 años,28.7,36,188,Mensual
+Habitualidad,Abr,Mallplaza,ZONA_RM,RM ORIENTE,25.9,33,188,Mensual
+Habitualidad,Abr,Mallplaza,ZONA_RM,RM SUR ORIENTE,46.0,59,188,Mensual
+Habitualidad,Abr,Mallplaza,ZONA_RM,RM CENTRO PONIENTE,28.1,37,188,Mensual
+Habitualidad,Abr,Mallplaza,ZONA2,RM,70.4,129,188,Mensual
+Habitualidad,Abr,Mallplaza,ZONA2,Regiones,29.6,59,188,Mensual
+Habitualidad,Abr,Mallplaza,ZONA_REGIONES,Gran Valparaíso,4.3,3,188,Mensual
+Habitualidad,Abr,Mallplaza,ZONA_REGIONES,Antofagasta,47.9,27,188,Mensual
+Habitualidad,Abr,Mallplaza,ZONA_REGIONES,Rancagua,32.5,16,188,Mensual
+Habitualidad,Abr,Mallplaza,ZONA_REGIONES,Temuco,4.3,5,188,Mensual
+Habitualidad,Abr,Mallplaza,ZONA_REGIONES,Osorno,11.0,8,188,Mensual
+Habitualidad,Abr,Mallplaza,NSEXESOMAR_COD,C1,21.4,66,188,Mensual
+Habitualidad,Abr,Mallplaza,NSEXESOMAR_COD,C2,36.9,66,188,Mensual
+Habitualidad,Abr,Mallplaza,NSEXESOMAR_COD,C3,41.7,56,188,Mensual
+Habitualidad,Abr,Mall Arauco,SEXO,Hombre,49.2,37,97,Mensual
+Habitualidad,Abr,Mall Arauco,SEXO,Mujer,50.8,60,97,Mensual
+Habitualidad,Abr,Mall Arauco,RANGOEDAD,18-34 años,41.8,45,97,Mensual
+Habitualidad,Abr,Mall Arauco,RANGOEDAD,35-49 años,26.3,33,97,Mensual
+Habitualidad,Abr,Mall Arauco,RANGOEDAD,50-65 años,31.9,19,97,Mensual
+Habitualidad,Abr,Mall Arauco,ZONA_RM,RM ORIENTE,44.9,27,97,Mensual
+Habitualidad,Abr,Mall Arauco,ZONA_RM,RM SUR ORIENTE,16.3,13,97,Mensual
+Habitualidad,Abr,Mall Arauco,ZONA_RM,RM CENTRO PONIENTE,38.8,20,97,Mensual
+Habitualidad,Abr,Mall Arauco,ZONA2,RM,69.2,60,97,Mensual
+Habitualidad,Abr,Mall Arauco,ZONA2,Regiones,30.8,37,97,Mensual
+Habitualidad,Abr,Mall Arauco,ZONA_REGIONES,Gran Valparaíso,37.2,16,97,Mensual
+Habitualidad,Abr,Mall Arauco,ZONA_REGIONES,Antofagasta,11.1,4,97,Mensual
+Habitualidad,Abr,Mall Arauco,ZONA_REGIONES,Rancagua,24.9,8,97,Mensual
+Habitualidad,Abr,Mall Arauco,ZONA_REGIONES,Temuco,4.6,2,97,Mensual
+Habitualidad,Abr,Mall Arauco,ZONA_REGIONES,Osorno,22.2,7,97,Mensual
+Habitualidad,Abr,Mall Arauco,NSEXESOMAR_COD,C1,29.8,43,97,Mensual
+Habitualidad,Abr,Mall Arauco,NSEXESOMAR_COD,C2,32.4,32,97,Mensual
+Habitualidad,Abr,Mall Arauco,NSEXESOMAR_COD,C3,37.8,22,97,Mensual
+Habitualidad,Abr,Mall Vivo,SEXO,Hombre,41.9,21,70,Mensual
+Habitualidad,Abr,Mall Vivo,SEXO,Mujer,58.1,49,70,Mensual
+Habitualidad,Abr,Mall Vivo,RANGOEDAD,18-34 años,45.0,29,70,Mensual
+Habitualidad,Abr,Mall Vivo,RANGOEDAD,35-49 años,34.8,30,70,Mensual
+Habitualidad,Abr,Mall Vivo,RANGOEDAD,50-65 años,20.2,11,70,Mensual
+Habitualidad,Abr,Mall Vivo,ZONA_RM,RM ORIENTE,26.8,12,70,Mensual
+Habitualidad,Abr,Mall Vivo,ZONA_RM,RM SUR ORIENTE,26.7,13,70,Mensual
+Habitualidad,Abr,Mall Vivo,ZONA_RM,RM CENTRO PONIENTE,46.5,22,70,Mensual
+Habitualidad,Abr,Mall Vivo,ZONA2,RM,67.1,47,70,Mensual
+Habitualidad,Abr,Mall Vivo,ZONA2,Regiones,32.9,23,70,Mensual
+Habitualidad,Abr,Mall Vivo,ZONA_REGIONES,Rancagua,42.9,7,70,Mensual
+Habitualidad,Abr,Mall Vivo,ZONA_REGIONES,Temuco,47.0,14,70,Mensual
+Habitualidad,Abr,Mall Vivo,ZONA_REGIONES,Osorno,10.1,2,70,Mensual
+Habitualidad,Abr,Mall Vivo,NSEXESOMAR_COD,C1,24.1,26,70,Mensual
+Habitualidad,Abr,Mall Vivo,NSEXESOMAR_COD,C2,42.2,27,70,Mensual
+Habitualidad,Abr,Mall Vivo,NSEXESOMAR_COD,C3,33.7,17,70,Mensual
