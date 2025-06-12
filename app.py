@@ -22,6 +22,29 @@ from visualizaciones import (
     grafico_evolucion_marcas
 )
 
+# ORDEN CRONOLÓGICO DE LOS MESES
+ORDEN_MESES = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic']
+
+def ordenar_periodos_cronologicamente(periodos_lista):
+    """
+    Ordena una lista de períodos según el orden cronológico de los meses
+    """
+    if not periodos_lista:
+        return []
+    
+    # Filtrar y ordenar según ORDEN_MESES
+    periodos_ordenados = []
+    for mes in ORDEN_MESES:
+        if mes in periodos_lista:
+            periodos_ordenados.append(mes)
+    
+    # Agregar cualquier período que no esté en ORDEN_MESES al final
+    for periodo in periodos_lista:
+        if periodo not in periodos_ordenados:
+            periodos_ordenados.append(periodo)
+    
+    return periodos_ordenados
+
 # Función para generar hash de contraseña
 def make_hash(password):
     return hashlib.sha256(str.encode(password)).hexdigest()
@@ -83,6 +106,7 @@ def login_page():
         
         # Nota de pie
         st.markdown("<p style='text-align: center; color: #e0e1dd; font-size: 0.8em;'>Dashboard desarrollado por Activa Research</p>", unsafe_allow_html=True)
+
 # Configuración de la página
 st.set_page_config(
     page_title="Dashboard Cenco Malls",
@@ -438,10 +462,13 @@ else:
                 if df_demografico is not None and "TIPO_MES" in df_demografico.columns:
                     df_demografico = df_demografico[df_demografico["TIPO_MES"] == periodo_seleccionado]
                 
-            # Selector de período específico (mes o bimestre)
+            # Selector de período específico (mes o bimestre) - CON ORDEN CRONOLÓGICO
             with col2:
                 # Obtener los períodos específicos disponibles
-                periodos_especificos = obtener_periodos_especificos(df_demografico, periodo_seleccionado)
+                periodos_especificos_raw = obtener_periodos_especificos(df_demografico, periodo_seleccionado)
+                # Ordenar cronológicamente
+                periodos_especificos = ordenar_periodos_cronologicamente(periodos_especificos_raw)
+                
                 periodo_especifico = st.selectbox(
                     "Período específico:",
                     options=periodos_especificos,
@@ -584,13 +611,14 @@ else:
                                     key="netos_tipo_periodo"
                                 )
                             
-                            # Filtro de período específico
+                            # Filtro de período específico - CON ORDEN CRONOLÓGICO
                             with col2:
-                                netos_periodos = obtener_periodos_especificos_graficos(df_netos, netos_tipo_periodo)
+                                netos_periodos_raw = obtener_periodos_especificos_graficos(df_netos, netos_tipo_periodo)
+                                netos_periodos = ordenar_periodos_cronologicamente(netos_periodos_raw)
                                 netos_periodo = st.selectbox(
                                     "Período específico",
                                     options=netos_periodos,
-                                    index=0 if netos_periodos else 0,
+                                    index=len(netos_periodos)-1 if netos_periodos else 0,
                                     key="netos_periodo_especifico"
                                 )
                             
@@ -778,16 +806,17 @@ else:
                                     )
                                     filtros.append(("tipo_periodo", tipo_analisis))
                         
-                        # Filtro de período específico si está disponible
+                        # Filtro de período específico si está disponible - CON ORDEN CRONOLÓGICO
                         periodo_seleccionado = None
                         if tiene_periodo:
                             with col2:
-                                periodos_disponibles = obtener_periodos_especificos_graficos(df_completo, tipo_analisis)
+                                periodos_disponibles_raw = obtener_periodos_especificos_graficos(df_completo, tipo_analisis)
+                                periodos_disponibles = ordenar_periodos_cronologicamente(periodos_disponibles_raw)
                                 if periodos_disponibles:
                                     periodo_seleccionado = st.selectbox(
                                         "Período específico", 
                                         options=periodos_disponibles,
-                                        index=0,
+                                        index=len(periodos_disponibles)-1,
                                         key="graficos_periodo_especifico"
                                     )
                                     filtros.append(("periodo_especifico", periodo_seleccionado))

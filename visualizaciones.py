@@ -5,6 +5,29 @@ import plotly.express as px
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
+# ORDEN CRONOLÓGICO DE LOS MESES (mismo que en app.py)
+ORDEN_MESES = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic']
+
+def ordenar_periodos_cronologicamente(periodos_lista):
+    """
+    Ordena una lista de períodos según el orden cronológico de los meses
+    """
+    if not periodos_lista:
+        return []
+    
+    # Filtrar y ordenar según ORDEN_MESES
+    periodos_ordenados = []
+    for mes in ORDEN_MESES:
+        if mes in periodos_lista:
+            periodos_ordenados.append(mes)
+    
+    # Agregar cualquier período que no esté en ORDEN_MESES al final
+    for periodo in periodos_lista:
+        if periodo not in periodos_ordenados:
+            periodos_ordenados.append(periodo)
+    
+    return periodos_ordenados
+
 # Funciones para crear gráficos
 def grafico_perfil_sexo(df, marca, titulo="Perfil por Sexo"):
     """
@@ -460,8 +483,6 @@ def mostrar_perfil_demografico_completo(df, marca="Cenco Malls", tipo_periodo="M
     # Gráfico de RM vs Regiones y de regiones detalladas
     col5, col6 = st.columns(2)
     
-
-
     with col5:
         fig_zona_rm = grafico_perfil_zona_rm(df, marca)
         if fig_zona_rm:
@@ -495,21 +516,23 @@ def obtener_periodos_disponibles(df):
 
 def obtener_periodos_especificos(df, tipo_periodo="Mensual"):
     """
-    Obtiene los períodos específicos disponibles para un tipo de período.
+    Obtiene los períodos específicos disponibles para un tipo de período - CON ORDEN CRONOLÓGICO.
     
     Args:
         df: DataFrame con los datos
         tipo_periodo: Tipo de período ("Mensual" o "Bimensual")
     
     Returns:
-        Lista de períodos específicos disponibles
+        Lista de períodos específicos disponibles ORDENADOS CRONOLÓGICAMENTE
     """
     if df is not None and 'PERIODO' in df.columns:
         df_filtrado = df
         if 'TIPO_MES' in df.columns:
             df_filtrado = df[df['TIPO_MES'] == tipo_periodo]
         # Obtener períodos únicos del dataframe
-        periodos = sorted(df_filtrado['PERIODO'].unique())
+        periodos_raw = sorted(df_filtrado['PERIODO'].unique())
+        # APLICAR ORDEN CRONOLÓGICO
+        periodos = ordenar_periodos_cronologicamente(periodos_raw)
         return periodos
     else:
         # Valores por defecto en caso de no encontrar datos
@@ -597,14 +620,14 @@ def obtener_tipos_periodos_graficos(df):
 
 def obtener_periodos_especificos_graficos(df, tipo_periodo=None):
     """
-    Obtiene los períodos específicos disponibles
+    Obtiene los períodos específicos disponibles - CON ORDEN CRONOLÓGICO
     
     Args:
         df: DataFrame con los datos
         tipo_periodo: Tipo de período opcional para filtrar
         
     Returns:
-        Lista de períodos específicos disponibles
+        Lista de períodos específicos disponibles ORDENADOS CRONOLÓGICAMENTE
     """
     if df is not None and 'MES_MED' in df.columns:
         df_filtrado = df.copy()
@@ -616,8 +639,11 @@ def obtener_periodos_especificos_graficos(df, tipo_periodo=None):
             df_filtrado = df_filtrado[df_filtrado['TIPO_MES'].astype(str) == str(tipo_periodo)]
             
         # Obtener períodos únicos
-        periodos = [str(periodo) for periodo in df_filtrado['MES_MED'].dropna().unique()]
-        return sorted(periodos)
+        periodos_raw = [str(periodo) for periodo in df_filtrado['MES_MED'].dropna().unique()]
+        periodos_sin_orden = sorted(periodos_raw)
+        # APLICAR ORDEN CRONOLÓGICO
+        periodos = ordenar_periodos_cronologicamente(periodos_sin_orden)
+        return periodos
     
     return []  # Retornar lista vacía, la interfaz manejará este caso
 
@@ -934,13 +960,13 @@ def grafico_por_marcas(df, tipo_periodo=None, periodo_especifico=None, pregunta=
 # Funciones para el gráfico evolutivo de marca
 def obtener_todos_periodos(dfs):
     """
-    Obtiene todos los períodos disponibles de todos los DataFrames proporcionados.
+    Obtiene todos los períodos disponibles de todos los DataFrames proporcionados - CON ORDEN CRONOLÓGICO.
     
     Args:
         dfs: Lista de DataFrames con datos
         
     Returns:
-        Lista ordenada de todos los períodos únicos
+        Lista ordenada cronológicamente de todos los períodos únicos
     """
     periodos = set()
     
@@ -948,7 +974,10 @@ def obtener_todos_periodos(dfs):
         if df is not None and 'MES_MED' in df.columns:
             periodos.update(df['MES_MED'].dropna().astype(str).unique())
     
-    return sorted(list(periodos))
+    periodos_sin_orden = sorted(list(periodos))
+    # APLICAR ORDEN CRONOLÓGICO
+    periodos_ordenados = ordenar_periodos_cronologicamente(periodos_sin_orden)
+    return periodos_ordenados
 
 def obtener_marcas_para_evolucion(dfs):
     """
@@ -1042,15 +1071,22 @@ def grafico_evolucion_marcas(dfs, tipo_periodo, pregunta, tipo_segmento, segment
     df_combinado['FREC_PONDERADO'] = pd.to_numeric(df_combinado['FREC_PONDERADO'], errors='coerce')
     df_combinado = df_combinado.dropna(subset=['FREC_PONDERADO'])
     
-    # Obtener los últimos 10 períodos únicos (o menos si no hay suficientes)
-    todos_periodos = sorted(df_combinado['MES_MED'].unique())
+    # Obtener todos los períodos únicos y aplicar orden cronológico
+    todos_periodos_raw = sorted(df_combinado['MES_MED'].unique())
+    todos_periodos = ordenar_periodos_cronologicamente(todos_periodos_raw)
+    
+    # Tomar los últimos 10 períodos (o menos si no hay suficientes)
     ultimos_periodos = todos_periodos[-10:] if len(todos_periodos) > 10 else todos_periodos
     
     # Filtrar para mostrar solo los últimos 10 períodos
     df_combinado = df_combinado[df_combinado['MES_MED'].isin(ultimos_periodos)]
     
-    # Ordenar el DataFrame por período y marca
-    df_combinado = df_combinado.sort_values(['MES_MED', 'MARCA'])
+    # Crear un mapeo para ordenar el eje X según el orden cronológico
+    orden_x = {periodo: i for i, periodo in enumerate(ultimos_periodos)}
+    df_combinado['orden_x'] = df_combinado['MES_MED'].map(orden_x)
+    
+    # Ordenar el DataFrame por orden cronológico y marca
+    df_combinado = df_combinado.sort_values(['orden_x', 'MARCA'])
     
     # Obtener el tamaño muestral (N) para cada período (no por marca)
     n_values = {}
@@ -1092,6 +1128,12 @@ def grafico_evolucion_marcas(dfs, tipo_periodo, pregunta, tipo_segmento, segment
             'FREC_PONDERADO': 'Frecuencia Ponderada (%)',
             'MARCA': 'Marca'
         }
+    )
+    
+    # Configurar el orden del eje X para que respete el orden cronológico
+    fig.update_xaxes(
+        categoryorder='array',
+        categoryarray=ultimos_periodos
     )
     
     # Ajustar diseño
