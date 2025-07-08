@@ -166,86 +166,87 @@ Habitualidad,Mar/Abr,MUT,ZONA2,RM,100.0,80,80,Bimensual
 Habitualidad,Mar/Abr,MUT,NSEXESOMAR_COD,C1,46.4,48,80,Bimensual
 Habitualidad,Mar/Abr,MUT,NSEXESOMAR_COD,C2,32.6,22,80,Bimensual
 Habitualidad,Mar/Abr,MUT,NSEXESOMAR_COD,C3,21.0,10,80,Bimensual
-Habitualidad,May/Jun,Cenco Malls,SEXO,Hombre,40.1,50,195,Bimensual
-Habitualidad,May/Jun,Cenco Malls,SEXO,Mujer,59.9,145,195,Bimensual
-Habitualidad,May/Jun,Cenco Malls,RANGOEDAD,18-34 años,41.8,74,195,Bimensual
-Habitualidad,May/Jun,Cenco Malls,RANGOEDAD,35-49 años,33.2,75,195,Bimensual
-Habitualidad,May/Jun,Cenco Malls,RANGOEDAD,50-65 años,25.0,46,195,Bimensual
-Habitualidad,May/Jun,Cenco Malls,ZONA_RM,RM ORIENTE,33.0,52,195,Bimensual
-Habitualidad,May/Jun,Cenco Malls,ZONA_RM,RM SUR ORIENTE,37.4,42,195,Bimensual
-Habitualidad,May/Jun,Cenco Malls,ZONA_RM,RM CENTRO PONIENTE,29.6,37,195,Bimensual
-Habitualidad,May/Jun,Cenco Malls,ZONA2,RM,62.3,131,195,Bimensual
-Habitualidad,May/Jun,Cenco Malls,ZONA2,Regiones,37.7,64,195,Bimensual
-Habitualidad,May/Jun,Cenco Malls,ZONA_REGIONES,Gran Valparaíso,21.5,12,195,Bimensual
-Habitualidad,May/Jun,Cenco Malls,ZONA_REGIONES,Antofagasta,4.1,2,195,Bimensual
-Habitualidad,May/Jun,Cenco Malls,ZONA_REGIONES,Rancagua,10.6,6,195,Bimensual
-Habitualidad,May/Jun,Cenco Malls,ZONA_REGIONES,Temuco,30.1,21,195,Bimensual
-Habitualidad,May/Jun,Cenco Malls,ZONA_REGIONES,Osorno,33.7,23,195,Bimensual
-Habitualidad,May/Jun,Cenco Malls,NSEXESOMAR_COD,C1,30.8,83,195,Bimensual
-Habitualidad,May/Jun,Cenco Malls,NSEXESOMAR_COD,C2,34.4,65,195,Bimensual
-Habitualidad,May/Jun,Cenco Malls,NSEXESOMAR_COD,C3,34.8,47,195,Bimensual
-Habitualidad,May/Jun,Mallplaza,SEXO,Hombre,46.5,55,172,Bimensual
-Habitualidad,May/Jun,Mallplaza,SEXO,Mujer,53.5,117,172,Bimensual
-Habitualidad,May/Jun,Mallplaza,RANGOEDAD,18-34 años,44.7,68,172,Bimensual
-Habitualidad,May/Jun,Mallplaza,RANGOEDAD,35-49 años,28.0,59,172,Bimensual
-Habitualidad,May/Jun,Mallplaza,RANGOEDAD,50-65 años,27.3,45,172,Bimensual
-Habitualidad,May/Jun,Mallplaza,ZONA_RM,RM ORIENTE,19.4,34,172,Bimensual
-Habitualidad,May/Jun,Mallplaza,ZONA_RM,RM SUR ORIENTE,50.2,72,172,Bimensual
-Habitualidad,May/Jun,Mallplaza,ZONA_RM,RM CENTRO PONIENTE,30.4,42,172,Bimensual
-Habitualidad,May/Jun,Mallplaza,ZONA2,RM,81.3,148,172,Bimensual
-Habitualidad,May/Jun,Mallplaza,ZONA2,Regiones,18.7,24,172,Bimensual
-Habitualidad,May/Jun,Mallplaza,ZONA_REGIONES,Gran Valparaíso,32.7,7,172,Bimensual
-Habitualidad,May/Jun,Mallplaza,ZONA_REGIONES,Antofagasta,40.6,8,172,Bimensual
-Habitualidad,May/Jun,Mallplaza,ZONA_REGIONES,Rancagua,11.0,3,172,Bimensual
-Habitualidad,May/Jun,Mallplaza,ZONA_REGIONES,Temuco,12.3,4,172,Bimensual
-Habitualidad,May/Jun,Mallplaza,ZONA_REGIONES,Osorno,3.4,2,172,Bimensual
-Habitualidad,May/Jun,Mallplaza,NSEXESOMAR_COD,C1,25.2,59,172,Bimensual
-Habitualidad,May/Jun,Mallplaza,NSEXESOMAR_COD,C2,31.1,58,172,Bimensual
-Habitualidad,May/Jun,Mallplaza,NSEXESOMAR_COD,C3,43.7,55,172,Bimensual
-Habitualidad,May/Jun,Mall Arauco,SEXO,Hombre,52.2,44,123,Bimensual
-Habitualidad,May/Jun,Mall Arauco,SEXO,Mujer,47.8,79,123,Bimensual
-Habitualidad,May/Jun,Mall Arauco,RANGOEDAD,18-34 años,28.9,32,123,Bimensual
-Habitualidad,May/Jun,Mall Arauco,RANGOEDAD,35-49 años,35.6,54,123,Bimensual
-Habitualidad,May/Jun,Mall Arauco,RANGOEDAD,50-65 años,35.5,37,123,Bimensual
-Habitualidad,May/Jun,Mall Arauco,ZONA_RM,RM ORIENTE,23.6,30,123,Bimensual
-Habitualidad,May/Jun,Mall Arauco,ZONA_RM,RM SUR ORIENTE,22.2,20,123,Bimensual
-Habitualidad,May/Jun,Mall Arauco,ZONA_RM,RM CENTRO PONIENTE,54.2,44,123,Bimensual
-Habitualidad,May/Jun,Mall Arauco,ZONA2,RM,66.7,94,123,Bimensual
-Habitualidad,May/Jun,Mall Arauco,ZONA2,Regiones,33.3,29,123,Bimensual
-Habitualidad,May/Jun,Mall Arauco,ZONA_REGIONES,Gran Valparaíso,71.7,20,123,Bimensual
-Habitualidad,May/Jun,Mall Arauco,ZONA_REGIONES,Antofagasta,3.5,1,123,Bimensual
-Habitualidad,May/Jun,Mall Arauco,ZONA_REGIONES,Rancagua,4.0,1,123,Bimensual
-Habitualidad,May/Jun,Mall Arauco,ZONA_REGIONES,Temuco,15.9,5,123,Bimensual
-Habitualidad,May/Jun,Mall Arauco,ZONA_REGIONES,Osorno,4.9,2,123,Bimensual
-Habitualidad,May/Jun,Mall Arauco,NSEXESOMAR_COD,C1,29.7,52,123,Bimensual
-Habitualidad,May/Jun,Mall Arauco,NSEXESOMAR_COD,C2,35.8,39,123,Bimensual
-Habitualidad,May/Jun,Mall Arauco,NSEXESOMAR_COD,C3,34.5,32,123,Bimensual
-Habitualidad,May/Jun,Mall Vivo,SEXO,Hombre,53.1,25,72,Bimensual
-Habitualidad,May/Jun,Mall Vivo,SEXO,Mujer,46.9,47,72,Bimensual
-Habitualidad,May/Jun,Mall Vivo,RANGOEDAD,18-34 años,40.3,24,72,Bimensual
-Habitualidad,May/Jun,Mall Vivo,RANGOEDAD,35-49 años,29.6,29,72,Bimensual
-Habitualidad,May/Jun,Mall Vivo,RANGOEDAD,50-65 años,30.1,19,72,Bimensual
-Habitualidad,May/Jun,Mall Vivo,ZONA_RM,RM ORIENTE,12.7,10,72,Bimensual
-Habitualidad,May/Jun,Mall Vivo,ZONA_RM,RM SUR ORIENTE,41.1,21,72,Bimensual
-Habitualidad,May/Jun,Mall Vivo,ZONA_RM,RM CENTRO PONIENTE,46.2,19,72,Bimensual
-Habitualidad,May/Jun,Mall Vivo,ZONA2,RM,64.0,50,72,Bimensual
-Habitualidad,May/Jun,Mall Vivo,ZONA2,Regiones,36.0,22,72,Bimensual
-Habitualidad,May/Jun,Mall Vivo,ZONA_REGIONES,Gran Valparaíso,5.6,1,72,Bimensual
-Habitualidad,May/Jun,Mall Vivo,ZONA_REGIONES,Rancagua,33.8,6,72,Bimensual
-Habitualidad,May/Jun,Mall Vivo,ZONA_REGIONES,Temuco,55.9,14,72,Bimensual
-Habitualidad,May/Jun,Mall Vivo,ZONA_REGIONES,Osorno,4.7,1,72,Bimensual
-Habitualidad,May/Jun,Mall Vivo,NSEXESOMAR_COD,C1,18.4,24,72,Bimensual
-Habitualidad,May/Jun,Mall Vivo,NSEXESOMAR_COD,C2,36.2,25,72,Bimensual
-Habitualidad,May/Jun,Mall Vivo,NSEXESOMAR_COD,C3,45.4,23,72,Bimensual
-Habitualidad,May/Jun,MUT,SEXO,Hombre,28.3,8,47,Bimensual
-Habitualidad,May/Jun,MUT,SEXO,Mujer,71.7,39,47,Bimensual
-Habitualidad,May/Jun,MUT,RANGOEDAD,18-34 años,64.6,24,47,Bimensual
-Habitualidad,May/Jun,MUT,RANGOEDAD,35-49 años,16.9,15,47,Bimensual
-Habitualidad,May/Jun,MUT,RANGOEDAD,50-65 años,18.5,8,47,Bimensual
-Habitualidad,May/Jun,MUT,ZONA_RM,RM ORIENTE,43.3,23,47,Bimensual
-Habitualidad,May/Jun,MUT,ZONA_RM,RM SUR ORIENTE,27.2,11,47,Bimensual
-Habitualidad,May/Jun,MUT,ZONA_RM,RM CENTRO PONIENTE,29.5,13,47,Bimensual
-Habitualidad,May/Jun,MUT,ZONA2,RM,100.0,47,47,Bimensual
-Habitualidad,May/Jun,MUT,NSEXESOMAR_COD,C1,48.8,28,47,Bimensual
-Habitualidad,May/Jun,MUT,NSEXESOMAR_COD,C2,28.1,12,47,Bimensual
-Habitualidad,May/Jun,MUT,NSEXESOMAR_COD,C3,23.1,7,47,Bimensual
+Habitualidad,May/Jun,Cenco Malls,SEXO,Hombre,43.3,105,350,Bimensual
+Habitualidad,May/Jun,Cenco Malls,SEXO,Mujer,56.7,245,350,Bimensual
+Habitualidad,May/Jun,Cenco Malls,RANGOEDAD,18-34 años,40.7,137,350,Bimensual
+Habitualidad,May/Jun,Cenco Malls,RANGOEDAD,35-49 años,32.7,138,350,Bimensual
+Habitualidad,May/Jun,Cenco Malls,RANGOEDAD,50-65 años,26.6,75,350,Bimensual
+Habitualidad,May/Jun,Cenco Malls,ZONA_RM,RM ORIENTE,39.0,91,350,Bimensual
+Habitualidad,May/Jun,Cenco Malls,ZONA_RM,RM SUR ORIENTE,36.4,75,350,Bimensual
+Habitualidad,May/Jun,Cenco Malls,ZONA_RM,RM CENTRO PONIENTE,24.6,54,350,Bimensual
+Habitualidad,May/Jun,Cenco Malls,ZONA2,RM,64.0,220,350,Bimensual
+Habitualidad,May/Jun,Cenco Malls,ZONA2,Regiones,36.0,130,350,Bimensual
+Habitualidad,May/Jun,Cenco Malls,ZONA_REGIONES,Gran Valparaíso,16.3,20,350,Bimensual
+Habitualidad,May/Jun,Cenco Malls,ZONA_REGIONES,Antofagasta,7.0,7,350,Bimensual
+Habitualidad,May/Jun,Cenco Malls,ZONA_REGIONES,Rancagua,19.1,21,350,Bimensual
+Habitualidad,May/Jun,Cenco Malls,ZONA_REGIONES,Temuco,29.3,45,350,Bimensual
+Habitualidad,May/Jun,Cenco Malls,ZONA_REGIONES,Osorno,28.3,37,350,Bimensual
+Habitualidad,May/Jun,Cenco Malls,NSEXESOMAR_COD,C1,32.8,152,350,Bimensual
+Habitualidad,May/Jun,Cenco Malls,NSEXESOMAR_COD,C2,32.4,117,350,Bimensual
+Habitualidad,May/Jun,Cenco Malls,NSEXESOMAR_COD,C3,34.8,81,350,Bimensual
+Habitualidad,May/Jun,Mallplaza,SEXO,Hombre,47.9,124,360,Bimensual
+Habitualidad,May/Jun,Mallplaza,SEXO,Mujer,52.1,236,360,Bimensual
+Habitualidad,May/Jun,Mallplaza,RANGOEDAD,18-34 años,42.3,148,360,Bimensual
+Habitualidad,May/Jun,Mallplaza,RANGOEDAD,35-49 años,30.2,134,360,Bimensual
+Habitualidad,May/Jun,Mallplaza,RANGOEDAD,50-65 años,27.5,78,360,Bimensual
+Habitualidad,May/Jun,Mallplaza,ZONA_RM,RM ORIENTE,26.0,71,360,Bimensual
+Habitualidad,May/Jun,Mallplaza,ZONA_RM,RM SUR ORIENTE,47.9,129,360,Bimensual
+Habitualidad,May/Jun,Mallplaza,ZONA_RM,RM CENTRO PONIENTE,26.1,68,360,Bimensual
+Habitualidad,May/Jun,Mallplaza,ZONA2,RM,75.7,268,360,Bimensual
+Habitualidad,May/Jun,Mallplaza,ZONA2,Regiones,24.3,92,360,Bimensual
+Habitualidad,May/Jun,Mallplaza,ZONA_REGIONES,Gran Valparaíso,17.2,12,360,Bimensual
+Habitualidad,May/Jun,Mallplaza,ZONA_REGIONES,Antofagasta,51.7,44,360,Bimensual
+Habitualidad,May/Jun,Mallplaza,ZONA_REGIONES,Rancagua,16.4,19,360,Bimensual
+Habitualidad,May/Jun,Mallplaza,ZONA_REGIONES,Temuco,6.7,8,360,Bimensual
+Habitualidad,May/Jun,Mallplaza,ZONA_REGIONES,Osorno,8.0,9,360,Bimensual
+Habitualidad,May/Jun,Mallplaza,NSEXESOMAR_COD,C1,23.1,121,360,Bimensual
+Habitualidad,May/Jun,Mallplaza,NSEXESOMAR_COD,C2,34.9,132,360,Bimensual
+Habitualidad,May/Jun,Mallplaza,NSEXESOMAR_COD,C3,42.0,107,360,Bimensual
+Habitualidad,May/Jun,Mall Arauco,SEXO,Hombre,53.7,86,225,Bimensual
+Habitualidad,May/Jun,Mall Arauco,SEXO,Mujer,46.3,139,225,Bimensual
+Habitualidad,May/Jun,Mall Arauco,RANGOEDAD,18-34 años,30.5,64,225,Bimensual
+Habitualidad,May/Jun,Mall Arauco,RANGOEDAD,35-49 años,34.0,100,225,Bimensual
+Habitualidad,May/Jun,Mall Arauco,RANGOEDAD,50-65 años,35.5,61,225,Bimensual
+Habitualidad,May/Jun,Mall Arauco,ZONA_RM,RM ORIENTE,29.8,55,225,Bimensual
+Habitualidad,May/Jun,Mall Arauco,ZONA_RM,RM SUR ORIENTE,17.0,27,225,Bimensual
+Habitualidad,May/Jun,Mall Arauco,ZONA_RM,RM CENTRO PONIENTE,53.2,74,225,Bimensual
+Habitualidad,May/Jun,Mall Arauco,ZONA2,RM,67.8,156,225,Bimensual
+Habitualidad,May/Jun,Mall Arauco,ZONA2,Regiones,32.2,69,225,Bimensual
+Habitualidad,May/Jun,Mall Arauco,ZONA_REGIONES,Gran Valparaíso,61.5,39,225,Bimensual
+Habitualidad,May/Jun,Mall Arauco,ZONA_REGIONES,Antofagasta,4.7,4,225,Bimensual
+Habitualidad,May/Jun,Mall Arauco,ZONA_REGIONES,Rancagua,5.4,3,225,Bimensual
+Habitualidad,May/Jun,Mall Arauco,ZONA_REGIONES,Temuco,15.4,11,225,Bimensual
+Habitualidad,May/Jun,Mall Arauco,ZONA_REGIONES,Osorno,13.0,12,225,Bimensual
+Habitualidad,May/Jun,Mall Arauco,NSEXESOMAR_COD,C1,25.4,83,225,Bimensual
+Habitualidad,May/Jun,Mall Arauco,NSEXESOMAR_COD,C2,35.8,81,225,Bimensual
+Habitualidad,May/Jun,Mall Arauco,NSEXESOMAR_COD,C3,38.8,61,225,Bimensual
+Habitualidad,May/Jun,Mall Vivo,SEXO,Hombre,50.1,59,162,Bimensual
+Habitualidad,May/Jun,Mall Vivo,SEXO,Mujer,49.9,103,162,Bimensual
+Habitualidad,May/Jun,Mall Vivo,RANGOEDAD,18-34 años,36.9,57,162,Bimensual
+Habitualidad,May/Jun,Mall Vivo,RANGOEDAD,35-49 años,31.5,67,162,Bimensual
+Habitualidad,May/Jun,Mall Vivo,RANGOEDAD,50-65 años,31.6,38,162,Bimensual
+Habitualidad,May/Jun,Mall Vivo,ZONA_RM,RM ORIENTE,29.0,30,162,Bimensual
+Habitualidad,May/Jun,Mall Vivo,ZONA_RM,RM SUR ORIENTE,31.9,32,162,Bimensual
+Habitualidad,May/Jun,Mall Vivo,ZONA_RM,RM CENTRO PONIENTE,39.1,35,162,Bimensual
+Habitualidad,May/Jun,Mall Vivo,ZONA2,RM,62.3,97,162,Bimensual
+Habitualidad,May/Jun,Mall Vivo,ZONA2,Regiones,37.7,65,162,Bimensual
+Habitualidad,May/Jun,Mall Vivo,ZONA_REGIONES,Gran Valparaíso,5.2,3,162,Bimensual
+Habitualidad,May/Jun,Mall Vivo,ZONA_REGIONES,Antofagasta,4.7,3,162,Bimensual
+Habitualidad,May/Jun,Mall Vivo,ZONA_REGIONES,Rancagua,40.7,24,162,Bimensual
+Habitualidad,May/Jun,Mall Vivo,ZONA_REGIONES,Temuco,42.6,31,162,Bimensual
+Habitualidad,May/Jun,Mall Vivo,ZONA_REGIONES,Osorno,6.8,4,162,Bimensual
+Habitualidad,May/Jun,Mall Vivo,NSEXESOMAR_COD,C1,22.7,55,162,Bimensual
+Habitualidad,May/Jun,Mall Vivo,NSEXESOMAR_COD,C2,38.4,61,162,Bimensual
+Habitualidad,May/Jun,Mall Vivo,NSEXESOMAR_COD,C3,38.9,46,162,Bimensual
+Habitualidad,May/Jun,MUT,SEXO,Hombre,40.6,26,100,Bimensual
+Habitualidad,May/Jun,MUT,SEXO,Mujer,59.4,74,100,Bimensual
+Habitualidad,May/Jun,MUT,RANGOEDAD,18-34 años,55.1,50,100,Bimensual
+Habitualidad,May/Jun,MUT,RANGOEDAD,35-49 años,22.1,32,100,Bimensual
+Habitualidad,May/Jun,MUT,RANGOEDAD,50-65 años,22.8,18,100,Bimensual
+Habitualidad,May/Jun,MUT,ZONA_RM,RM ORIENTE,48.4,50,100,Bimensual
+Habitualidad,May/Jun,MUT,ZONA_RM,RM SUR ORIENTE,27.1,25,100,Bimensual
+Habitualidad,May/Jun,MUT,ZONA_RM,RM CENTRO PONIENTE,24.5,25,100,Bimensual
+Habitualidad,May/Jun,MUT,ZONA2,RM,100.0,100,100,Bimensual
+Habitualidad,May/Jun,MUT,NSEXESOMAR_COD,C1,39.7,53,100,Bimensual
+Habitualidad,May/Jun,MUT,NSEXESOMAR_COD,C2,31.9,29,100,Bimensual
+Habitualidad,May/Jun,MUT,NSEXESOMAR_COD,C3,28.4,18,100,Bimensual
