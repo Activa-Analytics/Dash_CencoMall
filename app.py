@@ -19,7 +19,14 @@ from visualizaciones import (
     grafico_por_marcas,
     obtener_todos_periodos,
     obtener_marcas_para_evolucion,
-    grafico_evolucion_marcas
+    grafico_evolucion_marcas,
+    # Nuevas funciones para Indicador Dimensiones
+    obtener_tipos_periodos_indice,
+    obtener_periodos_especificos_indice,
+    obtener_tipos_segmentos_indice,
+    obtener_segmentos_indice,
+    grafico_indice_por_marcas,
+    grafico_evolucion_indice_marcas
 )
 
 # ORDEN CRONOLÓGICO DE LOS MESES
@@ -278,7 +285,8 @@ else:
                 "demograficos_mensual": None,
                 "demograficos_bimensual": None,
                 "mensual": {},
-                "bimensual": {}
+                "bimensual": {},
+                "indice_bimensual": None  # Nuevo campo para los datos de índice
             }
             
             # Lista de nombres de archivos base (sin sufijo)
@@ -289,8 +297,6 @@ else:
                 "tiendas", 
                 "preocupacion", 
                 "seguridad", 
-                "experiencia", 
-                "humano",
                 "demograficos",
                 "netos"
             ]
@@ -315,6 +321,17 @@ else:
                         datos["demografico_bimensual"]['TIPO_MES'] = 'Bimensual'
             except Exception as e:
                 st.warning(f"No se pudo cargar el archivo demografico_bimensual.csv: {e}")
+            
+            # Cargar datos de índice bimensual
+            try:
+                ruta_indice_bimensual = "data/output/indice_bimensual.csv"
+                if os.path.exists(ruta_indice_bimensual):
+                    datos["indice_bimensual"] = pd.read_csv(ruta_indice_bimensual)
+                    # Asegurarse de que tenga la columna TIPO_MES
+                    if 'TIPO_MES' not in datos["indice_bimensual"].columns:
+                        datos["indice_bimensual"]['TIPO_MES'] = 'Bimensual'
+            except Exception as e:
+                st.warning(f"No se pudo cargar el archivo indice_bimensual.csv: {e}")
             
             # Cargar datos mensuales
             for nombre in nombres_archivos:
@@ -389,7 +406,7 @@ else:
         # Selección de página
         pagina = st.radio(
             "Seleccione el tipo de visualización:",
-            ["Perfilamiento Demográfico", "Gráfico por Marcas"],
+            ["Perfilamiento Demográfico", "Gráfico por Marcas", "Indicador Dimensiones"],
             key="navegacion_principal"
         )
         
@@ -994,6 +1011,185 @@ else:
                             st.plotly_chart(fig_evol, use_container_width=True)
                         else:
                             st.warning("No hay suficientes datos disponibles para generar el gráfico evolutivo con los filtros seleccionados.")
+
+    elif pagina == "Indicador Dimensiones":
+        st.header("Indicador Dimensiones")
+        
+        # Verificar que tengamos los datos de índice
+        if data["indice_bimensual"] is None:
+            st.error("No se encontraron datos de índice bimensual. Verifica que el archivo 'indice_bimensual.csv' esté en la carpeta 'data/output/'.")
+        else:
+            df_indice = data["indice_bimensual"]
+            
+            # Descripción de la sección
+            st.markdown("""
+            Esta sección muestra el índice ponderado de dimensiones por marcas. El índice combina las valoraciones 
+            de las dimensiones Entretencion, Bienestar, Impecable y Humana en un indicador único.
+            """)
+            
+            # -------------------------------------------------
+            # Gráfico de Índice Ponderado por Marcas
+            # -------------------------------------------------
+            st.subheader("Índice Ponderado por Marcas")
+            
+            # Filtros para el gráfico de índice
+            indice_container = st.container()
+            
+            with indice_container:
+                # Primera fila de filtros - 2 columnas
+                col1, col2 = st.columns(2)
+                
+                # Filtro de tipo de período
+                with col1:
+                    indice_tipos_periodos = obtener_tipos_periodos_indice(df_indice)
+                    indice_tipo_periodo = st.selectbox(
+                        "Tipo de período",
+                        options=indice_tipos_periodos,
+                        index=0 if indice_tipos_periodos else 0,
+                        key="indice_tipo_periodo"
+                    )
+                
+                # Filtro de período específico - CON ORDEN CRONOLÓGICO
+                with col2:
+                    indice_periodos_raw = obtener_periodos_especificos_indice(df_indice, indice_tipo_periodo)
+                    indice_periodos = ordenar_periodos_cronologicamente(indice_periodos_raw)
+                    indice_periodo = st.selectbox(
+                        "Período específico",
+                        options=indice_periodos,
+                        index=len(indice_periodos)-1 if indice_periodos else 0,
+                        key="indice_periodo_especifico"
+                    )
+                
+                # Segunda fila de filtros - 2 columnas
+                col3, col4 = st.columns(2)
+                
+                # Filtro de tipo de segmento
+                with col3:
+                    indice_tipos_segmento = obtener_tipos_segmentos_indice(df_indice, indice_tipo_periodo, indice_periodo)
+                    indice_tipo_segmento = st.selectbox(
+                        "Tipo de segmento",
+                        options=indice_tipos_segmento,
+                        index=0 if indice_tipos_segmento else 0,
+                        key="indice_tipo_segmento"
+                    )
+                
+                # Filtro de segmento específico
+                with col4:
+                    indice_segmentos = obtener_segmentos_indice(df_indice, indice_tipo_periodo, indice_periodo, indice_tipo_segmento)
+                    indice_segmento = st.selectbox(
+                        "Segmento",
+                        options=indice_segmentos,
+                        index=0 if indice_segmentos else 0,
+                        key="indice_segmento"
+                    )
+            
+            # Generar y mostrar el gráfico de índice ponderado
+            fig_indice = grafico_indice_por_marcas(
+                df_indice, 
+                indice_tipo_periodo, 
+                indice_periodo, 
+                indice_tipo_segmento, 
+                indice_segmento
+            )
+            
+            if fig_indice:
+                st.plotly_chart(fig_indice, use_container_width=True)
+            else:
+                st.warning("No hay datos del índice disponibles para los filtros seleccionados.")
+            
+            st.markdown("---")
+            
+            # -------------------------------------------------
+            # Gráfico Evolutivo del Índice Ponderado
+            # -------------------------------------------------
+            st.subheader("Gráfico Evolutivo del Índice Ponderado")
+            
+            # Descripción del gráfico evolutivo
+            st.markdown("""
+            Esta sección muestra la evolución temporal del índice ponderado para las marcas seleccionadas.
+            Se muestran los últimos 10 períodos disponibles.
+            """)
+            
+            # Filtros para el gráfico evolutivo del índice
+            evol_indice_container = st.container()
+            
+            with evol_indice_container:
+                # Primera fila de filtros
+                col1, col2 = st.columns(2)
+                
+                # Filtro de tipo de período
+                with col1:
+                    evol_indice_tipo_periodo = st.selectbox(
+                        "Tipo de período",
+                        options=indice_tipos_periodos,
+                        index=0 if indice_tipos_periodos else 0,
+                        key="evolucion_indice_tipo_periodo"
+                    )
+                
+                # Filtro de tipo de segmento
+                with col2:
+                    evol_indice_tipos_segmento = obtener_tipos_segmentos_indice(
+                        df_indice, evol_indice_tipo_periodo
+                    )
+                    evol_indice_tipo_segmento = st.selectbox(
+                        "Tipo de segmento",
+                        options=evol_indice_tipos_segmento,
+                        index=0 if evol_indice_tipos_segmento else 0,
+                        key="evolucion_indice_tipo_segmento"
+                    )
+                
+                # Segunda fila de filtros
+                col3, col4 = st.columns(2)
+                
+                # Filtro de segmento específico
+                with col3:
+                    evol_indice_segmentos = obtener_segmentos_indice(
+                        df_indice, evol_indice_tipo_periodo, 
+                        tipo_segmento=evol_indice_tipo_segmento
+                    )
+                    evol_indice_segmento = st.selectbox(
+                        "Segmento",
+                        options=evol_indice_segmentos,
+                        index=0 if evol_indice_segmentos else 0,
+                        key="evolucion_indice_segmento"
+                    )
+                
+                # Selección de marcas (multiselect)
+                with col4:
+                    # Obtener todas las marcas disponibles en el dataset de índice
+                    todas_marcas_indice = sorted(df_indice['MARCA'].unique()) if 'MARCA' in df_indice.columns else []
+                    
+                    # Preseleccionar Cenco Malls y Mallplaza si están disponibles
+                    marcas_default_indice = []
+                    if "Cenco Malls" in todas_marcas_indice:
+                        marcas_default_indice.append("Cenco Malls")
+                    if "Mallplaza" in todas_marcas_indice:
+                        marcas_default_indice.append("Mallplaza")
+                    
+                    evol_indice_marcas = st.multiselect(
+                        "Marcas a mostrar",
+                        options=todas_marcas_indice,
+                        default=marcas_default_indice,
+                        key="evolucion_indice_marcas"
+                    )
+            
+            # Si no se seleccionó ninguna marca, mostrar advertencia
+            if not evol_indice_marcas:
+                st.warning("Seleccione al menos una marca para mostrar el gráfico.")
+            else:
+                # Generar y mostrar el gráfico evolutivo del índice
+                fig_evol_indice = grafico_evolucion_indice_marcas(
+                    df_indice, 
+                    evol_indice_tipo_periodo, 
+                    evol_indice_tipo_segmento, 
+                    evol_indice_segmento, 
+                    evol_indice_marcas
+                )
+                
+                if fig_evol_indice:
+                    st.plotly_chart(fig_evol_indice, use_container_width=True)
+                else:
+                    st.warning("No hay suficientes datos disponibles para generar el gráfico evolutivo del índice con los filtros seleccionados.")
 
 # Información sobre el dashboard
 st.sidebar.markdown("---")

@@ -1,463 +1,1156 @@
 ﻿PREGUNTA,MES_MED,SEGMENTO,TIPO_SEGMENTO,MARCA,FREC_PONDERADO,N,DIMENSION,TIPO_MES
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM ORIENTE,ZONA_RM,Cenco Malls,22.6,151,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM ORIENTE,ZONA_RM,Mallplaza,20.8,151,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Arauco,24.9,151,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Vivo,15.8,151,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Open,13.6,151,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM ORIENTE,ZONA_RM,MUT,18.7,151,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Paseo,11.6,151,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,37.3,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,44.9,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,23.1,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,16.8,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,9.7,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM SUR ORIENTE,ZONA_RM,MUT,20.3,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,12.8,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,25.7,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,21.9,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,31.0,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,9.1,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,9.0,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,15.0,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,8.7,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM,ZONA2,Cenco Malls,29.2,451,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM,ZONA2,Mallplaza,30.3,451,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM,ZONA2,Mall Arauco,26.4,451,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM,ZONA2,Mall Vivo,13.8,451,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM,ZONA2,Mall Open,10.5,451,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM,ZONA2,MUT,18.0,451,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,RM,ZONA2,Mall Paseo,11.0,451,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Regiones,ZONA2,Cenco Malls,35.5,302,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Regiones,ZONA2,Mallplaza,29.2,302,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Regiones,ZONA2,Mall Arauco,21.6,302,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Regiones,ZONA2,Mall Vivo,13.7,302,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Regiones,ZONA2,Mall Open,16.6,302,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Regiones,ZONA2,MUT,4.9,302,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Regiones,ZONA2,Mall Paseo,18.7,302,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,25.2,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,21.3,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,42.4,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,6.5,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,11.2,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,MUT,5.2,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,27.0,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,17.1,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Antofagasta,ZONA_REGIONES,Mallplaza,63.1,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,23.1,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,12.1,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Open,13.7,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Antofagasta,ZONA_REGIONES,MUT,4.6,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,29.5,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Rancagua,ZONA_REGIONES,Cenco Malls,36.2,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Rancagua,ZONA_REGIONES,Mallplaza,20.4,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Arauco,12.4,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Vivo,12.8,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Open,42.0,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Rancagua,ZONA_REGIONES,MUT,7.3,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Paseo,13.7,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Temuco,ZONA_REGIONES,Cenco Malls,50.7,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Temuco,ZONA_REGIONES,Mallplaza,12.4,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Temuco,ZONA_REGIONES,Mall Arauco,9.6,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Temuco,ZONA_REGIONES,Mall Vivo,33.6,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Temuco,ZONA_REGIONES,Mall Open,6.3,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Temuco,ZONA_REGIONES,MUT,5.2,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Temuco,ZONA_REGIONES,Mall Paseo,11.9,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Osorno,ZONA_REGIONES,Cenco Malls,50.9,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Osorno,ZONA_REGIONES,Mallplaza,25.0,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Osorno,ZONA_REGIONES,Mall Arauco,21.1,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Osorno,ZONA_REGIONES,Mall Vivo,3.5,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Osorno,ZONA_REGIONES,Mall Open,7.6,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Osorno,ZONA_REGIONES,MUT,1.9,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Osorno,ZONA_REGIONES,Mall Paseo,10.2,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Total,Total,Cenco Malls,31.6,753,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Total,Total,Mallplaza,29.9,753,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Total,Total,Mall Arauco,24.6,753,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Total,Total,Mall Vivo,13.8,753,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Total,Total,Mall Open,12.8,753,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Total,Total,MUT,13.1,753,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Ene/Feb,Total,Total,Mall Paseo,13.9,753,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM ORIENTE,ZONA_RM,Cenco Malls,33.9,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM ORIENTE,ZONA_RM,Mallplaza,26.6,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Arauco,33.2,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Vivo,12.6,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Open,10.1,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM ORIENTE,ZONA_RM,MUT,18.4,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Paseo,12.1,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,21.1,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,39.4,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,14.9,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,6.4,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,7.7,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM SUR ORIENTE,ZONA_RM,MUT,11.3,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,9.1,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,27.1,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,33.8,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,31.1,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,14.9,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,7.4,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,13.3,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,8.1,150,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM,ZONA2,Cenco Malls,27.1,450,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM,ZONA2,Mallplaza,33.6,450,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM,ZONA2,Mall Arauco,26.1,450,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM,ZONA2,Mall Vivo,11.2,450,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM,ZONA2,Mall Open,8.3,450,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM,ZONA2,MUT,14.1,450,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,RM,ZONA2,Mall Paseo,9.7,450,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Regiones,ZONA2,Cenco Malls,29.7,301,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Regiones,ZONA2,Mallplaza,41.1,301,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Regiones,ZONA2,Mall Arauco,23.1,301,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Regiones,ZONA2,Mall Vivo,18.3,301,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Regiones,ZONA2,Mall Open,18.7,301,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Regiones,ZONA2,MUT,6.6,301,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Regiones,ZONA2,Mall Paseo,19.9,301,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,14.1,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,28.6,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,39.9,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,12.0,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,16.9,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,MUT,6.3,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,16.1,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,18.7,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Antofagasta,ZONA_REGIONES,Mallplaza,70.5,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,24.3,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,12.1,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Open,9.7,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Antofagasta,ZONA_REGIONES,MUT,0.0,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,27.5,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Rancagua,ZONA_REGIONES,Cenco Malls,27.6,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Rancagua,ZONA_REGIONES,Mallplaza,29.9,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Arauco,12.2,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Vivo,17.9,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Open,33.4,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Rancagua,ZONA_REGIONES,MUT,10.7,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Paseo,14.3,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Temuco,ZONA_REGIONES,Cenco Malls,47.2,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Temuco,ZONA_REGIONES,Mallplaza,33.7,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Temuco,ZONA_REGIONES,Mall Arauco,19.0,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Temuco,ZONA_REGIONES,Mall Vivo,34.3,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Temuco,ZONA_REGIONES,Mall Open,18.8,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Temuco,ZONA_REGIONES,MUT,12.7,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Temuco,ZONA_REGIONES,Mall Paseo,12.1,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Osorno,ZONA_REGIONES,Cenco Malls,45.6,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Osorno,ZONA_REGIONES,Mallplaza,39.0,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Osorno,ZONA_REGIONES,Mall Arauco,19.1,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Osorno,ZONA_REGIONES,Mall Vivo,18.1,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Osorno,ZONA_REGIONES,Mall Open,15.3,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Osorno,ZONA_REGIONES,MUT,4.5,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Osorno,ZONA_REGIONES,Mall Paseo,28.1,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Total,Total,Cenco Malls,28.1,751,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Total,Total,Mallplaza,36.4,751,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Total,Total,Mall Arauco,25.0,751,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Total,Total,Mall Vivo,13.9,751,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Total,Total,Mall Open,12.2,751,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Total,Total,MUT,11.3,751,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),Mar/Abr,Total,Total,Mall Paseo,13.5,751,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM ORIENTE,ZONA_RM,Cenco Malls,31.9,154,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM ORIENTE,ZONA_RM,Mallplaza,31.0,154,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM ORIENTE,ZONA_RM,Mall Arauco,23.8,154,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM ORIENTE,ZONA_RM,Mall Vivo,12.3,154,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM ORIENTE,ZONA_RM,Mall Open,14.1,154,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM ORIENTE,ZONA_RM,MUT,22.1,154,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM ORIENTE,ZONA_RM,Mall Paseo,10.5,154,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM SUR ORIENTE,ZONA_RM,Cenco Malls,28.8,158,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM SUR ORIENTE,ZONA_RM,Mallplaza,40.1,158,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Arauco,18.0,158,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Vivo,15.8,158,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Open,7.3,158,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM SUR ORIENTE,ZONA_RM,MUT,13.3,158,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Paseo,9.1,158,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,22.5,154,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,29.4,154,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,32.2,154,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,12.3,154,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Open,7.8,154,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM CENTRO PONIENTE,ZONA_RM,MUT,14.4,154,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,9.8,154,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM,ZONA2,Cenco Malls,27.5,466,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM,ZONA2,Mallplaza,33.5,466,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM,ZONA2,Mall Arauco,24.9,466,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM,ZONA2,Mall Vivo,13.5,466,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM,ZONA2,Mall Open,9.5,466,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM,ZONA2,MUT,16.3,466,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,RM,ZONA2,Mall Paseo,9.8,466,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Regiones,ZONA2,Cenco Malls,33.6,285,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Regiones,ZONA2,Mallplaza,36.0,285,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Regiones,ZONA2,Mall Arauco,27.6,285,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Regiones,ZONA2,Mall Vivo,22.2,285,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Regiones,ZONA2,Mall Open,13.7,285,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Regiones,ZONA2,MUT,0.0,285,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Regiones,ZONA2,Mall Paseo,16.5,285,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,26.4,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mallplaza,26.6,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,49.2,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,8.5,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Open,5.4,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,19.1,60,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Antofagasta,ZONA_REGIONES,Cenco Malls,24.6,52,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Antofagasta,ZONA_REGIONES,Mallplaza,69.0,52,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Antofagasta,ZONA_REGIONES,Mall Arauco,17.7,52,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Antofagasta,ZONA_REGIONES,Mall Vivo,23.6,52,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Antofagasta,ZONA_REGIONES,Mall Open,9.8,52,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Antofagasta,ZONA_REGIONES,MUT,0.0,52,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Antofagasta,ZONA_REGIONES,Mall Paseo,19.9,52,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Rancagua,ZONA_REGIONES,Cenco Malls,22.1,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Rancagua,ZONA_REGIONES,Mallplaza,30.7,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Rancagua,ZONA_REGIONES,Mall Arauco,18.9,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Rancagua,ZONA_REGIONES,Mall Vivo,23.4,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Rancagua,ZONA_REGIONES,Mall Open,34.0,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Rancagua,ZONA_REGIONES,MUT,0.0,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Rancagua,ZONA_REGIONES,Mall Paseo,11.4,61,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Temuco,ZONA_REGIONES,Cenco Malls,50.4,63,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Temuco,ZONA_REGIONES,Mallplaza,24.7,63,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Temuco,ZONA_REGIONES,Mall Arauco,17.2,63,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Temuco,ZONA_REGIONES,Mall Vivo,39.8,63,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Temuco,ZONA_REGIONES,Mall Open,9.4,63,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Temuco,ZONA_REGIONES,MUT,0.0,63,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Temuco,ZONA_REGIONES,Mall Paseo,9.0,63,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Osorno,ZONA_REGIONES,Cenco Malls,50.0,49,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Osorno,ZONA_REGIONES,Mallplaza,29.6,49,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Osorno,ZONA_REGIONES,Mall Arauco,33.5,49,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Osorno,ZONA_REGIONES,Mall Vivo,16.8,49,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Osorno,ZONA_REGIONES,Mall Open,7.5,49,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Osorno,ZONA_REGIONES,MUT,0.0,49,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Osorno,ZONA_REGIONES,Mall Paseo,24.7,49,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Total,Total,Cenco Malls,29.7,751,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Total,Total,Mallplaza,34.4,751,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Total,Total,Mall Arauco,25.9,751,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Total,Total,Mall Vivo,16.7,751,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Total,Total,Mall Open,11.1,751,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Total,Total,MUT,10.3,751,Seguridad,Bimensual
-Buena seguridad fuera (Dimensión seguridad),May/Jun,Total,Total,Mall Paseo,12.3,751,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM ORIENTE,ZONA_RM,Cenco Malls,30.1,151,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM ORIENTE,ZONA_RM,Mallplaza,23.2,151,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Arauco,29.6,151,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Vivo,19.8,151,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Open,16.8,151,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM ORIENTE,ZONA_RM,MUT,24.9,151,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Paseo,13.9,151,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,40.6,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,38.8,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,17.5,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,21.9,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,14.7,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM SUR ORIENTE,ZONA_RM,MUT,21.9,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,15.6,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,32.7,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,33.9,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,39.5,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,14.6,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,13.4,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,12.3,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,4.8,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM,ZONA2,Cenco Malls,35.0,451,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM,ZONA2,Mallplaza,32.9,451,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM,ZONA2,Mall Arauco,28.5,451,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM,ZONA2,Mall Vivo,18.8,451,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM,ZONA2,Mall Open,14.8,451,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM,ZONA2,MUT,19.3,451,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,RM,ZONA2,Mall Paseo,11.3,451,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Regiones,ZONA2,Cenco Malls,37.7,302,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Regiones,ZONA2,Mallplaza,33.0,302,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Regiones,ZONA2,Mall Arauco,20.8,302,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Regiones,ZONA2,Mall Vivo,16.1,302,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Regiones,ZONA2,Mall Open,16.0,302,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Regiones,ZONA2,MUT,5.1,302,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Regiones,ZONA2,Mall Paseo,19.2,302,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,28.0,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,22.9,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,45.9,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,8.2,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,8.9,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,MUT,5.6,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,32.7,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,22.4,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Antofagasta,ZONA_REGIONES,Mallplaza,70.5,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,22.1,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,14.3,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Open,11.5,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Antofagasta,ZONA_REGIONES,MUT,4.6,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,22.7,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Rancagua,ZONA_REGIONES,Cenco Malls,36.9,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Rancagua,ZONA_REGIONES,Mallplaza,26.5,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Arauco,10.5,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Vivo,13.5,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Open,44.6,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Rancagua,ZONA_REGIONES,MUT,5.4,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Paseo,15.6,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Temuco,ZONA_REGIONES,Cenco Malls,48.3,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Temuco,ZONA_REGIONES,Mallplaza,16.0,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Temuco,ZONA_REGIONES,Mall Arauco,9.9,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Temuco,ZONA_REGIONES,Mall Vivo,42.3,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Temuco,ZONA_REGIONES,Mall Open,4.3,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Temuco,ZONA_REGIONES,MUT,5.4,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Temuco,ZONA_REGIONES,Mall Paseo,17.2,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Osorno,ZONA_REGIONES,Cenco Malls,55.3,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Osorno,ZONA_REGIONES,Mallplaza,24.8,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Osorno,ZONA_REGIONES,Mall Arauco,16.4,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Osorno,ZONA_REGIONES,Mall Vivo,2.0,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Osorno,ZONA_REGIONES,Mall Open,8.8,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Osorno,ZONA_REGIONES,MUT,4.6,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Osorno,ZONA_REGIONES,Mall Paseo,7.7,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Total,Total,Cenco Malls,36.0,753,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Total,Total,Mallplaza,32.9,753,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Total,Total,Mall Arauco,25.7,753,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Total,Total,Mall Vivo,17.8,753,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Total,Total,Mall Open,15.2,753,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Total,Total,MUT,14.1,753,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Ene/Feb,Total,Total,Mall Paseo,14.3,753,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM ORIENTE,ZONA_RM,Cenco Malls,33.8,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM ORIENTE,ZONA_RM,Mallplaza,32.7,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Arauco,38.5,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Vivo,14.4,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Open,12.8,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM ORIENTE,ZONA_RM,MUT,24.4,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Paseo,8.4,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,25.3,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,40.6,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,19.0,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,9.2,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,8.2,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM SUR ORIENTE,ZONA_RM,MUT,14.4,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,7.1,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,25.5,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,36.3,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,33.2,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,11.7,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,9.9,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,14.0,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,6.5,150,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM,ZONA2,Cenco Malls,27.9,450,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM,ZONA2,Mallplaza,36.7,450,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM,ZONA2,Mall Arauco,29.9,450,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM,ZONA2,Mall Vivo,11.6,450,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM,ZONA2,Mall Open,10.2,450,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM,ZONA2,MUT,17.3,450,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,RM,ZONA2,Mall Paseo,7.3,450,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Regiones,ZONA2,Cenco Malls,36.3,301,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Regiones,ZONA2,Mallplaza,41.9,301,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Regiones,ZONA2,Mall Arauco,23.5,301,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Regiones,ZONA2,Mall Vivo,14.4,301,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Regiones,ZONA2,Mall Open,18.3,301,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Regiones,ZONA2,MUT,9.1,301,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Regiones,ZONA2,Mall Paseo,18.8,301,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,21.2,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,32.8,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,39.9,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,5.7,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,14.9,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,MUT,6.9,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,21.3,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,20.3,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Antofagasta,ZONA_REGIONES,Mallplaza,74.4,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,25.0,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,8.5,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Open,10.6,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Antofagasta,ZONA_REGIONES,MUT,5.6,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,21.5,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Rancagua,ZONA_REGIONES,Cenco Malls,38.7,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Rancagua,ZONA_REGIONES,Mallplaza,24.9,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Arauco,14.3,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Vivo,21.3,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Open,36.8,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Rancagua,ZONA_REGIONES,MUT,14.4,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Paseo,12.5,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Temuco,ZONA_REGIONES,Cenco Malls,52.3,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Temuco,ZONA_REGIONES,Mallplaza,39.2,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Temuco,ZONA_REGIONES,Mall Arauco,18.8,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Temuco,ZONA_REGIONES,Mall Vivo,33.1,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Temuco,ZONA_REGIONES,Mall Open,12.5,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Temuco,ZONA_REGIONES,MUT,16.1,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Temuco,ZONA_REGIONES,Mall Paseo,11.7,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Osorno,ZONA_REGIONES,Cenco Malls,54.4,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Osorno,ZONA_REGIONES,Mallplaza,34.4,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Osorno,ZONA_REGIONES,Mall Arauco,18.7,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Osorno,ZONA_REGIONES,Mall Vivo,6.3,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Osorno,ZONA_REGIONES,Mall Open,16.0,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Osorno,ZONA_REGIONES,MUT,3.6,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Osorno,ZONA_REGIONES,Mall Paseo,26.3,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Total,Total,Cenco Malls,31.0,751,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Total,Total,Mallplaza,38.6,751,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Total,Total,Mall Arauco,27.5,751,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Total,Total,Mall Vivo,12.7,751,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Total,Total,Mall Open,13.2,751,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Total,Total,MUT,14.3,751,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),Mar/Abr,Total,Total,Mall Paseo,11.6,751,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM ORIENTE,ZONA_RM,Cenco Malls,32.7,154,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM ORIENTE,ZONA_RM,Mallplaza,28.7,154,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM ORIENTE,ZONA_RM,Mall Arauco,26.7,154,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM ORIENTE,ZONA_RM,Mall Vivo,14.2,154,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM ORIENTE,ZONA_RM,Mall Open,12.2,154,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM ORIENTE,ZONA_RM,MUT,23.8,154,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM ORIENTE,ZONA_RM,Mall Paseo,5.4,154,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM SUR ORIENTE,ZONA_RM,Cenco Malls,34.4,158,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM SUR ORIENTE,ZONA_RM,Mallplaza,42.5,158,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Arauco,19.1,158,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Vivo,15.0,158,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Open,10.2,158,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM SUR ORIENTE,ZONA_RM,MUT,16.1,158,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Paseo,14.7,158,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,27.5,154,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,31.2,154,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,35.3,154,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,14.0,154,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Open,6.1,154,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM CENTRO PONIENTE,ZONA_RM,MUT,12.2,154,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,8.4,154,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM,ZONA2,Cenco Malls,31.4,466,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM,ZONA2,Mallplaza,34.3,466,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM,ZONA2,Mall Arauco,27.2,466,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM,ZONA2,Mall Vivo,14.4,466,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM,ZONA2,Mall Open,9.4,466,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM,ZONA2,MUT,17.0,466,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,RM,ZONA2,Mall Paseo,9.6,466,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Regiones,ZONA2,Cenco Malls,35.1,285,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Regiones,ZONA2,Mallplaza,38.2,285,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Regiones,ZONA2,Mall Arauco,31.8,285,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Regiones,ZONA2,Mall Vivo,22.5,285,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Regiones,ZONA2,Mall Open,18.4,285,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Regiones,ZONA2,MUT,0.0,285,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Regiones,ZONA2,Mall Paseo,19.2,285,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,24.1,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mallplaza,36.1,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,58.3,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,12.7,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Open,7.4,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,26.3,60,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Antofagasta,ZONA_REGIONES,Cenco Malls,27.9,52,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Antofagasta,ZONA_REGIONES,Mallplaza,72.1,52,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Antofagasta,ZONA_REGIONES,Mall Arauco,26.3,52,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Antofagasta,ZONA_REGIONES,Mall Vivo,21.1,52,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Antofagasta,ZONA_REGIONES,Mall Open,13.6,52,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Antofagasta,ZONA_REGIONES,MUT,0.0,52,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Antofagasta,ZONA_REGIONES,Mall Paseo,15.7,52,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Rancagua,ZONA_REGIONES,Cenco Malls,31.8,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Rancagua,ZONA_REGIONES,Mallplaza,30.8,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Rancagua,ZONA_REGIONES,Mall Arauco,16.5,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Rancagua,ZONA_REGIONES,Mall Vivo,30.0,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Rancagua,ZONA_REGIONES,Mall Open,43.3,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Rancagua,ZONA_REGIONES,MUT,0.0,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Rancagua,ZONA_REGIONES,Mall Paseo,17.5,61,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Temuco,ZONA_REGIONES,Cenco Malls,49.9,63,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Temuco,ZONA_REGIONES,Mallplaza,23.3,63,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Temuco,ZONA_REGIONES,Mall Arauco,20.1,63,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Temuco,ZONA_REGIONES,Mall Vivo,32.8,63,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Temuco,ZONA_REGIONES,Mall Open,8.9,63,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Temuco,ZONA_REGIONES,MUT,0.0,63,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Temuco,ZONA_REGIONES,Mall Paseo,14.6,63,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Osorno,ZONA_REGIONES,Cenco Malls,46.4,49,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Osorno,ZONA_REGIONES,Mallplaza,27.5,49,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Osorno,ZONA_REGIONES,Mall Arauco,36.0,49,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Osorno,ZONA_REGIONES,Mall Vivo,15.4,49,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Osorno,ZONA_REGIONES,Mall Open,17.4,49,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Osorno,ZONA_REGIONES,MUT,0.0,49,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Osorno,ZONA_REGIONES,Mall Paseo,21.0,49,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Total,Total,Cenco Malls,32.8,751,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Total,Total,Mallplaza,35.7,751,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Total,Total,Mall Arauco,28.9,751,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Total,Total,Mall Vivo,17.4,751,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Total,Total,Mall Open,12.7,751,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Total,Total,MUT,10.7,751,Seguridad,Bimensual
-Buena seguridad dentro (Dimensión seguridad),May/Jun,Total,Total,Mall Paseo,13.2,751,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Cenco Malls,21.3,151,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mallplaza,24.6,151,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Arauco,19.2,151,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Vivo,9.4,151,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Open,9.8,151,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,MUT,28.0,151,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Paseo,8.9,151,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,41.2,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,48.6,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,27.7,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,30.6,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,16.2,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,MUT,23.9,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,21.5,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,37.0,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,46.1,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,38.0,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,21.0,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,14.6,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,20.1,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,17.4,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM,ZONA2,Cenco Malls,34.3,451,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mallplaza,41.2,451,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Arauco,29.0,451,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Vivo,21.5,451,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Open,13.9,451,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM,ZONA2,MUT,23.7,451,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Paseo,16.6,451,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Cenco Malls,40.7,302,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mallplaza,37.5,302,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Arauco,21.1,302,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Vivo,16.9,302,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Open,18.6,302,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,MUT,7.2,302,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Paseo,20.5,302,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,29.0,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,28.1,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,40.8,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,11.6,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,16.1,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,MUT,7.9,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,31.0,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,22.9,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mallplaza,73.0,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,22.0,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,11.2,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Open,8.9,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,MUT,4.6,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,23.4,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Cenco Malls,35.9,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mallplaza,39.3,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Arauco,16.8,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Vivo,20.0,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Open,56.7,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,MUT,15.3,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Paseo,22.5,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Cenco Malls,55.5,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mallplaza,16.6,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Arauco,11.3,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Vivo,37.7,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Open,5.8,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,MUT,1.7,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Paseo,10.5,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Cenco Malls,63.3,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mallplaza,25.9,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Arauco,15.1,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Vivo,4.1,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Open,3.1,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,MUT,6.2,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Paseo,14.6,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Total,Total,Cenco Malls,36.7,753,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Total,Total,Mallplaza,39.9,753,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Total,Total,Mall Arauco,26.1,753,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Total,Total,Mall Vivo,19.8,753,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Total,Total,Mall Open,15.7,753,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Total,Total,MUT,17.6,753,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Ene/Feb,Total,Total,Mall Paseo,18.1,753,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Cenco Malls,29.8,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mallplaza,34.1,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Arauco,32.6,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Vivo,17.3,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Open,12.7,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,MUT,29.9,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Paseo,10.5,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,27.5,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,59.8,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,19.1,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,15.5,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,10.2,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,MUT,17.1,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,14.6,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,28.8,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,44.6,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,34.8,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,20.6,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,12.9,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,20.5,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,15.2,150,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM,ZONA2,Cenco Malls,28.6,450,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mallplaza,46.7,450,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Arauco,28.7,450,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Vivo,17.8,450,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Open,11.9,450,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM,ZONA2,MUT,22.2,450,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Paseo,13.6,450,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Cenco Malls,35.9,301,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mallplaza,45.6,301,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Arauco,29.6,301,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Vivo,23.4,301,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Open,19.7,301,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,MUT,11.0,301,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Paseo,22.7,301,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,26.8,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,41.6,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,53.6,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,19.4,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,22.5,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,MUT,13.4,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,38.8,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,15.6,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mallplaza,80.5,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,22.7,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,19.7,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Open,5.6,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,MUT,3.3,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,26.3,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Cenco Malls,40.1,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mallplaza,32.5,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Arauco,14.9,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Vivo,31.6,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Open,46.7,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,MUT,12.7,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Paseo,9.9,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Cenco Malls,50.7,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mallplaza,37.0,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Arauco,31.5,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Vivo,39.4,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Open,13.2,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,MUT,20.9,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Paseo,15.6,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Cenco Malls,51.5,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mallplaza,30.6,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Arauco,26.2,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Vivo,8.7,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Open,10.0,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,MUT,6.3,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Paseo,21.4,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Total,Total,Cenco Malls,31.3,751,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Total,Total,Mallplaza,46.3,751,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Total,Total,Mall Arauco,29.0,751,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Total,Total,Mall Vivo,19.9,751,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Total,Total,Mall Open,14.8,751,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Total,Total,MUT,18.0,751,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),Mar/Abr,Total,Total,Mall Paseo,17.0,751,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Cenco Malls,37.5,154,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mallplaza,37.9,154,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Arauco,28.6,154,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Vivo,16.8,154,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Open,12.2,154,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,MUT,37.2,154,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Paseo,10.2,154,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Cenco Malls,33.4,158,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mallplaza,59.7,158,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Arauco,22.2,158,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Vivo,25.1,158,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Open,15.1,158,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,MUT,23.5,158,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Paseo,24.5,158,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,25.9,154,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,33.0,154,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,35.2,154,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,19.6,154,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Open,12.2,154,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,MUT,17.5,154,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,11.6,154,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM,ZONA2,Cenco Malls,31.9,466,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM,ZONA2,Mallplaza,43.5,466,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Arauco,28.8,466,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Vivo,20.6,466,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Open,13.2,466,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM,ZONA2,MUT,25.5,466,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Paseo,15.5,466,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Regiones,ZONA2,Cenco Malls,36.0,285,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mallplaza,46.2,285,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Arauco,31.0,285,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Vivo,28.4,285,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Open,18.0,285,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Regiones,ZONA2,MUT,0.0,285,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Paseo,22.8,285,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,27.3,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mallplaza,38.5,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,58.6,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,13.6,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Open,6.3,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,29.0,60,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Cenco Malls,18.5,52,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mallplaza,68.6,52,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Arauco,16.1,52,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Vivo,20.8,52,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Open,11.2,52,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,MUT,0.0,52,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Paseo,19.0,52,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Cenco Malls,36.3,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mallplaza,35.6,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Arauco,21.7,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Vivo,33.7,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Open,42.9,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,MUT,0.0,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Paseo,27.2,61,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Cenco Malls,47.4,63,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mallplaza,40.9,63,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Arauco,22.8,63,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Vivo,50.3,63,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Open,11.8,63,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,MUT,0.0,63,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Paseo,15.6,63,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Cenco Malls,55.5,49,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mallplaza,50.2,49,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Arauco,32.5,49,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Vivo,25.0,49,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Open,16.7,49,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,MUT,0.0,49,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Paseo,21.4,49,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Total,Total,Cenco Malls,33.4,751,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Total,Total,Mallplaza,44.5,751,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Total,Total,Mall Arauco,29.6,751,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Total,Total,Mall Vivo,23.5,751,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Total,Total,Mall Open,15.0,751,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Total,Total,MUT,16.0,751,Seguridad,Bimensual
+Es diverso e inclusivo (Dimensión bienestar),May/Jun,Total,Total,Mall Paseo,18.2,751,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Cenco Malls,14.2,151,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mallplaza,17.4,151,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Arauco,12.4,151,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Vivo,6.0,151,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Open,7.9,151,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,MUT,23.2,151,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Paseo,4.1,151,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,32.4,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,38.2,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,18.3,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,17.1,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,12.8,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,MUT,18.4,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,15.0,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,20.4,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,23.2,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,23.4,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,11.7,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,7.1,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,11.7,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,6.1,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM,ZONA2,Cenco Malls,23.2,451,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mallplaza,27.3,451,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Arauco,18.5,451,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Vivo,12.2,451,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Open,9.5,451,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM,ZONA2,MUT,17.3,451,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Paseo,8.9,451,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Cenco Malls,26.5,302,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mallplaza,27.3,302,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Arauco,22.0,302,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Vivo,12.7,302,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Open,13.3,302,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,MUT,4.6,302,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Paseo,15.2,302,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,18.8,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,23.8,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,43.2,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,11.8,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,8.2,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,MUT,7.6,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,24.1,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,18.7,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mallplaza,52.7,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,23.5,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,16.1,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Open,12.3,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,MUT,7.1,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,16.7,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Cenco Malls,21.1,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mallplaza,26.8,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Arauco,19.3,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Vivo,10.6,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Open,33.9,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,MUT,3.8,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Paseo,15.2,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Cenco Malls,33.7,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mallplaza,12.6,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Arauco,7.6,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Vivo,19.2,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Open,4.7,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,MUT,2.4,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Paseo,8.2,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Cenco Malls,42.0,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mallplaza,17.4,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Arauco,16.5,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Vivo,5.6,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Open,5.7,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,MUT,2.0,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Paseo,11.7,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Total,Total,Cenco Malls,24.5,753,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Total,Total,Mallplaza,27.3,753,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Total,Total,Mall Arauco,19.8,753,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Total,Total,Mall Vivo,12.4,753,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Total,Total,Mall Open,10.9,753,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Total,Total,MUT,12.6,753,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Ene/Feb,Total,Total,Mall Paseo,11.3,753,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Cenco Malls,20.3,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mallplaza,29.3,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Arauco,16.1,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Vivo,6.3,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Open,6.3,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,MUT,25.9,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Paseo,6.9,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,11.7,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,32.5,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,9.1,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,9.8,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,6.4,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,MUT,11.4,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,5.4,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,16.2,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,25.6,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,23.5,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,11.8,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,7.7,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,13.3,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,3.9,150,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM,ZONA2,Cenco Malls,15.8,450,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mallplaza,29.1,450,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Arauco,16.3,450,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Vivo,9.5,450,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Open,6.8,450,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM,ZONA2,MUT,16.4,450,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Paseo,5.3,450,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Cenco Malls,29.3,301,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mallplaza,35.9,301,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Arauco,18.2,301,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Vivo,15.5,301,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Open,11.4,301,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,MUT,6.9,301,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Paseo,16.4,301,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,13.1,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,21.7,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,31.3,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,5.4,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,10.2,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,MUT,5.4,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,14.5,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,25.9,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mallplaza,68.8,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,17.1,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,10.6,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Open,6.2,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,MUT,0.7,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,19.6,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Cenco Malls,23.7,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mallplaza,26.0,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Arauco,2.7,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Vivo,22.1,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Open,24.3,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,MUT,14.1,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Paseo,13.7,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Cenco Malls,37.4,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mallplaza,31.2,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Arauco,20.0,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Vivo,30.2,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Open,6.1,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,MUT,8.0,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Paseo,7.1,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Cenco Malls,49.6,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mallplaza,27.4,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Arauco,20.4,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Vivo,11.3,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Open,9.5,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,MUT,7.1,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Paseo,26.2,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Total,Total,Cenco Malls,20.9,751,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Total,Total,Mallplaza,31.6,751,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Total,Total,Mall Arauco,17.0,751,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Total,Total,Mall Vivo,11.7,751,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Total,Total,Mall Open,8.5,751,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Total,Total,MUT,12.9,751,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),Mar/Abr,Total,Total,Mall Paseo,9.4,751,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Cenco Malls,14.7,154,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mallplaza,23.4,154,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Arauco,14.1,154,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Vivo,10.2,154,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Open,4.8,154,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,MUT,27.0,154,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Paseo,6.6,154,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Cenco Malls,22.6,158,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mallplaza,39.6,158,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Arauco,11.0,158,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Vivo,20.7,158,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Open,8.2,158,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,MUT,17.5,158,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Paseo,12.8,158,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,9.5,154,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,19.8,154,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,29.3,154,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,11.6,154,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Open,6.2,154,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,MUT,12.3,154,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,10.3,154,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM,ZONA2,Cenco Malls,15.5,466,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM,ZONA2,Mallplaza,27.6,466,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Arauco,18.5,466,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Vivo,14.3,466,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Open,6.5,466,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM,ZONA2,MUT,18.5,466,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Paseo,10.1,466,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Regiones,ZONA2,Cenco Malls,28.7,285,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mallplaza,34.2,285,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Arauco,21.2,285,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Vivo,20.4,285,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Open,14.4,285,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Regiones,ZONA2,MUT,0.0,285,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Paseo,16.6,285,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,21.0,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mallplaza,25.4,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,47.3,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,6.9,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Open,2.8,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,22.1,60,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Cenco Malls,15.1,52,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mallplaza,65.8,52,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Arauco,9.8,52,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Vivo,21.5,52,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Open,5.3,52,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,MUT,0.0,52,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Paseo,21.0,52,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Cenco Malls,22.0,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mallplaza,28.8,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Arauco,6.7,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Vivo,15.8,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Open,31.8,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,MUT,0.0,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Paseo,7.3,61,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Cenco Malls,44.0,63,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mallplaza,24.4,63,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Arauco,15.3,63,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Vivo,38.0,63,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Open,11.4,63,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,MUT,0.0,63,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Paseo,20.1,63,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Cenco Malls,46.9,49,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mallplaza,27.2,49,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Arauco,24.9,49,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Vivo,23.1,49,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Open,21.8,49,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,MUT,0.0,49,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Paseo,11.9,49,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Total,Total,Cenco Malls,20.4,751,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Total,Total,Mallplaza,30.1,751,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Total,Total,Mall Arauco,19.5,751,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Total,Total,Mall Vivo,16.5,751,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Total,Total,Mall Open,9.4,751,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Total,Total,MUT,11.6,751,Seguridad,Bimensual
+Es responsable con conciencia social (Dimensión bienestar),May/Jun,Total,Total,Mall Paseo,12.5,751,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Cenco Malls,16.4,151,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mallplaza,17.7,151,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Arauco,12.2,151,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Vivo,9.8,151,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Open,8.5,151,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,MUT,26.5,151,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Paseo,4.8,151,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,31.6,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,37.3,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,17.1,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,16.1,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,13.5,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,MUT,23.2,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,20.7,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,21.0,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,22.3,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,23.2,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,6.8,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,6.5,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,12.4,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,8.3,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM,ZONA2,Cenco Malls,23.7,451,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mallplaza,26.7,451,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Arauco,17.9,451,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Vivo,11.1,451,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Open,9.7,451,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM,ZONA2,MUT,20.3,451,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Paseo,12.0,451,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Cenco Malls,27.9,302,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mallplaza,27.2,302,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Arauco,20.1,302,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Vivo,11.6,302,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Open,10.7,302,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,MUT,4.5,302,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Paseo,14.0,302,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,21.6,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,25.3,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,40.1,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,8.3,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,4.5,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,MUT,0.9,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,19.1,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,17.0,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mallplaza,57.4,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,20.5,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,12.5,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Open,16.2,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,MUT,6.0,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,19.6,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Cenco Malls,19.6,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mallplaza,25.3,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Arauco,16.6,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Vivo,9.9,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Open,26.3,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,MUT,9.8,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Paseo,16.7,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Cenco Malls,39.7,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mallplaza,11.3,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Arauco,6.6,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Vivo,26.0,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Open,2.8,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,MUT,1.7,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Paseo,1.0,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Cenco Malls,44.1,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mallplaza,13.1,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Arauco,16.9,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Vivo,1.0,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Open,1.6,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,MUT,3.6,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Paseo,12.9,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Total,Total,Cenco Malls,25.3,753,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Total,Total,Mallplaza,26.9,753,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Total,Total,Mall Arauco,18.7,753,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Total,Total,Mall Vivo,11.3,753,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Total,Total,Mall Open,10.1,753,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Total,Total,MUT,14.4,753,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Ene/Feb,Total,Total,Mall Paseo,12.8,753,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Cenco Malls,27.7,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mallplaza,31.2,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Arauco,16.3,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Vivo,9.6,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Open,4.3,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,MUT,22.7,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Paseo,6.5,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,12.9,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,36.2,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,4.5,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,7.4,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,5.8,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,MUT,12.4,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,4.0,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,17.4,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,28.4,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,23.3,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,8.2,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,4.2,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,16.1,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,6.6,150,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM,ZONA2,Cenco Malls,18.9,450,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mallplaza,32.0,450,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Arauco,14.6,450,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Vivo,8.3,450,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Open,4.8,450,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM,ZONA2,MUT,16.8,450,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Paseo,5.6,450,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Cenco Malls,27.9,301,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mallplaza,35.8,301,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Arauco,20.1,301,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Vivo,17.5,301,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Open,14.5,301,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,MUT,8.3,301,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Paseo,17.7,301,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,14.3,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,31.7,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,32.5,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,15.6,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,16.5,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,MUT,8.4,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,27.8,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,20.3,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mallplaza,69.2,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,15.0,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,9.3,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Open,17.8,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,MUT,0.7,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,21.6,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Cenco Malls,29.1,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mallplaza,22.7,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Arauco,5.3,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Vivo,25.2,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Open,18.3,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,MUT,14.1,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Paseo,10.9,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Cenco Malls,44.6,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mallplaza,22.4,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Arauco,18.7,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Vivo,28.6,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Open,7.1,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,MUT,8.0,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Paseo,11.2,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Cenco Malls,34.7,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mallplaza,27.4,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Arauco,30.1,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Vivo,10.8,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Open,11.0,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,MUT,11.4,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Paseo,15.4,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Total,Total,Cenco Malls,22.2,751,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Total,Total,Mallplaza,33.4,751,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Total,Total,Mall Arauco,16.7,751,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Total,Total,Mall Vivo,11.7,751,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Total,Total,Mall Open,8.4,751,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Total,Total,MUT,13.6,751,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),Mar/Abr,Total,Total,Mall Paseo,10.1,751,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Cenco Malls,18.2,154,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mallplaza,29.1,154,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Arauco,10.4,154,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Vivo,10.1,154,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Open,5.1,154,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,MUT,33.5,154,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Paseo,9.2,154,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Cenco Malls,22.7,158,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mallplaza,42.2,158,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Arauco,16.6,158,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Vivo,14.9,158,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Open,10.4,158,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,MUT,22.1,158,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Paseo,11.4,158,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,13.6,154,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,22.1,154,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,27.4,154,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,7.7,154,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Open,6.6,154,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,MUT,12.4,154,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,11.0,154,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM,ZONA2,Cenco Malls,18.1,466,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM,ZONA2,Mallplaza,31.0,466,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Arauco,18.6,466,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Vivo,10.9,466,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Open,7.4,466,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM,ZONA2,MUT,22.0,466,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Paseo,10.6,466,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Regiones,ZONA2,Cenco Malls,25.9,285,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mallplaza,33.5,285,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Arauco,25.0,285,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Vivo,23.5,285,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Open,13.5,285,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Regiones,ZONA2,MUT,0.0,285,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Paseo,16.3,285,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,18.6,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mallplaza,25.5,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,43.7,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,11.7,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Open,6.0,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,14.6,60,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Cenco Malls,17.0,52,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mallplaza,64.7,52,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Arauco,9.2,52,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Vivo,21.8,52,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Open,10.4,52,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,MUT,0.0,52,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Paseo,19.8,52,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Cenco Malls,22.0,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mallplaza,24.5,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Arauco,18.2,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Vivo,26.1,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Open,29.4,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,MUT,0.0,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Paseo,13.0,61,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Cenco Malls,34.5,63,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mallplaza,24.8,63,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Arauco,22.8,63,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Vivo,38.5,63,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Open,8.1,63,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,MUT,0.0,63,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Paseo,14.7,63,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Cenco Malls,42.3,49,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mallplaza,28.9,49,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Arauco,30.0,49,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Vivo,21.0,49,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Open,12.5,49,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,MUT,0.0,49,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Paseo,20.6,49,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Total,Total,Cenco Malls,21.0,751,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Total,Total,Mallplaza,31.9,751,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Total,Total,Mall Arauco,21.0,751,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Total,Total,Mall Vivo,15.6,751,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Total,Total,Mall Open,9.7,751,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Total,Total,MUT,13.9,751,Seguridad,Bimensual
+Se preocupa por el medio ambiente (Dimensión bienestar),May/Jun,Total,Total,Mall Paseo,12.7,751,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Cenco Malls,17.9,151,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mallplaza,23.8,151,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Arauco,19.5,151,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Vivo,11.7,151,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Open,11.3,151,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,MUT,28.6,151,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Paseo,11.8,151,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,28.2,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,33.8,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,16.2,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,13.8,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,14.4,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,MUT,19.2,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,17.3,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,19.8,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,26.2,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,25.4,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,10.2,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,6.1,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,12.1,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,8.1,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM,ZONA2,Cenco Malls,22.5,451,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mallplaza,28.4,451,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Arauco,20.3,451,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Vivo,12.0,451,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Open,10.7,451,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM,ZONA2,MUT,19.2,451,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Paseo,12.5,451,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Cenco Malls,25.1,302,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mallplaza,25.5,302,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Arauco,18.7,302,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Vivo,15.6,302,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Open,11.3,302,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,MUT,5.5,302,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Paseo,16.0,302,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,16.4,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,13.3,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,38.7,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,6.5,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,1.8,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,MUT,1.5,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,23.0,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,18.0,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mallplaza,62.3,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,23.6,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,17.5,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Open,8.9,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,MUT,11.5,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,24.5,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Cenco Malls,19.0,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mallplaza,20.5,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Arauco,12.0,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Vivo,17.8,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Open,32.7,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,MUT,6.2,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Paseo,9.4,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Cenco Malls,30.1,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mallplaza,11.2,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Arauco,4.5,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Vivo,29.9,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Open,4.9,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,MUT,6.7,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Paseo,6.1,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Cenco Malls,43.8,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mallplaza,16.1,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Arauco,14.6,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Vivo,5.5,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Open,6.6,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,MUT,1.0,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Paseo,16.5,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Total,Total,Cenco Malls,23.5,753,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Total,Total,Mallplaza,27.4,753,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Total,Total,Mall Arauco,19.7,753,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Total,Total,Mall Vivo,13.3,753,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Total,Total,Mall Open,10.9,753,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Total,Total,MUT,14.2,753,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Ene/Feb,Total,Total,Mall Paseo,13.8,753,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Cenco Malls,20.8,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mallplaza,27.2,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Arauco,19.6,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Vivo,7.0,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Open,4.8,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,MUT,24.2,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Paseo,7.4,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,14.8,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,35.8,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,8.7,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,8.1,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,5.6,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,MUT,12.6,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,8.1,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,16.3,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,28.6,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,28.0,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,13.3,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,5.1,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,15.3,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,5.5,150,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM,ZONA2,Cenco Malls,17.1,450,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mallplaza,30.7,450,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Arauco,18.7,450,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Vivo,9.6,450,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Open,5.2,450,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM,ZONA2,MUT,17.0,450,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Paseo,7.0,450,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Cenco Malls,28.9,301,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mallplaza,31.7,301,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Arauco,19.9,301,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Vivo,16.3,301,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Open,13.7,301,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,MUT,6.9,301,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Paseo,15.6,301,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,11.3,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,22.3,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,26.9,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,13.6,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,11.0,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,MUT,8.6,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,22.0,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,24.6,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mallplaza,66.0,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,12.4,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,5.6,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Open,10.0,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,MUT,0.7,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,14.5,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Cenco Malls,30.1,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mallplaza,16.0,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Arauco,18.5,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Vivo,23.0,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Open,25.0,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,MUT,11.5,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Paseo,7.9,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Cenco Malls,38.5,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mallplaza,22.8,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Arauco,18.5,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Vivo,32.4,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Open,7.7,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,MUT,10.0,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Paseo,6.8,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Cenco Malls,42.8,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mallplaza,26.3,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Arauco,24.2,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Vivo,9.6,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Open,14.3,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,MUT,4.4,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Paseo,26.3,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Total,Total,Cenco Malls,21.5,751,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Total,Total,Mallplaza,31.0,751,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Total,Total,Mall Arauco,19.2,751,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Total,Total,Mall Vivo,12.1,751,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Total,Total,Mall Open,8.3,751,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Total,Total,MUT,13.3,751,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),Mar/Abr,Total,Total,Mall Paseo,10.2,751,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Cenco Malls,15.6,154,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mallplaza,29.3,154,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Arauco,12.1,154,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Vivo,8.3,154,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Open,4.6,154,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,MUT,24.8,154,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Paseo,7.9,154,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Cenco Malls,27.7,158,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mallplaza,39.9,158,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Arauco,19.0,158,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Vivo,14.9,158,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Open,4.5,158,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,MUT,20.3,158,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Paseo,16.5,158,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,11.4,154,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,22.2,154,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,25.7,154,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,7.7,154,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Open,6.2,154,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,MUT,14.2,154,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,10.3,154,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM,ZONA2,Cenco Malls,18.2,466,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM,ZONA2,Mallplaza,30.3,466,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Arauco,19.3,466,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Vivo,10.3,466,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Open,5.2,466,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM,ZONA2,MUT,19.4,466,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Paseo,11.7,466,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Regiones,ZONA2,Cenco Malls,29.0,285,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mallplaza,35.5,285,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Arauco,22.7,285,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Vivo,19.7,285,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Open,11.7,285,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Regiones,ZONA2,MUT,0.0,285,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Paseo,14.4,285,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,21.9,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mallplaza,21.7,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,43.7,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,4.9,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Open,6.3,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,9.3,60,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Cenco Malls,18.5,52,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mallplaza,73.8,52,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Arauco,12.1,52,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Vivo,18.8,52,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Open,7.0,52,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,MUT,0.0,52,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Paseo,14.3,52,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Cenco Malls,19.4,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mallplaza,23.8,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Arauco,9.5,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Vivo,27.8,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Open,20.5,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,MUT,0.0,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Paseo,14.1,61,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Cenco Malls,36.7,63,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mallplaza,28.1,63,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Arauco,19.3,63,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Vivo,32.7,63,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Open,12.0,63,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,MUT,0.0,63,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Paseo,17.1,63,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Cenco Malls,55.9,49,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mallplaza,33.1,49,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Arauco,27.7,49,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Vivo,15.3,49,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Open,12.7,49,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,MUT,0.0,49,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Paseo,18.7,49,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Total,Total,Cenco Malls,22.2,751,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Total,Total,Mallplaza,32.3,751,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Total,Total,Mall Arauco,20.6,751,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Total,Total,Mall Vivo,13.8,751,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Total,Total,Mall Open,7.6,751,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Total,Total,MUT,12.2,751,Seguridad,Bimensual
+Preocupado por la comunidad (Dimensión bienestar),May/Jun,Total,Total,Mall Paseo,12.7,751,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Cenco Malls,17.2,151,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mallplaza,17.9,151,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Arauco,6.5,151,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Vivo,8.5,151,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Open,9.6,151,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,MUT,30.1,151,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM ORIENTE,ZONA_RM,Mall Paseo,1.0,151,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,31.2,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,38.8,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,18.0,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,15.6,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,16.4,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,MUT,25.5,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,13.9,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,22.1,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,26.4,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,27.7,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,13.3,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,8.1,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,14.5,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,5.5,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM,ZONA2,Cenco Malls,24.2,451,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mallplaza,28.8,451,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Arauco,18.3,451,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Vivo,12.9,451,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Open,11.6,451,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM,ZONA2,MUT,22.9,451,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,RM,ZONA2,Mall Paseo,7.4,451,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Cenco Malls,26.8,302,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mallplaza,26.0,302,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Arauco,18.7,302,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Vivo,10.7,302,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Open,8.3,302,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,MUT,4.8,302,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Regiones,ZONA2,Mall Paseo,11.2,302,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,24.3,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,16.4,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,38.3,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,7.3,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,2.9,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,MUT,2.4,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,18.7,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,22.7,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mallplaza,58.2,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,24.2,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,11.2,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Open,7.3,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,MUT,10.6,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,13.1,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Cenco Malls,18.6,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mallplaza,17.6,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Arauco,5.8,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Vivo,5.3,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Open,20.5,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,MUT,5.1,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Rancagua,ZONA_REGIONES,Mall Paseo,9.5,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Cenco Malls,31.4,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mallplaza,13.5,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Arauco,9.0,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Vivo,27.7,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Open,5.4,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,MUT,4.1,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Temuco,ZONA_REGIONES,Mall Paseo,8.2,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Cenco Malls,38.5,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mallplaza,20.8,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Arauco,16.7,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Vivo,2.0,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Open,4.2,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,MUT,1.0,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Osorno,ZONA_REGIONES,Mall Paseo,6.0,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Total,Total,Cenco Malls,25.2,753,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Total,Total,Mallplaza,27.7,753,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Total,Total,Mall Arauco,18.4,753,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Total,Total,Mall Vivo,12.1,753,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Total,Total,Mall Open,10.4,753,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Total,Total,MUT,16.2,753,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Ene/Feb,Total,Total,Mall Paseo,8.8,753,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Cenco Malls,26.3,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mallplaza,26.2,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Arauco,19.5,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Vivo,8.5,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Open,7.5,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,MUT,24.1,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM ORIENTE,ZONA_RM,Mall Paseo,3.5,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,13.3,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,28.6,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,6.6,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,8.3,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,1.3,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,MUT,12.6,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,8.3,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,17.8,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,33.6,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,23.8,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,8.5,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,4.4,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,14.7,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,8.4,150,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM,ZONA2,Cenco Malls,18.8,450,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mallplaza,29.7,450,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Arauco,16.5,450,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Vivo,8.4,450,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Open,4.2,450,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM,ZONA2,MUT,16.8,450,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,RM,ZONA2,Mall Paseo,6.9,450,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Cenco Malls,29.0,301,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mallplaza,33.7,301,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Arauco,21.4,301,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Vivo,14.9,301,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Open,12.1,301,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,MUT,8.2,301,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Regiones,ZONA2,Mall Paseo,15.4,301,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,15.9,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,27.8,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,27.6,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,10.8,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,9.4,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,MUT,14.9,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,14.5,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,16.7,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mallplaza,54.0,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,19.4,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,11.1,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Open,11.9,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,MUT,6.3,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,19.3,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Cenco Malls,28.0,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mallplaza,26.2,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Arauco,16.0,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Vivo,13.6,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Open,16.7,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,MUT,7.9,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Rancagua,ZONA_REGIONES,Mall Paseo,13.9,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Cenco Malls,45.2,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mallplaza,24.5,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Arauco,16.6,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Vivo,30.4,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Open,14.5,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,MUT,8.0,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Temuco,ZONA_REGIONES,Mall Paseo,10.8,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Cenco Malls,43.8,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mallplaza,32.5,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Arauco,27.2,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Vivo,11.1,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Open,8.2,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,MUT,3.8,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Osorno,ZONA_REGIONES,Mall Paseo,17.6,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Total,Total,Cenco Malls,22.6,751,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Total,Total,Mallplaza,31.2,751,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Total,Total,Mall Arauco,18.3,751,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Total,Total,Mall Vivo,10.8,751,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Total,Total,Mall Open,7.2,751,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Total,Total,MUT,13.6,751,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),Mar/Abr,Total,Total,Mall Paseo,10.0,751,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Cenco Malls,13.6,154,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mallplaza,26.4,154,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Arauco,8.1,154,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Vivo,8.6,154,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Open,4.9,154,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,MUT,32.9,154,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM ORIENTE,ZONA_RM,Mall Paseo,3.6,154,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Cenco Malls,20.2,158,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mallplaza,44.6,158,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Arauco,13.9,158,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Vivo,10.5,158,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Open,6.6,158,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,MUT,19.9,158,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM SUR ORIENTE,ZONA_RM,Mall Paseo,11.4,158,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,15.0,154,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,23.6,154,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,22.2,154,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,7.5,154,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Open,5.9,154,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,MUT,12.8,154,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,6.4,154,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM,ZONA2,Cenco Malls,16.4,466,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM,ZONA2,Mallplaza,31.5,466,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Arauco,15.1,466,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Vivo,8.9,466,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Open,5.8,466,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM,ZONA2,MUT,21.3,466,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,RM,ZONA2,Mall Paseo,7.2,466,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Regiones,ZONA2,Cenco Malls,24.6,285,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mallplaza,31.6,285,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Arauco,22.5,285,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Vivo,20.6,285,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Open,13.5,285,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Regiones,ZONA2,MUT,0.0,285,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Regiones,ZONA2,Mall Paseo,15.3,285,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,19.7,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mallplaza,30.6,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,38.1,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,10.6,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Open,3.6,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,17.3,60,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Cenco Malls,13.9,52,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mallplaza,66.0,52,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Arauco,12.4,52,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Vivo,20.1,52,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Open,8.3,52,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,MUT,0.0,52,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Antofagasta,ZONA_REGIONES,Mall Paseo,18.3,52,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Cenco Malls,16.6,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mallplaza,19.7,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Arauco,11.5,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Vivo,21.1,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Open,27.3,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,MUT,0.0,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Rancagua,ZONA_REGIONES,Mall Paseo,10.9,61,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Cenco Malls,34.9,63,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mallplaza,17.3,63,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Arauco,22.4,63,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Vivo,33.8,63,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Open,11.3,63,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,MUT,0.0,63,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Temuco,ZONA_REGIONES,Mall Paseo,12.3,63,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Cenco Malls,43.2,49,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mallplaza,23.9,49,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Arauco,27.7,49,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Vivo,19.2,49,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Open,17.9,49,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,MUT,0.0,49,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Osorno,ZONA_REGIONES,Mall Paseo,18.4,49,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Total,Total,Cenco Malls,19.4,751,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Total,Total,Mallplaza,31.5,751,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Total,Total,Mall Arauco,17.8,751,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Total,Total,Mall Vivo,13.2,751,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Total,Total,Mall Open,8.7,751,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Total,Total,MUT,13.4,751,Seguridad,Bimensual
+Es sustentable (Dimensión bienestar),May/Jun,Total,Total,Mall Paseo,10.2,751,Seguridad,Bimensual

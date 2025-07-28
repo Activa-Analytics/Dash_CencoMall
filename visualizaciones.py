@@ -1167,3 +1167,412 @@ def grafico_evolucion_marcas(dfs, tipo_periodo, pregunta, tipo_segmento, segment
     )
     
     return fig
+
+# Funciones para la sección "Indicador Dimensiones"
+
+def obtener_tipos_periodos_indice(df):
+    """
+    Obtiene los tipos de períodos disponibles para el indicador de dimensiones
+    
+    Args:
+        df: DataFrame con los datos de índice
+        
+    Returns:
+        Lista de tipos de periodos disponibles
+    """
+    if df is None or df.empty:
+        return []
+    
+    if 'TIPO_MES' in df.columns:
+        tipos = [str(tipo) for tipo in df['TIPO_MES'].dropna().unique() if tipo is not None]
+        return sorted(tipos)
+    
+    return []
+
+def obtener_periodos_especificos_indice(df, tipo_periodo=None):
+    """
+    Obtiene los períodos específicos disponibles para el indicador - CON ORDEN CRONOLÓGICO
+    
+    Args:
+        df: DataFrame con los datos de índice
+        tipo_periodo: Tipo de período opcional para filtrar
+        
+    Returns:
+        Lista de períodos específicos disponibles ORDENADOS CRONOLÓGICAMENTE
+    """
+    if df is not None and 'MES_MED' in df.columns:
+        df_filtrado = df.copy()
+        
+        if tipo_periodo and 'TIPO_MES' in df.columns:
+            df_filtrado = df_filtrado.dropna(subset=['TIPO_MES'])
+            df_filtrado = df_filtrado[df_filtrado['TIPO_MES'].astype(str) == str(tipo_periodo)]
+            
+        periodos_raw = [str(periodo) for periodo in df_filtrado['MES_MED'].dropna().unique()]
+        periodos_sin_orden = sorted(periodos_raw)
+        # APLICAR ORDEN CRONOLÓGICO
+        periodos = ordenar_periodos_cronologicamente(periodos_sin_orden)
+        return periodos
+    
+    return []
+
+def obtener_tipos_segmentos_indice(df, tipo_periodo=None, periodo_especifico=None):
+    """
+    Obtiene los tipos de segmentos disponibles para el indicador filtrando por los criterios proporcionados
+    
+    Args:
+        df: DataFrame con los datos de índice
+        tipo_periodo: Tipo de período opcional para filtrar
+        periodo_especifico: Período específico opcional para filtrar
+        
+    Returns:
+        Lista de tipos de segmentos disponibles con nombres estéticos
+    """
+    if df is not None and 'TIPO_SEGMENTO' in df.columns:
+        df_filtrado = df.copy()
+        
+        if tipo_periodo and 'TIPO_MES' in df.columns:
+            df_filtrado = df_filtrado.dropna(subset=['TIPO_MES'])
+            df_filtrado = df_filtrado[df_filtrado['TIPO_MES'].astype(str) == str(tipo_periodo)]
+            
+        if periodo_especifico and 'MES_MED' in df.columns:
+            df_filtrado = df_filtrado.dropna(subset=['MES_MED'])
+            df_filtrado = df_filtrado[df_filtrado['MES_MED'].astype(str) == str(periodo_especifico)]
+        
+        tipos_segmento_orig = [str(tipo) for tipo in df_filtrado['TIPO_SEGMENTO'].dropna().unique()]
+        
+        # Mapeo de nombres originales a nombres estéticos
+        mapeo_nombres = {
+            'ZONA2': 'ZONA: RM vs Regiones',
+            'ZONA_RM': 'Zona Metropolitana',
+            'ZONA_REGIONES': 'Zonas Ciudades',
+            'Total': 'Total'
+        }
+        
+        tipos_segmento = []
+        for tipo in tipos_segmento_orig:
+            if tipo in mapeo_nombres:
+                tipos_segmento.append(mapeo_nombres[tipo])
+            else:
+                tipos_segmento.append(tipo)
+        
+        tipos_segmento = sorted(tipos_segmento)
+        
+        # Priorizar 'Total' si existe
+        if 'Total' in tipos_segmento:
+            tipos_segmento.remove('Total')
+            tipos_segmento = ['Total'] + tipos_segmento
+            
+        return tipos_segmento
+    
+    return []
+
+def obtener_segmentos_indice(df, tipo_periodo=None, periodo_especifico=None, tipo_segmento=None):
+    """
+    Obtiene los segmentos disponibles dentro de un tipo de segmento para el indicador
+    
+    Args:
+        df: DataFrame con los datos de índice
+        tipo_periodo: Tipo de período opcional para filtrar
+        periodo_especifico: Período específico opcional para filtrar
+        tipo_segmento: Tipo de segmento estético para filtrar
+        
+    Returns:
+        Lista de segmentos disponibles
+    """
+    if df is not None and 'SEGMENTO' in df.columns:
+        # Mapeo inverso para convertir de nombres estéticos a valores originales
+        mapeo_inverso = {
+            'ZONA: RM vs Regiones': 'ZONA2',
+            'Zona Metropolitana': 'ZONA_RM',
+            'Zonas Ciudades': 'ZONA_REGIONES',
+            'Total': 'Total'
+        }
+        
+        tipo_segmento_original = tipo_segmento
+        if tipo_segmento in mapeo_inverso:
+            tipo_segmento_original = mapeo_inverso[tipo_segmento]
+        
+        df_filtrado = df.copy()
+        
+        if tipo_periodo and 'TIPO_MES' in df.columns:
+            df_filtrado = df_filtrado.dropna(subset=['TIPO_MES'])
+            df_filtrado = df_filtrado[df_filtrado['TIPO_MES'].astype(str) == str(tipo_periodo)]
+            
+        if periodo_especifico and 'MES_MED' in df.columns:
+            df_filtrado = df_filtrado.dropna(subset=['MES_MED'])
+            df_filtrado = df_filtrado[df_filtrado['MES_MED'].astype(str) == str(periodo_especifico)]
+            
+        if tipo_segmento_original and 'TIPO_SEGMENTO' in df.columns:
+            df_filtrado = df_filtrado.dropna(subset=['TIPO_SEGMENTO'])
+            df_filtrado = df_filtrado[df_filtrado['TIPO_SEGMENTO'].astype(str) == str(tipo_segmento_original)]
+        
+        segmentos = [str(segmento) for segmento in df_filtrado['SEGMENTO'].dropna().unique()]
+        return sorted(segmentos)
+    
+    return []
+
+def grafico_indice_por_marcas(df, tipo_periodo=None, periodo_especifico=None, tipo_segmento=None, segmento=None):
+    """
+    Crea un gráfico de barras para el Índice Ponderado por marcas
+    
+    Args:
+        df: DataFrame con los datos de índice
+        tipo_periodo: Tipo de período opcional para filtrar
+        periodo_especifico: Período específico opcional para filtrar
+        tipo_segmento: Tipo de segmento estético opcional para filtrar
+        segmento: Segmento específico opcional para filtrar
+        
+    Returns:
+        Figura de Plotly
+    """
+    # Verificar que tenemos las columnas mínimas necesarias
+    columnas_requeridas = ['MARCA', 'Indice_Ponderado']
+    columnas_faltantes = [col for col in columnas_requeridas if col not in df.columns]
+    
+    if columnas_faltantes:
+        return None
+    
+    # Mapeo inverso para convertir de nombres estéticos a valores originales
+    mapeo_inverso = {
+        'ZONA: RM vs Regiones': 'ZONA2',
+        'Zona Metropolitana': 'ZONA_RM',
+        'Zonas Ciudades': 'ZONA_REGIONES',
+        'Total': 'Total'
+    }
+    
+    tipo_segmento_original = tipo_segmento
+    if tipo_segmento in mapeo_inverso:
+        tipo_segmento_original = mapeo_inverso[tipo_segmento]
+    
+    # Construir filtro dinámicamente
+    df_filtrado = df.copy()
+    
+    if tipo_periodo and 'TIPO_MES' in df.columns:
+        df_filtrado = df_filtrado.dropna(subset=['TIPO_MES'])
+        df_filtrado = df_filtrado[df_filtrado['TIPO_MES'].astype(str) == str(tipo_periodo)]
+        
+    if periodo_especifico and 'MES_MED' in df.columns:
+        df_filtrado = df_filtrado.dropna(subset=['MES_MED'])
+        df_filtrado = df_filtrado[df_filtrado['MES_MED'].astype(str) == str(periodo_especifico)]
+        
+    if tipo_segmento_original and 'TIPO_SEGMENTO' in df.columns:
+        df_filtrado = df_filtrado.dropna(subset=['TIPO_SEGMENTO'])
+        df_filtrado = df_filtrado[df_filtrado['TIPO_SEGMENTO'].astype(str) == str(tipo_segmento_original)]
+        
+    if segmento and 'SEGMENTO' in df.columns:
+        df_filtrado = df_filtrado.dropna(subset=['SEGMENTO'])
+        df_filtrado = df_filtrado[df_filtrado['SEGMENTO'].astype(str) == str(segmento)]
+    
+    if df_filtrado.empty:
+        return None
+    
+    # Asegurar que Indice_Ponderado sea numérico
+    try:
+        df_filtrado['Indice_Ponderado'] = pd.to_numeric(df_filtrado['Indice_Ponderado'], errors='coerce')
+        df_filtrado = df_filtrado.dropna(subset=['Indice_Ponderado'])
+    except:
+        pass
+    
+    # Ordenar por índice ponderado descendente
+    try:
+        df_ordenado = df_filtrado.sort_values('Indice_Ponderado', ascending=False)
+    except:
+        df_ordenado = df_filtrado
+    
+    # Construir título dinámicamente
+    titulo = "Índice Ponderado por Marca"
+    if periodo_especifico:
+        titulo += f" - {periodo_especifico}"
+    if tipo_periodo:
+        titulo += f" ({tipo_periodo})"
+    if segmento and tipo_segmento != 'Total':
+        titulo += f" - {segmento} ({tipo_segmento})"
+    
+    # Crear figura con Plotly
+    try:
+        fig = px.bar(
+            df_ordenado,
+            x='MARCA',
+            y='Indice_Ponderado',
+            text='Indice_Ponderado',
+            title=titulo,
+            labels={
+                'MARCA': 'Marca',
+                'Indice_Ponderado': 'Índice Ponderado (%)'
+            },
+            color='Indice_Ponderado',
+            color_continuous_scale='viridis'
+        )
+        
+        # Calcular el máximo valor para el eje Y
+        max_value = 100
+        try:
+            max_value = max(100, df_ordenado['Indice_Ponderado'].max() * 1.1)
+        except:
+            pass
+        
+        # Ajustar diseño
+        fig.update_layout(
+            plot_bgcolor='rgba(50, 50, 50, 0.1)',  
+            paper_bgcolor='rgba(70, 70, 70, 0.2)',  
+            font=dict(color='white'),
+            xaxis_tickangle=-45,
+            yaxis=dict(range=[0, max_value]),
+            margin=dict(l=40, r=40, t=80, b=80),
+            showlegend=False,  # No necesitamos leyenda para este gráfico
+            shapes=[
+                dict(
+                    type="rect",
+                    xref="paper", yref="paper",
+                    x0=0, y0=0, x1=1, y1=1,
+                    line=dict(width=0),
+                    fillcolor="rgba(50, 50, 70, 0.2)",
+                    layer="below"
+                )
+            ]
+        )
+        
+        # Formatear texto de porcentaje
+        fig.update_traces(
+            texttemplate='%{y:.1f}%',
+            textposition='outside'
+        )
+        
+        return fig
+    except Exception as e:
+        print(f"Error al crear gráfico de índice: {e}")
+        return None
+
+def grafico_evolucion_indice_marcas(df, tipo_periodo, tipo_segmento, segmento, marcas_seleccionadas):
+    """
+    Crea un gráfico de evolución temporal del índice ponderado para las marcas seleccionadas.
+    
+    Args:
+        df: DataFrame con los datos de índice
+        tipo_periodo: Tipo de período para filtrar ('Mensual' o 'Bimensual')
+        tipo_segmento: Tipo de segmento estético para filtrar
+        segmento: Segmento específico para filtrar
+        marcas_seleccionadas: Lista de marcas para incluir en el gráfico
+        
+    Returns:
+        Figura de Plotly con el gráfico de evolución
+    """
+    # Mapeo inverso para convertir de nombres estéticos a valores originales
+    mapeo_inverso = {
+        'ZONA: RM vs Regiones': 'ZONA2',
+        'Zona Metropolitana': 'ZONA_RM',
+        'Zonas Ciudades': 'ZONA_REGIONES',
+        'Total': 'Total'
+    }
+    
+    tipo_segmento_original = tipo_segmento
+    if tipo_segmento in mapeo_inverso:
+        tipo_segmento_original = mapeo_inverso[tipo_segmento]
+    
+    # Filtrar datos
+    df_filtrado = df.copy()
+    
+    if tipo_periodo and 'TIPO_MES' in df.columns:
+        df_filtrado = df_filtrado[df_filtrado['TIPO_MES'].astype(str) == str(tipo_periodo)]
+        
+    if tipo_segmento_original != 'Total':
+        if 'TIPO_SEGMENTO' in df_filtrado.columns:
+            df_filtrado = df_filtrado[df_filtrado['TIPO_SEGMENTO'].astype(str) == str(tipo_segmento_original)]
+            
+        if 'SEGMENTO' in df_filtrado.columns:
+            df_filtrado = df_filtrado[df_filtrado['SEGMENTO'].astype(str) == str(segmento)]
+    else:
+        # Para 'Total', buscar explícitamente filas donde SEGMENTO sea 'Total'
+        if 'SEGMENTO' in df_filtrado.columns:
+            df_filtrado = df_filtrado[df_filtrado['SEGMENTO'].astype(str) == 'Total']
+    
+    # Verificar que tengamos datos después de filtrar
+    if df_filtrado.empty:
+        return None
+    
+    # Verificar que tengamos las columnas necesarias
+    columnas_requeridas = ['MARCA', 'Indice_Ponderado', 'MES_MED']
+    if not all(col in df_filtrado.columns for col in columnas_requeridas):
+        return None
+    
+    # Filtrar solo para las marcas seleccionadas
+    df_filtrado = df_filtrado[df_filtrado['MARCA'].isin(marcas_seleccionadas)]
+    
+    # Asegurar que Indice_Ponderado sea numérico
+    df_filtrado['Indice_Ponderado'] = pd.to_numeric(df_filtrado['Indice_Ponderado'], errors='coerce')
+    df_filtrado = df_filtrado.dropna(subset=['Indice_Ponderado'])
+    
+    # Obtener todos los períodos únicos y aplicar orden cronológico
+    todos_periodos_raw = sorted(df_filtrado['MES_MED'].unique())
+    todos_periodos = ordenar_periodos_cronologicamente(todos_periodos_raw)
+    
+    # Tomar los últimos 10 períodos (o menos si no hay suficientes)
+    ultimos_periodos = todos_periodos[-10:] if len(todos_periodos) > 10 else todos_periodos
+    
+    # Filtrar para mostrar solo los últimos 10 períodos
+    df_filtrado = df_filtrado[df_filtrado['MES_MED'].isin(ultimos_periodos)]
+    
+    # Crear un mapeo para ordenar el eje X según el orden cronológico
+    orden_x = {periodo: i for i, periodo in enumerate(ultimos_periodos)}
+    df_filtrado['orden_x'] = df_filtrado['MES_MED'].map(orden_x)
+    
+    # Ordenar el DataFrame por orden cronológico y marca
+    df_filtrado = df_filtrado.sort_values(['orden_x', 'MARCA'])
+    
+    # Crear el gráfico
+    titulo = f"Evolución del Índice Ponderado"
+    
+    if tipo_segmento != 'Total':
+        titulo += f" - {segmento} ({tipo_segmento})"
+    
+    fig = px.line(
+        df_filtrado,
+        x='MES_MED',
+        y='Indice_Ponderado',
+        color='MARCA',
+        markers=True,
+        title=titulo,
+        labels={
+            'MES_MED': 'Período',
+            'Indice_Ponderado': 'Índice Ponderado (%)',
+            'MARCA': 'Marca'
+        }
+    )
+    
+    # Configurar el orden del eje X para que respete el orden cronológico
+    fig.update_xaxes(
+        categoryorder='array',
+        categoryarray=ultimos_periodos
+    )
+    
+    # Ajustar diseño
+    fig.update_layout(
+        plot_bgcolor='rgba(50, 50, 50, 0.1)',
+        paper_bgcolor='rgba(70, 70, 70, 0.2)',
+        font=dict(color='white'),
+        xaxis_title="Período",
+        yaxis_title="Índice Ponderado (%)",
+        legend_title_text="Marca",
+        xaxis_tickangle=-45,
+        yaxis=dict(range=[0, 100]),
+        margin=dict(l=40, r=40, t=80, b=80),
+        shapes=[
+            dict(
+                type="rect",
+                xref="paper", yref="paper",
+                x0=0, y0=0, x1=1, y1=1,
+                line=dict(width=0),
+                fillcolor="rgba(50, 50, 70, 0.2)",
+                layer="below"
+            )
+        ]
+    )
+    
+    # Mejorar la visualización de los puntos
+    fig.update_traces(
+        mode='lines+markers',
+        marker=dict(size=8),
+        line=dict(width=3)
+    )
+    
+    return fig
