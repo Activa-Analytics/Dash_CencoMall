@@ -34,23 +34,37 @@ ORDEN_MESES = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'O
 
 def ordenar_periodos_cronologicamente(periodos_lista):
     """
-    Ordena una lista de períodos según el orden cronológico de los meses
+    Ordena una lista de períodos según el orden cronológico de los meses.
+    Maneja tanto períodos mensuales ('Ene', 'Feb') como bimensuales ('Ene/Feb', 'Mar/Abr').
     """
     if not periodos_lista:
         return []
     
-    # Filtrar y ordenar según ORDEN_MESES
-    periodos_ordenados = []
-    for mes in ORDEN_MESES:
-        if mes in periodos_lista:
-            periodos_ordenados.append(mes)
+    def obtener_indice_periodo(periodo):
+        """
+        Obtiene el índice cronológico de un período basado en su primer mes.
+        """
+        # Si es un período simple (mensual)
+        if periodo in ORDEN_MESES:
+            return ORDEN_MESES.index(periodo)
+        
+        # Si es un período bimensual (contiene '/')
+        if '/' in periodo:
+            primer_mes = periodo.split('/')[0].strip()
+            if primer_mes in ORDEN_MESES:
+                return ORDEN_MESES.index(primer_mes)
+        
+        # Si no se puede determinar, devolver un índice alto para que aparezca al final
+        return len(ORDEN_MESES)
     
-    # Agregar cualquier período que no esté en ORDEN_MESES al final
-    for periodo in periodos_lista:
-        if periodo not in periodos_ordenados:
-            periodos_ordenados.append(periodo)
-    
-    return periodos_ordenados
+    # Ordenar los períodos usando la función auxiliar
+    try:
+        periodos_ordenados = sorted(periodos_lista, key=obtener_indice_periodo)
+        return periodos_ordenados
+    except Exception as e:
+        # En caso de error, devolver la lista original
+        print(f"Error al ordenar períodos: {e}")
+        return periodos_lista
 
 # Función para generar hash de contraseña
 def make_hash(password):
