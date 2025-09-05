@@ -10,18 +10,23 @@ ORDEN_MESES = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'O
 
 def ordenar_periodos_cronologicamente(periodos_lista):
     """
-    Ordena una lista de períodos según el orden cronológico de los meses
+    Ordena una lista de períodos según el orden cronológico de los meses.
+    Maneja tanto períodos mensuales ('Ene', 'Feb') como bimensuales ('Ene/Feb', 'Mar/Abr').
     """
     if not periodos_lista:
         return []
     
-    # Filtrar y ordenar según ORDEN_MESES
     periodos_ordenados = []
-    for mes in ORDEN_MESES:
-        if mes in periodos_lista:
-            periodos_ordenados.append(mes)
     
-    # Agregar cualquier período que no esté en ORDEN_MESES al final
+    # Para cada mes en el orden cronológico
+    for mes in ORDEN_MESES:
+        # Buscar períodos que empiecen con este mes
+        for periodo in periodos_lista:
+            if periodo == mes or (periodo.startswith(mes + '/') if '/' in periodo else False):
+                if periodo not in periodos_ordenados:
+                    periodos_ordenados.append(periodo)
+    
+    # Agregar cualquier período que no se haya incluido
     for periodo in periodos_lista:
         if periodo not in periodos_ordenados:
             periodos_ordenados.append(periodo)
