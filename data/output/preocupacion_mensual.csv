@@ -1,81 +1,4 @@
 ﻿PREGUNTA,MES_MED,SEGMENTO,TIPO_SEGMENTO,MARCA,FREC_PONDERADO,N,DIMENSION,TIPO_MES
-Se preocupa por sus clientes (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Cenco Malls,30.2,151,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mallplaza,20.5,151,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Arauco,25.7,151,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Vivo,13.7,151,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Open,9.7,151,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,MUT,18.5,151,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Paseo,12.8,151,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,39.9,150,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,49.2,150,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,21.4,150,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,25.7,150,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,16.8,150,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,MUT,22.8,150,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,15.0,150,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,31.7,150,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,36.5,150,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,33.7,150,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,13.9,150,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,13.0,150,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,11.3,150,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,6.1,150,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM,ZONA2,Cenco Malls,34.4,451,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM,ZONA2,Mallplaza,36.9,451,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM,ZONA2,Mall Arauco,26.9,451,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM,ZONA2,Mall Vivo,18.3,451,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM,ZONA2,Mall Open,13.5,451,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM,ZONA2,MUT,17.6,451,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,RM,ZONA2,Mall Paseo,11.3,451,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Regiones,ZONA2,Cenco Malls,35.2,302,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Regiones,ZONA2,Mallplaza,30.1,302,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Regiones,ZONA2,Mall Arauco,22.9,302,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Regiones,ZONA2,Mall Vivo,14.9,302,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Regiones,ZONA2,Mall Open,16.0,302,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Regiones,ZONA2,MUT,4.8,302,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Regiones,ZONA2,Mall Paseo,17.7,302,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,26.9,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,29.8,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,44.5,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,11.6,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,10.2,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,MUT,7.4,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,30.3,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,28.6,61,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mallplaza,54.9,61,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,22.4,61,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,14.0,61,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Open,11.5,61,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,MUT,6.9,61,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,24.9,61,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Cenco Malls,31.9,61,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mallplaza,27.1,61,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Arauco,15.2,61,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Vivo,12.4,61,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Open,41.0,61,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,MUT,2.2,61,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Paseo,13.3,61,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Cenco Malls,41.0,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mallplaza,11.5,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Arauco,13.1,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Vivo,33.7,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Open,8.2,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Temuco,ZONA_REGIONES,MUT,5.5,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Paseo,6.3,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Cenco Malls,48.8,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mallplaza,24.1,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Arauco,20.4,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Vivo,3.0,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Open,7.3,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Osorno,ZONA_REGIONES,MUT,2.0,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Paseo,13.3,60,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Total,Total,Cenco Malls,34.7,753,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Total,Total,Mallplaza,34.4,753,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Total,Total,Mall Arauco,25.4,753,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Total,Total,Mall Vivo,17.0,753,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Total,Total,Mall Open,14.4,753,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Total,Total,MUT,12.9,753,Preocupación social,Mensual
-Se preocupa por sus clientes (Dimensión humana),Feb,Total,Total,Mall Paseo,13.7,753,Preocupación social,Mensual
 Se preocupa por sus clientes (Dimensión humana),Mar,RM ORIENTE,ZONA_RM,Cenco Malls,26.9,75,Preocupación social,Mensual
 Se preocupa por sus clientes (Dimensión humana),Mar,RM ORIENTE,ZONA_RM,Mallplaza,30.6,75,Preocupación social,Mensual
 Se preocupa por sus clientes (Dimensión humana),Mar,RM ORIENTE,ZONA_RM,Mall Arauco,25.8,75,Preocupación social,Mensual
@@ -538,83 +461,160 @@ Se preocupa por sus clientes (Dimensión humana),Ago,Total,Total,Mall Vivo,13.8,
 Se preocupa por sus clientes (Dimensión humana),Ago,Total,Total,Mall Open,11.3,379,Preocupación social,Mensual
 Se preocupa por sus clientes (Dimensión humana),Ago,Total,Total,MUT,13.6,379,Preocupación social,Mensual
 Se preocupa por sus clientes (Dimensión humana),Ago,Total,Total,Mall Paseo,13.0,379,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Cenco Malls,24.5,151,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mallplaza,21.3,151,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Arauco,15.9,151,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Vivo,11.5,151,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Open,8.1,151,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,MUT,21.0,151,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Paseo,9.4,151,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,36.2,150,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,49.4,150,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,19.0,150,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,17.5,150,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,13.5,150,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,MUT,21.7,150,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,15.8,150,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,23.7,150,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,32.4,150,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,32.7,150,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,16.5,150,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,7.2,150,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,10.6,150,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,5.1,150,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM,ZONA2,Cenco Malls,28.6,451,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM,ZONA2,Mallplaza,35.8,451,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM,ZONA2,Mall Arauco,23.0,451,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM,ZONA2,Mall Vivo,15.6,451,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM,ZONA2,Mall Open,9.8,451,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM,ZONA2,MUT,17.6,451,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,RM,ZONA2,Mall Paseo,10.3,451,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Regiones,ZONA2,Cenco Malls,31.2,302,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Regiones,ZONA2,Mallplaza,28.9,302,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Regiones,ZONA2,Mall Arauco,23.1,302,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Regiones,ZONA2,Mall Vivo,13.9,302,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Regiones,ZONA2,Mall Open,11.2,302,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Regiones,ZONA2,MUT,5.3,302,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Regiones,ZONA2,Mall Paseo,15.9,302,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,24.2,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,22.7,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,48.6,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,2.1,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,6.0,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,MUT,3.6,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,27.5,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,19.8,61,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mallplaza,55.7,61,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,24.7,61,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,15.0,61,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Open,12.4,61,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,MUT,6.0,61,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,19.5,61,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Cenco Malls,28.7,61,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mallplaza,30.8,61,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Arauco,13.9,61,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Vivo,13.2,61,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Open,23.7,61,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,MUT,8.3,61,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Paseo,18.1,61,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Cenco Malls,34.0,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mallplaza,10.1,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Arauco,8.2,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Vivo,35.6,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Open,7.6,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Temuco,ZONA_REGIONES,MUT,7.3,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Paseo,4.8,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Cenco Malls,51.2,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mallplaza,21.5,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Arauco,20.8,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Vivo,2.9,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Open,5.0,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Osorno,ZONA_REGIONES,MUT,0.9,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Paseo,9.0,60,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Total,Total,Cenco Malls,29.6,753,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Total,Total,Mallplaza,33.2,753,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Total,Total,Mall Arauco,23.0,753,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Total,Total,Mall Vivo,14.9,753,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Total,Total,Mall Open,10.3,753,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Total,Total,MUT,13.0,753,Preocupación social,Mensual
-Marca honesta/transparante (Dimensión humana),Feb,Total,Total,Mall Paseo,12.4,753,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Cenco Malls,31.9,93,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mallplaza,38.9,93,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Arauco,16.3,93,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Vivo,9.0,93,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Open,13.6,93,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,MUT,14.9,93,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Paseo,21.3,93,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Cenco Malls,15.0,52,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mallplaza,47.2,52,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Arauco,8.5,52,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Vivo,21.8,52,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Open,5.1,52,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,MUT,12.3,52,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Paseo,11.3,52,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,27.5,61,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,38.4,61,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,38.2,61,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,17.9,61,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Open,7.2,61,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,MUT,20.2,61,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,13.3,61,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM,ZONA2,Cenco Malls,25.8,206,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM,ZONA2,Mallplaza,41.1,206,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM,ZONA2,Mall Arauco,20.9,206,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM,ZONA2,Mall Vivo,15.4,206,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM,ZONA2,Mall Open,9.2,206,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM,ZONA2,MUT,15.8,206,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,RM,ZONA2,Mall Paseo,16.0,206,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Regiones,ZONA2,Cenco Malls,36.4,170,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Regiones,ZONA2,Mallplaza,28.4,170,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Regiones,ZONA2,Mall Arauco,29.0,170,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Regiones,ZONA2,Mall Vivo,19.4,170,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Regiones,ZONA2,Mall Open,16.7,170,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Regiones,ZONA2,MUT,0.0,170,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Regiones,ZONA2,Mall Paseo,18.3,170,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,26.3,67,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mallplaza,24.4,67,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,46.6,67,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,13.1,67,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Open,20.4,67,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,67,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,26.3,67,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Cenco Malls,23.2,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mallplaza,67.2,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Arauco,32.6,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Vivo,14.6,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Open,12.5,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,MUT,0.0,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Paseo,30.8,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Cenco Malls,21.1,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mallplaza,17.8,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Arauco,0.0,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Vivo,10.5,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Open,29.3,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,MUT,0.0,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Paseo,2.8,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Cenco Malls,64.0,44,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mallplaza,19.2,44,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Arauco,13.4,44,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Vivo,35.4,44,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Open,5.1,44,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Temuco,ZONA_REGIONES,MUT,0.0,44,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Paseo,8.4,44,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Cenco Malls,53.6,11,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mallplaza,28.3,11,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Arauco,48.2,11,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Vivo,25.3,11,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Open,25.3,11,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Osorno,ZONA_REGIONES,MUT,0.0,11,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Paseo,17.9,11,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Total,Total,Cenco Malls,29.7,376,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Total,Total,Mallplaza,36.4,376,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Total,Total,Mall Arauco,23.9,376,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Total,Total,Mall Vivo,16.9,376,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Total,Total,Mall Open,12.0,376,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Total,Total,MUT,9.9,376,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Sep,Total,Total,Mall Paseo,16.9,376,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Cenco Malls,29.1,53,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mallplaza,37.4,53,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Arauco,24.5,53,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Vivo,17.2,53,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Open,5.6,53,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,MUT,15.8,53,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Paseo,8.0,53,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Cenco Malls,20.9,113,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mallplaza,47.3,113,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Arauco,15.4,113,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Vivo,18.3,113,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Open,10.0,113,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,MUT,21.6,113,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Paseo,14.9,113,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,24.6,96,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,34.3,96,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,26.8,96,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,13.9,96,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Open,13.0,96,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,MUT,17.2,96,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,16.9,96,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM,ZONA2,Cenco Malls,23.8,262,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM,ZONA2,Mallplaza,40.8,262,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM,ZONA2,Mall Arauco,21.2,262,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM,ZONA2,Mall Vivo,16.5,262,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM,ZONA2,Mall Open,10.2,262,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM,ZONA2,MUT,18.9,262,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,RM,ZONA2,Mall Paseo,14.3,262,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Regiones,ZONA2,Cenco Malls,35.1,115,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Regiones,ZONA2,Mallplaza,31.4,115,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Regiones,ZONA2,Mall Arauco,22.8,115,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Regiones,ZONA2,Mall Vivo,22.3,115,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Regiones,ZONA2,Mall Open,20.0,115,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Regiones,ZONA2,MUT,0.0,115,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Regiones,ZONA2,Mall Paseo,13.1,115,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,24.4,23,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mallplaza,14.0,23,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,27.2,23,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,8.5,23,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Open,14.6,23,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,23,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,21.5,23,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Cenco Malls,20.5,18,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mallplaza,84.9,18,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Arauco,15.0,18,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Vivo,0.0,18,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Open,0.0,18,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,MUT,0.0,18,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Paseo,9.2,18,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Cenco Malls,48.8,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mallplaza,24.9,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Arauco,23.4,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Vivo,32.6,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Open,54.6,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,MUT,0.0,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Paseo,23.5,24,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Cenco Malls,35.4,46,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mallplaza,20.9,46,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Arauco,18.2,46,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Vivo,31.7,46,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Open,7.9,46,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Temuco,ZONA_REGIONES,MUT,0.0,46,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Paseo,4.1,46,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Cenco Malls,86.1,4,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mallplaza,68.7,4,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Arauco,68.7,4,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Vivo,58.3,4,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Open,58.3,4,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Osorno,ZONA_REGIONES,MUT,0.0,4,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Paseo,0.0,4,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Total,Total,Cenco Malls,28.0,377,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Total,Total,Mallplaza,37.3,377,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Total,Total,Mall Arauco,21.8,377,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Total,Total,Mall Vivo,18.7,377,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Total,Total,Mall Open,13.8,377,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Total,Total,MUT,11.9,377,Preocupación social,Mensual
+Se preocupa por sus clientes (Dimensión humana),Oct,Total,Total,Mall Paseo,13.8,377,Preocupación social,Mensual
 Marca honesta/transparante (Dimensión humana),Mar,RM ORIENTE,ZONA_RM,Cenco Malls,19.7,75,Preocupación social,Mensual
 Marca honesta/transparante (Dimensión humana),Mar,RM ORIENTE,ZONA_RM,Mallplaza,26.2,75,Preocupación social,Mensual
 Marca honesta/transparante (Dimensión humana),Mar,RM ORIENTE,ZONA_RM,Mall Arauco,19.7,75,Preocupación social,Mensual
@@ -1077,83 +1077,160 @@ Marca honesta/transparante (Dimensión humana),Ago,Total,Total,Mall Vivo,11.6,37
 Marca honesta/transparante (Dimensión humana),Ago,Total,Total,Mall Open,9.3,379,Preocupación social,Mensual
 Marca honesta/transparante (Dimensión humana),Ago,Total,Total,MUT,10.9,379,Preocupación social,Mensual
 Marca honesta/transparante (Dimensión humana),Ago,Total,Total,Mall Paseo,12.5,379,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Cenco Malls,31.1,151,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mallplaza,25.5,151,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Arauco,24.1,151,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Vivo,13.5,151,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Open,8.8,151,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,MUT,23.1,151,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Paseo,12.2,151,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,39.8,150,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,59.7,150,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,18.8,150,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,17.6,150,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,15.3,150,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,MUT,23.7,150,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,19.7,150,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,28.9,150,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,32.2,150,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,37.4,150,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,14.6,150,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,9.3,150,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,14.3,150,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,9.0,150,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM,ZONA2,Cenco Malls,33.6,451,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM,ZONA2,Mallplaza,40.7,451,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM,ZONA2,Mall Arauco,26.8,451,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM,ZONA2,Mall Vivo,15.5,451,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM,ZONA2,Mall Open,11.4,451,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM,ZONA2,MUT,20.2,451,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,RM,ZONA2,Mall Paseo,13.9,451,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Regiones,ZONA2,Cenco Malls,32.9,302,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Regiones,ZONA2,Mallplaza,32.1,302,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Regiones,ZONA2,Mall Arauco,21.7,302,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Regiones,ZONA2,Mall Vivo,14.4,302,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Regiones,ZONA2,Mall Open,15.0,302,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Regiones,ZONA2,MUT,4.4,302,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Regiones,ZONA2,Mall Paseo,16.8,302,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,28.2,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,23.2,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,48.4,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,9.7,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,5.9,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,MUT,5.0,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,28.3,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,23.7,61,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mallplaza,67.1,61,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,24.1,61,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,12.5,61,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Open,10.7,61,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,MUT,4.6,61,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,23.1,61,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Cenco Malls,21.3,61,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mallplaza,25.0,61,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Arauco,8.6,61,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Vivo,11.3,61,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Open,43.4,61,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,MUT,7.8,61,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Paseo,11.9,61,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Cenco Malls,44.5,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mallplaza,11.6,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Arauco,10.0,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Vivo,35.9,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Open,7.9,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Temuco,ZONA_REGIONES,MUT,4.3,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Paseo,6.5,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Cenco Malls,49.5,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mallplaza,29.8,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Arauco,18.4,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Vivo,2.9,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Open,5.0,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Osorno,ZONA_REGIONES,MUT,0.0,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Paseo,14.2,60,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Total,Total,Cenco Malls,33.3,753,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Total,Total,Mallplaza,37.5,753,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Total,Total,Mall Arauco,24.9,753,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Total,Total,Mall Vivo,15.1,753,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Total,Total,Mall Open,12.7,753,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Total,Total,MUT,14.4,753,Preocupación social,Mensual
-Es cercano/amigable (Dimensión humana),Feb,Total,Total,Mall Paseo,15.0,753,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Cenco Malls,26.4,93,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mallplaza,23.9,93,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Arauco,16.1,93,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Vivo,7.3,93,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Open,17.7,93,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,MUT,14.3,93,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Paseo,7.8,93,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Cenco Malls,18.7,52,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mallplaza,53.2,52,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Arauco,11.9,52,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Vivo,16.8,52,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Open,6.4,52,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,MUT,2.0,52,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Paseo,3.3,52,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,22.2,61,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,26.2,61,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,34.8,61,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,9.0,61,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Open,7.7,61,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,MUT,15.7,61,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,6.5,61,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM,ZONA2,Cenco Malls,22.9,206,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM,ZONA2,Mallplaza,32.8,206,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM,ZONA2,Mall Arauco,20.7,206,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM,ZONA2,Mall Vivo,10.5,206,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM,ZONA2,Mall Open,11.4,206,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM,ZONA2,MUT,11.3,206,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,RM,ZONA2,Mall Paseo,6.1,206,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Regiones,ZONA2,Cenco Malls,28.4,170,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Regiones,ZONA2,Mallplaza,21.2,170,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Regiones,ZONA2,Mall Arauco,26.9,170,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Regiones,ZONA2,Mall Vivo,22.4,170,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Regiones,ZONA2,Mall Open,12.5,170,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Regiones,ZONA2,MUT,0.0,170,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Regiones,ZONA2,Mall Paseo,15.0,170,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,16.4,67,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mallplaza,21.9,67,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,49.2,67,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,16.4,67,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Open,13.2,67,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,67,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,23.5,67,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Cenco Malls,24.0,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mallplaza,44.5,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Arauco,20.9,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Vivo,17.6,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Open,14.6,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,MUT,0.0,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Paseo,13.7,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Cenco Malls,17.4,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mallplaza,8.5,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Arauco,3.4,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Vivo,14.6,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Open,22.2,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,MUT,0.0,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Paseo,2.8,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Cenco Malls,48.0,44,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mallplaza,14.6,44,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Arauco,10.3,44,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Vivo,36.4,44,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Open,2.7,44,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Temuco,ZONA_REGIONES,MUT,0.0,44,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Paseo,9.1,44,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Cenco Malls,66.1,11,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mallplaza,20.8,11,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Arauco,25.3,11,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Vivo,32.8,11,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Open,25.3,11,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Osorno,ZONA_REGIONES,MUT,0.0,11,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Paseo,17.9,11,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Total,Total,Cenco Malls,25.0,376,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Total,Total,Mallplaza,28.5,376,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Total,Total,Mall Arauco,23.0,376,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Total,Total,Mall Vivo,14.9,376,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Total,Total,Mall Open,11.8,376,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Total,Total,MUT,7.1,376,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Sep,Total,Total,Mall Paseo,9.4,376,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Cenco Malls,27.8,53,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mallplaza,47.4,53,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Arauco,19.0,53,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Vivo,4.5,53,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Open,5.4,53,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,MUT,17.8,53,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Paseo,3.7,53,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Cenco Malls,17.0,113,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mallplaza,38.6,113,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Arauco,10.9,113,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Vivo,10.4,113,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Open,2.5,113,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,MUT,17.2,113,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Paseo,10.6,113,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,16.8,96,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,29.6,96,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,30.5,96,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,19.4,96,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Open,9.5,96,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,MUT,11.3,96,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,7.9,96,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM,ZONA2,Cenco Malls,19.0,262,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM,ZONA2,Mallplaza,37.1,262,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM,ZONA2,Mall Arauco,19.4,262,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM,ZONA2,Mall Vivo,12.4,262,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM,ZONA2,Mall Open,5.5,262,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM,ZONA2,MUT,15.2,262,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,RM,ZONA2,Mall Paseo,8.4,262,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Regiones,ZONA2,Cenco Malls,20.3,115,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Regiones,ZONA2,Mallplaza,26.9,115,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Regiones,ZONA2,Mall Arauco,16.6,115,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Regiones,ZONA2,Mall Vivo,17.1,115,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Regiones,ZONA2,Mall Open,10.8,115,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Regiones,ZONA2,MUT,0.0,115,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Regiones,ZONA2,Mall Paseo,9.6,115,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,19.1,23,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mallplaza,25.1,23,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,34.0,23,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,9.9,23,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Open,0.0,23,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,23,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,24.4,23,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Cenco Malls,5.4,18,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mallplaza,70.6,18,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Arauco,12.0,18,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Vivo,0.0,18,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Open,0.0,18,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,MUT,0.0,18,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Paseo,6.4,18,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Cenco Malls,27.7,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mallplaza,11.9,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Arauco,14.2,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Vivo,17.4,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Open,38.7,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,MUT,0.0,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Paseo,3.8,24,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Cenco Malls,24.1,46,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mallplaza,20.2,46,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Arauco,8.8,46,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Vivo,30.6,46,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Open,1.7,46,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Temuco,ZONA_REGIONES,MUT,0.0,46,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Paseo,5.1,46,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Cenco Malls,10.4,4,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mallplaza,10.4,4,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Arauco,10.4,4,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Vivo,0.0,4,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Open,58.3,4,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Osorno,ZONA_REGIONES,MUT,0.0,4,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Paseo,0.0,4,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Total,Total,Cenco Malls,19.5,377,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Total,Total,Mallplaza,33.3,377,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Total,Total,Mall Arauco,18.4,377,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Total,Total,Mall Vivo,14.2,377,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Total,Total,Mall Open,7.5,377,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Total,Total,MUT,9.6,377,Preocupación social,Mensual
+Marca honesta/transparante (Dimensión humana),Oct,Total,Total,Mall Paseo,8.8,377,Preocupación social,Mensual
 Es cercano/amigable (Dimensión humana),Mar,RM ORIENTE,ZONA_RM,Cenco Malls,28.7,75,Preocupación social,Mensual
 Es cercano/amigable (Dimensión humana),Mar,RM ORIENTE,ZONA_RM,Mallplaza,33.8,75,Preocupación social,Mensual
 Es cercano/amigable (Dimensión humana),Mar,RM ORIENTE,ZONA_RM,Mall Arauco,17.7,75,Preocupación social,Mensual
@@ -1616,83 +1693,160 @@ Es cercano/amigable (Dimensión humana),Ago,Total,Total,Mall Vivo,14.5,379,Preoc
 Es cercano/amigable (Dimensión humana),Ago,Total,Total,Mall Open,8.0,379,Preocupación social,Mensual
 Es cercano/amigable (Dimensión humana),Ago,Total,Total,MUT,11.8,379,Preocupación social,Mensual
 Es cercano/amigable (Dimensión humana),Ago,Total,Total,Mall Paseo,13.4,379,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Cenco Malls,11.9,151,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mallplaza,21.6,151,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Arauco,15.8,151,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Vivo,8.8,151,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Open,7.6,151,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,MUT,13.3,151,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Paseo,3.9,151,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,30.7,150,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,35.1,150,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,17.5,150,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,14.3,150,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,12.1,150,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,MUT,18.1,150,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,12.9,150,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,24.3,150,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,19.3,150,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,31.4,150,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,14.2,150,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,5.3,150,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,9.5,150,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,5.7,150,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM,ZONA2,Cenco Malls,23.3,451,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM,ZONA2,Mallplaza,25.9,451,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM,ZONA2,Mall Arauco,21.9,451,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM,ZONA2,Mall Vivo,12.7,451,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM,ZONA2,Mall Open,8.5,451,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM,ZONA2,MUT,13.8,451,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,RM,ZONA2,Mall Paseo,7.9,451,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Regiones,ZONA2,Cenco Malls,23.8,302,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Regiones,ZONA2,Mallplaza,24.5,302,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Regiones,ZONA2,Mall Arauco,16.8,302,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Regiones,ZONA2,Mall Vivo,11.8,302,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Regiones,ZONA2,Mall Open,9.7,302,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Regiones,ZONA2,MUT,3.5,302,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Regiones,ZONA2,Mall Paseo,14.8,302,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,17.5,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,16.1,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,32.0,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,4.1,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,1.8,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,MUT,0.9,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,23.8,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,18.8,61,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mallplaza,55.7,61,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,24.0,61,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,13.9,61,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Open,8.1,61,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,MUT,6.0,61,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,18.7,61,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Cenco Malls,10.6,61,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mallplaza,13.4,61,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Arauco,5.8,61,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Vivo,11.2,61,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Open,30.6,61,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,MUT,2.5,61,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Paseo,10.7,61,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Cenco Malls,34.0,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mallplaza,11.9,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Arauco,6.3,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Vivo,25.0,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Open,4.0,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Temuco,ZONA_REGIONES,MUT,7.8,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Paseo,4.9,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Cenco Malls,39.8,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mallplaza,22.5,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Arauco,16.1,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Vivo,4.5,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Open,2.5,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Osorno,ZONA_REGIONES,MUT,0.0,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Paseo,16.1,60,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Total,Total,Cenco Malls,23.5,753,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Total,Total,Mallplaza,25.4,753,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Total,Total,Mall Arauco,20.0,753,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Total,Total,Mall Vivo,12.4,753,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Total,Total,Mall Open,9.0,753,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Total,Total,MUT,10.0,753,Preocupación social,Mensual
-Se pone en mi lugar (Dimensión humana),Feb,Total,Total,Mall Paseo,10.5,753,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Cenco Malls,30.4,93,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mallplaza,30.6,93,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Arauco,18.2,93,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Vivo,14.9,93,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Open,1.8,93,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,MUT,20.4,93,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Paseo,16.3,93,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Cenco Malls,24.7,52,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mallplaza,60.0,52,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Arauco,13.1,52,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Vivo,14.4,52,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Open,4.2,52,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,MUT,10.5,52,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Paseo,12.5,52,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,24.5,61,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,30.8,61,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,32.9,61,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,29.6,61,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Open,9.1,61,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,MUT,17.7,61,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,14.5,61,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM,ZONA2,Cenco Malls,26.9,206,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM,ZONA2,Mallplaza,38.9,206,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM,ZONA2,Mall Arauco,21.3,206,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM,ZONA2,Mall Vivo,19.3,206,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM,ZONA2,Mall Open,4.7,206,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM,ZONA2,MUT,16.8,206,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,RM,ZONA2,Mall Paseo,14.7,206,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Regiones,ZONA2,Cenco Malls,36.2,170,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Regiones,ZONA2,Mallplaza,25.5,170,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Regiones,ZONA2,Mall Arauco,30.5,170,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Regiones,ZONA2,Mall Vivo,22.1,170,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Regiones,ZONA2,Mall Open,16.3,170,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Regiones,ZONA2,MUT,0.0,170,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Regiones,ZONA2,Mall Paseo,19.3,170,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,25.9,67,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mallplaza,23.5,67,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,58.5,67,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,10.4,67,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Open,18.6,67,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,67,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,30.8,67,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Cenco Malls,27.4,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mallplaza,76.7,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Arauco,11.6,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Vivo,16.7,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Open,9.5,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,MUT,0.0,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Paseo,22.3,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Cenco Malls,24.4,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mallplaza,13.4,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Arauco,5.6,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Vivo,13.3,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Open,22.3,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,MUT,0.0,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Paseo,0.0,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Cenco Malls,54.9,44,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mallplaza,6.8,44,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Arauco,12.6,44,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Vivo,49.5,44,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Open,11.7,44,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Temuco,ZONA_REGIONES,MUT,0.0,44,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Paseo,10.3,44,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Cenco Malls,78.6,11,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mallplaza,28.3,11,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Arauco,32.8,11,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Vivo,10.4,11,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Open,25.3,11,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Osorno,ZONA_REGIONES,MUT,0.0,11,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Paseo,25.3,11,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Total,Total,Cenco Malls,30.4,376,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Total,Total,Mallplaza,33.9,376,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Total,Total,Mall Arauco,24.8,376,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Total,Total,Mall Vivo,20.3,376,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Total,Total,Mall Open,9.0,376,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Total,Total,MUT,10.6,376,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Sep,Total,Total,Mall Paseo,16.4,376,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Cenco Malls,31.6,53,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mallplaza,37.9,53,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Arauco,23.7,53,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Vivo,9.3,53,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Open,12.3,53,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,MUT,26.0,53,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Paseo,5.3,53,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Cenco Malls,23.8,113,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mallplaza,53.1,113,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Arauco,10.5,113,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Vivo,15.8,113,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Open,6.3,113,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,MUT,19.4,113,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Paseo,11.2,113,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,17.7,96,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,32.5,96,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,36.5,96,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,19.6,96,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Open,4.7,96,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,MUT,14.5,96,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,13.0,96,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM,ZONA2,Cenco Malls,23.1,262,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM,ZONA2,Mallplaza,42.9,262,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM,ZONA2,Mall Arauco,22.2,262,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM,ZONA2,Mall Vivo,15.9,262,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM,ZONA2,Mall Open,6.9,262,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM,ZONA2,MUT,18.9,262,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,RM,ZONA2,Mall Paseo,10.7,262,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Regiones,ZONA2,Cenco Malls,30.1,115,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Regiones,ZONA2,Mallplaza,33.1,115,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Regiones,ZONA2,Mall Arauco,26.2,115,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Regiones,ZONA2,Mall Vivo,25.8,115,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Regiones,ZONA2,Mall Open,17.9,115,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Regiones,ZONA2,MUT,0.0,115,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Regiones,ZONA2,Mall Paseo,15.0,115,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,32.6,23,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mallplaza,31.6,23,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,59.4,23,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,14.8,23,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Open,27.5,23,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,23,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,29.3,23,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Cenco Malls,13.1,18,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mallplaza,86.8,18,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Arauco,4.0,18,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Vivo,0.0,18,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Open,0.0,18,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,MUT,0.0,18,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Paseo,19.2,18,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Cenco Malls,26.7,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mallplaza,31.0,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Arauco,20.6,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Vivo,26.3,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Open,44.8,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,MUT,0.0,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Paseo,17.5,24,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Cenco Malls,39.4,46,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mallplaza,13.6,46,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Arauco,17.8,46,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Vivo,46.4,46,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Open,4.6,46,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Temuco,ZONA_REGIONES,MUT,0.0,46,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Paseo,3.4,46,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Cenco Malls,10.4,4,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mallplaza,24.3,4,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Arauco,10.4,4,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Vivo,0.0,4,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Open,0.0,4,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Osorno,ZONA_REGIONES,MUT,0.0,4,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Paseo,0.0,4,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Total,Total,Cenco Malls,25.7,377,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Total,Total,Mallplaza,39.3,377,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Total,Total,Mall Arauco,23.7,377,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Total,Total,Mall Vivo,19.6,377,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Total,Total,Mall Open,11.0,377,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Total,Total,MUT,11.9,377,Preocupación social,Mensual
+Es cercano/amigable (Dimensión humana),Oct,Total,Total,Mall Paseo,12.3,377,Preocupación social,Mensual
 Se pone en mi lugar (Dimensión humana),Mar,RM ORIENTE,ZONA_RM,Cenco Malls,12.9,75,Preocupación social,Mensual
 Se pone en mi lugar (Dimensión humana),Mar,RM ORIENTE,ZONA_RM,Mallplaza,16.6,75,Preocupación social,Mensual
 Se pone en mi lugar (Dimensión humana),Mar,RM ORIENTE,ZONA_RM,Mall Arauco,11.5,75,Preocupación social,Mensual
@@ -2155,83 +2309,160 @@ Se pone en mi lugar (Dimensión humana),Ago,Total,Total,Mall Vivo,9.6,379,Preocu
 Se pone en mi lugar (Dimensión humana),Ago,Total,Total,Mall Open,7.9,379,Preocupación social,Mensual
 Se pone en mi lugar (Dimensión humana),Ago,Total,Total,MUT,9.8,379,Preocupación social,Mensual
 Se pone en mi lugar (Dimensión humana),Ago,Total,Total,Mall Paseo,10.1,379,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Cenco Malls,17.0,151,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mallplaza,18.1,151,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Arauco,16.6,151,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Vivo,12.4,151,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Open,11.7,151,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,MUT,22.7,151,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM ORIENTE,ZONA_RM,Mall Paseo,7.5,151,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,32.7,150,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,43.6,150,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,17.5,150,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,22.3,150,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,12.9,150,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,MUT,17.8,150,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,14.7,150,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,22.1,150,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,25.1,150,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,27.6,150,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,10.5,150,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,10.3,150,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,9.2,150,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,8.9,150,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM,ZONA2,Cenco Malls,24.7,451,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM,ZONA2,Mallplaza,30.2,451,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM,ZONA2,Mall Arauco,20.8,451,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM,ZONA2,Mall Vivo,15.5,451,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM,ZONA2,Mall Open,11.7,451,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM,ZONA2,MUT,16.1,451,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,RM,ZONA2,Mall Paseo,10.7,451,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Regiones,ZONA2,Cenco Malls,26.4,302,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Regiones,ZONA2,Mallplaza,25.6,302,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Regiones,ZONA2,Mall Arauco,20.7,302,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Regiones,ZONA2,Mall Vivo,13.4,302,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Regiones,ZONA2,Mall Open,10.1,302,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Regiones,ZONA2,MUT,3.2,302,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Regiones,ZONA2,Mall Paseo,15.4,302,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,19.7,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,19.4,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,37.7,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,7.2,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,2.1,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,MUT,0.9,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,25.5,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,20.5,61,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mallplaza,55.0,61,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,23.8,61,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,11.7,61,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Open,10.1,61,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,MUT,6.0,61,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,21.3,61,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Cenco Malls,17.3,61,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mallplaza,14.8,61,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Arauco,13.1,61,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Vivo,16.4,61,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Open,25.8,61,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,MUT,3.2,61,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Rancagua,ZONA_REGIONES,Mall Paseo,12.3,61,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Cenco Malls,29.9,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mallplaza,12.6,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Arauco,11.0,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Vivo,22.3,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Open,5.9,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Temuco,ZONA_REGIONES,MUT,4.4,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Temuco,ZONA_REGIONES,Mall Paseo,4.9,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Cenco Malls,46.4,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mallplaza,23.2,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Arauco,18.2,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Vivo,8.8,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Open,5.0,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Osorno,ZONA_REGIONES,MUT,0.9,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Osorno,ZONA_REGIONES,Mall Paseo,12.6,60,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Total,Total,Cenco Malls,25.3,753,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Total,Total,Mallplaza,28.4,753,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Total,Total,Mall Arauco,20.8,753,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Total,Total,Mall Vivo,14.7,753,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Total,Total,Mall Open,11.1,753,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Total,Total,MUT,11.3,753,Preocupación social,Mensual
-Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Feb,Total,Total,Mall Paseo,12.5,753,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Cenco Malls,19.7,93,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mallplaza,27.4,93,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Arauco,12.4,93,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Vivo,3.1,93,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Open,3.4,93,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,MUT,10.7,93,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Paseo,7.1,93,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Cenco Malls,17.3,52,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mallplaza,52.0,52,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Arauco,10.3,52,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Vivo,17.5,52,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Open,2.9,52,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,MUT,5.5,52,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Paseo,10.3,52,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,23.8,61,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,19.1,61,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,20.5,61,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,11.4,61,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Open,1.6,61,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,MUT,14.7,61,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,7.9,61,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM,ZONA2,Cenco Malls,20.3,206,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM,ZONA2,Mallplaza,31.7,206,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM,ZONA2,Mall Arauco,14.3,206,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM,ZONA2,Mall Vivo,9.7,206,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM,ZONA2,Mall Open,2.7,206,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM,ZONA2,MUT,10.5,206,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,RM,ZONA2,Mall Paseo,8.3,206,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Regiones,ZONA2,Cenco Malls,25.2,170,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Regiones,ZONA2,Mallplaza,24.8,170,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Regiones,ZONA2,Mall Arauco,25.7,170,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Regiones,ZONA2,Mall Vivo,20.4,170,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Regiones,ZONA2,Mall Open,8.9,170,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Regiones,ZONA2,MUT,0.0,170,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Regiones,ZONA2,Mall Paseo,18.6,170,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,18.9,67,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mallplaza,24.0,67,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,45.7,67,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,11.7,67,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Open,7.3,67,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,67,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,28.9,67,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Cenco Malls,14.6,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mallplaza,61.6,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Arauco,11.6,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Vivo,14.6,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Open,12.5,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,MUT,0.0,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Paseo,15.8,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Cenco Malls,14.0,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mallplaza,8.5,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Arauco,8.0,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Vivo,13.9,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Open,16.1,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,MUT,0.0,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Paseo,2.8,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Cenco Malls,39.9,44,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mallplaza,14.6,44,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Arauco,13.3,44,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Vivo,40.4,44,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Open,5.5,44,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Temuco,ZONA_REGIONES,MUT,0.0,44,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Paseo,10.2,44,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Cenco Malls,61.1,11,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mallplaza,28.3,11,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Arauco,25.3,11,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Vivo,17.9,11,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Open,7.5,11,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Osorno,ZONA_REGIONES,MUT,0.0,11,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Paseo,37.8,11,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Total,Total,Cenco Malls,22.1,376,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Total,Total,Mallplaza,29.2,376,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Total,Total,Mall Arauco,18.5,376,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Total,Total,Mall Vivo,13.7,376,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Total,Total,Mall Open,5.0,376,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Total,Total,MUT,6.6,376,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Sep,Total,Total,Mall Paseo,12.1,376,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Cenco Malls,20.9,53,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mallplaza,25.8,53,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Arauco,10.7,53,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Vivo,2.9,53,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Open,5.4,53,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,MUT,5.7,53,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Paseo,1.2,53,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Cenco Malls,14.9,113,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mallplaza,30.5,113,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Arauco,9.1,113,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Vivo,5.6,113,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Open,7.0,113,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,MUT,13.4,113,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Paseo,6.6,113,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,14.9,96,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,23.0,96,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,23.2,96,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,11.8,96,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Open,9.5,96,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,MUT,5.7,96,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,15.1,96,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM,ZONA2,Cenco Malls,16.1,262,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM,ZONA2,Mallplaza,26.9,262,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM,ZONA2,Mall Arauco,14.4,262,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM,ZONA2,Mall Vivo,7.3,262,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM,ZONA2,Mall Open,7.6,262,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM,ZONA2,MUT,9.2,262,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,RM,ZONA2,Mall Paseo,8.6,262,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Regiones,ZONA2,Cenco Malls,20.1,115,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Regiones,ZONA2,Mallplaza,23.8,115,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Regiones,ZONA2,Mall Arauco,17.3,115,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Regiones,ZONA2,Mall Vivo,18.6,115,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Regiones,ZONA2,Mall Open,16.0,115,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Regiones,ZONA2,MUT,0.0,115,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Regiones,ZONA2,Mall Paseo,12.3,115,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,24.5,23,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mallplaza,12.8,23,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,31.0,23,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,5.3,23,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Open,14.8,23,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,23,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,27.9,23,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Cenco Malls,2.4,18,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mallplaza,68.0,18,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Arauco,19.7,18,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Vivo,0.0,18,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Open,0.0,18,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,MUT,0.0,18,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Paseo,9.2,18,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Cenco Malls,21.0,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mallplaza,15.7,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Arauco,3.8,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Vivo,17.4,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Open,43.1,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,MUT,0.0,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Paseo,3.8,24,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Cenco Malls,25.0,46,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mallplaza,18.7,46,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Arauco,15.6,46,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Vivo,38.2,46,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Open,9.1,46,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Temuco,ZONA_REGIONES,MUT,0.0,46,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Paseo,9.1,46,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Cenco Malls,10.4,4,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mallplaza,10.4,4,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Arauco,10.4,4,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Vivo,0.0,4,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Open,0.0,4,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Osorno,ZONA_REGIONES,MUT,0.0,4,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Paseo,0.0,4,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Total,Total,Cenco Malls,17.6,377,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Total,Total,Mallplaza,25.8,377,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Total,Total,Mall Arauco,15.5,377,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Total,Total,Mall Vivo,11.5,377,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Total,Total,Mall Open,10.7,377,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Total,Total,MUT,5.8,377,Preocupación social,Mensual
+Se pone en mi lugar (Dimensión humana),Oct,Total,Total,Mall Paseo,9.9,377,Preocupación social,Mensual
 Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Mar,RM ORIENTE,ZONA_RM,Cenco Malls,21.6,75,Preocupación social,Mensual
 Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Mar,RM ORIENTE,ZONA_RM,Mallplaza,22.0,75,Preocupación social,Mensual
 Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Mar,RM ORIENTE,ZONA_RM,Mall Arauco,19.6,75,Preocupación social,Mensual
@@ -2694,3 +2925,157 @@ Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Ago,Tota
 Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Ago,Total,Total,Mall Open,7.6,379,Preocupación social,Mensual
 Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Ago,Total,Total,MUT,11.2,379,Preocupación social,Mensual
 Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Ago,Total,Total,Mall Paseo,9.2,379,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Cenco Malls,15.2,93,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mallplaza,17.3,93,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Arauco,11.4,93,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Vivo,8.8,93,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Open,6.5,93,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,MUT,12.8,93,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM ORIENTE,ZONA_RM,Mall Paseo,14.4,93,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Cenco Malls,19.5,52,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mallplaza,41.5,52,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Arauco,17.9,52,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Vivo,8.3,52,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Open,11.4,52,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,MUT,8.5,52,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM SUR ORIENTE,ZONA_RM,Mall Paseo,10.7,52,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,18.4,61,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,22.6,61,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,29.6,61,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,14.2,61,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Open,3.7,61,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,MUT,18.8,61,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,9.5,61,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM,ZONA2,Cenco Malls,17.4,206,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM,ZONA2,Mallplaza,25.8,206,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM,ZONA2,Mall Arauco,18.9,206,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM,ZONA2,Mall Vivo,10.3,206,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM,ZONA2,Mall Open,7.0,206,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM,ZONA2,MUT,13.5,206,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,RM,ZONA2,Mall Paseo,11.8,206,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Regiones,ZONA2,Cenco Malls,31.3,170,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Regiones,ZONA2,Mallplaza,21.2,170,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Regiones,ZONA2,Mall Arauco,31.3,170,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Regiones,ZONA2,Mall Vivo,18.4,170,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Regiones,ZONA2,Mall Open,10.7,170,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Regiones,ZONA2,MUT,0.0,170,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Regiones,ZONA2,Mall Paseo,18.1,170,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,17.4,67,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mallplaza,17.0,67,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,54.2,67,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,7.8,67,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Open,8.8,67,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,67,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,30.6,67,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Cenco Malls,18.8,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mallplaza,43.2,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Arauco,28.2,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Vivo,12.5,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Open,12.5,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,MUT,0.0,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Antofagasta,ZONA_REGIONES,Mall Paseo,16.7,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Cenco Malls,25.3,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mallplaza,7.0,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Arauco,3.4,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Vivo,13.3,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Open,12.9,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,MUT,0.0,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Rancagua,ZONA_REGIONES,Mall Paseo,0.0,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Cenco Malls,58.1,44,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mallplaza,23.5,44,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Arauco,11.9,44,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Vivo,41.8,44,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Open,10.1,44,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Temuco,ZONA_REGIONES,MUT,0.0,44,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Temuco,ZONA_REGIONES,Mall Paseo,9.1,44,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Cenco Malls,53.6,11,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mallplaza,20.8,11,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Arauco,45.3,11,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Vivo,10.4,11,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Open,17.9,11,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Osorno,ZONA_REGIONES,MUT,0.0,11,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Osorno,ZONA_REGIONES,Mall Paseo,25.3,11,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Total,Total,Cenco Malls,22.5,376,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Total,Total,Mallplaza,24.1,376,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Total,Total,Mall Arauco,23.5,376,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Total,Total,Mall Vivo,13.3,376,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Total,Total,Mall Open,8.4,376,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Total,Total,MUT,8.5,376,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Sep,Total,Total,Mall Paseo,14.2,376,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Cenco Malls,27.4,53,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mallplaza,34.1,53,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Arauco,17.2,53,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Vivo,19.2,53,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Open,7.1,53,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,MUT,14.0,53,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM ORIENTE,ZONA_RM,Mall Paseo,4.3,53,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Cenco Malls,15.8,113,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mallplaza,38.8,113,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Arauco,17.5,113,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Vivo,15.6,113,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Open,2.3,113,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,MUT,16.8,113,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM SUR ORIENTE,ZONA_RM,Mall Paseo,10.2,113,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,10.5,96,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,22.1,96,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,21.6,96,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,14.4,96,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Open,8.8,96,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,MUT,15.0,96,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,13.0,96,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM,ZONA2,Cenco Malls,16.2,262,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM,ZONA2,Mallplaza,32.0,262,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM,ZONA2,Mall Arauco,18.9,262,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM,ZONA2,Mall Vivo,15.9,262,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM,ZONA2,Mall Open,5.5,262,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM,ZONA2,MUT,15.6,262,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,RM,ZONA2,Mall Paseo,10.1,262,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Regiones,ZONA2,Cenco Malls,31.1,115,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Regiones,ZONA2,Mallplaza,31.3,115,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Regiones,ZONA2,Mall Arauco,21.2,115,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Regiones,ZONA2,Mall Vivo,22.5,115,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Regiones,ZONA2,Mall Open,19.2,115,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Regiones,ZONA2,MUT,0.0,115,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Regiones,ZONA2,Mall Paseo,11.5,115,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,24.3,23,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mallplaza,24.6,23,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,36.7,23,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,19.9,23,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Open,14.9,23,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,23,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,14.6,23,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Cenco Malls,15.5,18,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mallplaza,78.3,18,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Arauco,25.3,18,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Vivo,0.0,18,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Open,0.0,18,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,MUT,0.0,18,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Antofagasta,ZONA_REGIONES,Mall Paseo,4.0,18,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Cenco Malls,48.8,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mallplaza,19.6,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Arauco,23.4,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Vivo,25.4,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Open,49.6,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,MUT,0.0,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Rancagua,ZONA_REGIONES,Mall Paseo,16.8,24,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Cenco Malls,33.7,46,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mallplaza,19.2,46,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Arauco,8.4,46,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Vivo,34.3,46,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Open,8.5,46,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Temuco,ZONA_REGIONES,MUT,0.0,46,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Temuco,ZONA_REGIONES,Mall Paseo,4.8,46,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Cenco Malls,10.4,4,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mallplaza,68.7,4,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Arauco,10.4,4,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Vivo,0.0,4,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Open,58.3,4,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Osorno,ZONA_REGIONES,MUT,0.0,4,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Osorno,ZONA_REGIONES,Mall Paseo,58.3,4,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Total,Total,Cenco Malls,21.7,377,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Total,Total,Mallplaza,31.7,377,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Total,Total,Mall Arauco,19.7,377,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Total,Total,Mall Vivo,18.3,377,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Total,Total,Mall Open,10.6,377,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Total,Total,MUT,9.8,377,Preocupación social,Mensual
+Se preocupa por el bienestar de personas y el mundo (Dimensión humana),Oct,Total,Total,Mall Paseo,10.6,377,Preocupación social,Mensual
