@@ -1,158 +1,4 @@
 ﻿PREGUNTA,MES_MED,SEGMENTO,TIPO_SEGMENTO,MARCA,FREC_PONDERADO,N,TIPO_MES
-Conocimiento,Mar,RM ORIENTE,ZONA_RM,Cenco Malls,66.4,75,Mensual
-Conocimiento,Mar,RM ORIENTE,ZONA_RM,Mallplaza,67.5,75,Mensual
-Conocimiento,Mar,RM ORIENTE,ZONA_RM,Mall Arauco,73.8,75,Mensual
-Conocimiento,Mar,RM ORIENTE,ZONA_RM,Mall Vivo,65.1,75,Mensual
-Conocimiento,Mar,RM ORIENTE,ZONA_RM,Mall Open,28.2,75,Mensual
-Conocimiento,Mar,RM ORIENTE,ZONA_RM,MUT,49.2,75,Mensual
-Conocimiento,Mar,RM ORIENTE,ZONA_RM,Mall Paseo,29.7,75,Mensual
-Conocimiento,Mar,RM SUR ORIENTE,ZONA_RM,Cenco Malls,59.3,75,Mensual
-Conocimiento,Mar,RM SUR ORIENTE,ZONA_RM,Mallplaza,89.4,75,Mensual
-Conocimiento,Mar,RM SUR ORIENTE,ZONA_RM,Mall Arauco,38.7,75,Mensual
-Conocimiento,Mar,RM SUR ORIENTE,ZONA_RM,Mall Vivo,53.1,75,Mensual
-Conocimiento,Mar,RM SUR ORIENTE,ZONA_RM,Mall Open,15.7,75,Mensual
-Conocimiento,Mar,RM SUR ORIENTE,ZONA_RM,MUT,24.9,75,Mensual
-Conocimiento,Mar,RM SUR ORIENTE,ZONA_RM,Mall Paseo,33.3,75,Mensual
-Conocimiento,Mar,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,46.1,75,Mensual
-Conocimiento,Mar,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,72.2,75,Mensual
-Conocimiento,Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,60.5,75,Mensual
-Conocimiento,Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,54.7,75,Mensual
-Conocimiento,Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Open,20.4,75,Mensual
-Conocimiento,Mar,RM CENTRO PONIENTE,ZONA_RM,MUT,23.3,75,Mensual
-Conocimiento,Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,24.1,75,Mensual
-Conocimiento,Mar,RM,ZONA2,Cenco Malls,56.9,225,Mensual
-Conocimiento,Mar,RM,ZONA2,Mallplaza,77.1,225,Mensual
-Conocimiento,Mar,RM,ZONA2,Mall Arauco,56.5,225,Mensual
-Conocimiento,Mar,RM,ZONA2,Mall Vivo,57.2,225,Mensual
-Conocimiento,Mar,RM,ZONA2,Mall Open,21.0,225,Mensual
-Conocimiento,Mar,RM,ZONA2,MUT,31.5,225,Mensual
-Conocimiento,Mar,RM,ZONA2,Mall Paseo,29.1,225,Mensual
-Conocimiento,Mar,Regiones,ZONA2,Cenco Malls,50.6,150,Mensual
-Conocimiento,Mar,Regiones,ZONA2,Mallplaza,60.2,150,Mensual
-Conocimiento,Mar,Regiones,ZONA2,Mall Arauco,42.4,150,Mensual
-Conocimiento,Mar,Regiones,ZONA2,Mall Vivo,29.3,150,Mensual
-Conocimiento,Mar,Regiones,ZONA2,Mall Open,25.7,150,Mensual
-Conocimiento,Mar,Regiones,ZONA2,MUT,0.0,150,Mensual
-Conocimiento,Mar,Regiones,ZONA2,Mall Paseo,40.2,150,Mensual
-Conocimiento,Mar,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,37.5,30,Mensual
-Conocimiento,Mar,Gran Valparaíso,ZONA_REGIONES,Mallplaza,49.3,30,Mensual
-Conocimiento,Mar,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,62.8,30,Mensual
-Conocimiento,Mar,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,6.6,30,Mensual
-Conocimiento,Mar,Gran Valparaíso,ZONA_REGIONES,Mall Open,25.1,30,Mensual
-Conocimiento,Mar,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,30,Mensual
-Conocimiento,Mar,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,57.8,30,Mensual
-Conocimiento,Mar,Antofagasta,ZONA_REGIONES,Cenco Malls,24.4,30,Mensual
-Conocimiento,Mar,Antofagasta,ZONA_REGIONES,Mallplaza,97.6,30,Mensual
-Conocimiento,Mar,Antofagasta,ZONA_REGIONES,Mall Arauco,29.3,30,Mensual
-Conocimiento,Mar,Antofagasta,ZONA_REGIONES,Mall Vivo,16.4,30,Mensual
-Conocimiento,Mar,Antofagasta,ZONA_REGIONES,Mall Open,9.1,30,Mensual
-Conocimiento,Mar,Antofagasta,ZONA_REGIONES,MUT,0.0,30,Mensual
-Conocimiento,Mar,Antofagasta,ZONA_REGIONES,Mall Paseo,33.3,30,Mensual
-Conocimiento,Mar,Rancagua,ZONA_REGIONES,Cenco Malls,62.8,30,Mensual
-Conocimiento,Mar,Rancagua,ZONA_REGIONES,Mallplaza,46.2,30,Mensual
-Conocimiento,Mar,Rancagua,ZONA_REGIONES,Mall Arauco,20.7,30,Mensual
-Conocimiento,Mar,Rancagua,ZONA_REGIONES,Mall Vivo,50.6,30,Mensual
-Conocimiento,Mar,Rancagua,ZONA_REGIONES,Mall Open,71.6,30,Mensual
-Conocimiento,Mar,Rancagua,ZONA_REGIONES,MUT,0.0,30,Mensual
-Conocimiento,Mar,Rancagua,ZONA_REGIONES,Mall Paseo,31.9,30,Mensual
-Conocimiento,Mar,Temuco,ZONA_REGIONES,Cenco Malls,60.9,30,Mensual
-Conocimiento,Mar,Temuco,ZONA_REGIONES,Mallplaza,52.7,30,Mensual
-Conocimiento,Mar,Temuco,ZONA_REGIONES,Mall Arauco,62.2,30,Mensual
-Conocimiento,Mar,Temuco,ZONA_REGIONES,Mall Vivo,64.4,30,Mensual
-Conocimiento,Mar,Temuco,ZONA_REGIONES,Mall Open,16.3,30,Mensual
-Conocimiento,Mar,Temuco,ZONA_REGIONES,MUT,0.0,30,Mensual
-Conocimiento,Mar,Temuco,ZONA_REGIONES,Mall Paseo,29.6,30,Mensual
-Conocimiento,Mar,Osorno,ZONA_REGIONES,Cenco Malls,77.6,30,Mensual
-Conocimiento,Mar,Osorno,ZONA_REGIONES,Mallplaza,47.2,30,Mensual
-Conocimiento,Mar,Osorno,ZONA_REGIONES,Mall Arauco,36.3,30,Mensual
-Conocimiento,Mar,Osorno,ZONA_REGIONES,Mall Vivo,15.8,30,Mensual
-Conocimiento,Mar,Osorno,ZONA_REGIONES,Mall Open,10.2,30,Mensual
-Conocimiento,Mar,Osorno,ZONA_REGIONES,MUT,0.0,30,Mensual
-Conocimiento,Mar,Osorno,ZONA_REGIONES,Mall Paseo,46.6,30,Mensual
-Conocimiento,Mar,Total,Total,Cenco Malls,54.6,375,Mensual
-Conocimiento,Mar,Total,Total,Mallplaza,70.8,375,Mensual
-Conocimiento,Mar,Total,Total,Mall Arauco,51.2,375,Mensual
-Conocimiento,Mar,Total,Total,Mall Vivo,46.8,375,Mensual
-Conocimiento,Mar,Total,Total,Mall Open,22.7,375,Mensual
-Conocimiento,Mar,Total,Total,MUT,19.8,375,Mensual
-Conocimiento,Mar,Total,Total,Mall Paseo,33.2,375,Mensual
-Conocimiento,Abr,RM ORIENTE,ZONA_RM,Cenco Malls,68.5,75,Mensual
-Conocimiento,Abr,RM ORIENTE,ZONA_RM,Mallplaza,71.7,75,Mensual
-Conocimiento,Abr,RM ORIENTE,ZONA_RM,Mall Arauco,68.1,75,Mensual
-Conocimiento,Abr,RM ORIENTE,ZONA_RM,Mall Vivo,54.6,75,Mensual
-Conocimiento,Abr,RM ORIENTE,ZONA_RM,Mall Open,36.0,75,Mensual
-Conocimiento,Abr,RM ORIENTE,ZONA_RM,MUT,41.6,75,Mensual
-Conocimiento,Abr,RM ORIENTE,ZONA_RM,Mall Paseo,24.2,75,Mensual
-Conocimiento,Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,43.1,75,Mensual
-Conocimiento,Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,87.9,75,Mensual
-Conocimiento,Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,39.8,75,Mensual
-Conocimiento,Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,47.7,75,Mensual
-Conocimiento,Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,15.2,75,Mensual
-Conocimiento,Abr,RM SUR ORIENTE,ZONA_RM,MUT,27.7,75,Mensual
-Conocimiento,Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,40.5,75,Mensual
-Conocimiento,Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,50.4,75,Mensual
-Conocimiento,Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,74.7,75,Mensual
-Conocimiento,Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,64.9,75,Mensual
-Conocimiento,Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,60.3,75,Mensual
-Conocimiento,Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,8.4,75,Mensual
-Conocimiento,Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,31.9,75,Mensual
-Conocimiento,Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,31.3,75,Mensual
-Conocimiento,Abr,RM,ZONA2,Cenco Malls,53.5,225,Mensual
-Conocimiento,Abr,RM,ZONA2,Mallplaza,78.2,225,Mensual
-Conocimiento,Abr,RM,ZONA2,Mall Arauco,57.5,225,Mensual
-Conocimiento,Abr,RM,ZONA2,Mall Vivo,54.3,225,Mensual
-Conocimiento,Abr,RM,ZONA2,Mall Open,19.1,225,Mensual
-Conocimiento,Abr,RM,ZONA2,MUT,33.5,225,Mensual
-Conocimiento,Abr,RM,ZONA2,Mall Paseo,32.2,225,Mensual
-Conocimiento,Abr,Regiones,ZONA2,Cenco Malls,46.0,151,Mensual
-Conocimiento,Abr,Regiones,ZONA2,Mallplaza,65.0,151,Mensual
-Conocimiento,Abr,Regiones,ZONA2,Mall Arauco,44.6,151,Mensual
-Conocimiento,Abr,Regiones,ZONA2,Mall Vivo,39.7,151,Mensual
-Conocimiento,Abr,Regiones,ZONA2,Mall Open,30.7,151,Mensual
-Conocimiento,Abr,Regiones,ZONA2,MUT,0.0,151,Mensual
-Conocimiento,Abr,Regiones,ZONA2,Mall Paseo,36.3,151,Mensual
-Conocimiento,Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,43.2,30,Mensual
-Conocimiento,Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,54.5,30,Mensual
-Conocimiento,Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,55.1,30,Mensual
-Conocimiento,Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,21.1,30,Mensual
-Conocimiento,Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,39.7,30,Mensual
-Conocimiento,Abr,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,30,Mensual
-Conocimiento,Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,47.2,30,Mensual
-Conocimiento,Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,17.0,31,Mensual
-Conocimiento,Abr,Antofagasta,ZONA_REGIONES,Mallplaza,97.5,31,Mensual
-Conocimiento,Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,35.9,31,Mensual
-Conocimiento,Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,28.4,31,Mensual
-Conocimiento,Abr,Antofagasta,ZONA_REGIONES,Mall Open,3.1,31,Mensual
-Conocimiento,Abr,Antofagasta,ZONA_REGIONES,MUT,0.0,31,Mensual
-Conocimiento,Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,19.9,31,Mensual
-Conocimiento,Abr,Rancagua,ZONA_REGIONES,Cenco Malls,47.1,30,Mensual
-Conocimiento,Abr,Rancagua,ZONA_REGIONES,Mallplaza,80.8,30,Mensual
-Conocimiento,Abr,Rancagua,ZONA_REGIONES,Mall Arauco,57.9,30,Mensual
-Conocimiento,Abr,Rancagua,ZONA_REGIONES,Mall Vivo,63.2,30,Mensual
-Conocimiento,Abr,Rancagua,ZONA_REGIONES,Mall Open,80.4,30,Mensual
-Conocimiento,Abr,Rancagua,ZONA_REGIONES,MUT,0.0,30,Mensual
-Conocimiento,Abr,Rancagua,ZONA_REGIONES,Mall Paseo,37.5,30,Mensual
-Conocimiento,Abr,Temuco,ZONA_REGIONES,Cenco Malls,68.1,30,Mensual
-Conocimiento,Abr,Temuco,ZONA_REGIONES,Mallplaza,47.7,30,Mensual
-Conocimiento,Abr,Temuco,ZONA_REGIONES,Mall Arauco,39.6,30,Mensual
-Conocimiento,Abr,Temuco,ZONA_REGIONES,Mall Vivo,64.5,30,Mensual
-Conocimiento,Abr,Temuco,ZONA_REGIONES,Mall Open,0.0,30,Mensual
-Conocimiento,Abr,Temuco,ZONA_REGIONES,MUT,0.0,30,Mensual
-Conocimiento,Abr,Temuco,ZONA_REGIONES,Mall Paseo,20.3,30,Mensual
-Conocimiento,Abr,Osorno,ZONA_REGIONES,Cenco Malls,60.0,30,Mensual
-Conocimiento,Abr,Osorno,ZONA_REGIONES,Mallplaza,36.6,30,Mensual
-Conocimiento,Abr,Osorno,ZONA_REGIONES,Mall Arauco,33.5,30,Mensual
-Conocimiento,Abr,Osorno,ZONA_REGIONES,Mall Vivo,22.7,30,Mensual
-Conocimiento,Abr,Osorno,ZONA_REGIONES,Mall Open,21.3,30,Mensual
-Conocimiento,Abr,Osorno,ZONA_REGIONES,MUT,0.0,30,Mensual
-Conocimiento,Abr,Osorno,ZONA_REGIONES,Mall Paseo,55.4,30,Mensual
-Conocimiento,Abr,Total,Total,Cenco Malls,50.7,376,Mensual
-Conocimiento,Abr,Total,Total,Mallplaza,73.3,376,Mensual
-Conocimiento,Abr,Total,Total,Mall Arauco,52.7,376,Mensual
-Conocimiento,Abr,Total,Total,Mall Vivo,48.9,376,Mensual
-Conocimiento,Abr,Total,Total,Mall Open,23.4,376,Mensual
-Conocimiento,Abr,Total,Total,MUT,21.1,376,Mensual
-Conocimiento,Abr,Total,Total,Mall Paseo,33.7,376,Mensual
 Conocimiento,May,RM ORIENTE,ZONA_RM,Cenco Malls,74.8,77,Mensual
 Conocimiento,May,RM ORIENTE,ZONA_RM,Mallplaza,78.1,77,Mensual
 Conocimiento,May,RM ORIENTE,ZONA_RM,Mall Arauco,65.5,77,Mensual
@@ -615,3 +461,80 @@ Conocimiento,Oct,Total,Total,Mall Vivo,50.2,377,Mensual
 Conocimiento,Oct,Total,Total,Mall Open,22.6,377,Mensual
 Conocimiento,Oct,Total,Total,MUT,24.1,377,Mensual
 Conocimiento,Oct,Total,Total,Mall Paseo,31.2,377,Mensual
+Conocimiento,Nov,RM ORIENTE,ZONA_RM,Cenco Malls,73.3,80,Mensual
+Conocimiento,Nov,RM ORIENTE,ZONA_RM,Mallplaza,62.9,80,Mensual
+Conocimiento,Nov,RM ORIENTE,ZONA_RM,Mall Arauco,56.9,80,Mensual
+Conocimiento,Nov,RM ORIENTE,ZONA_RM,Mall Vivo,45.0,80,Mensual
+Conocimiento,Nov,RM ORIENTE,ZONA_RM,Mall Open,34.0,80,Mensual
+Conocimiento,Nov,RM ORIENTE,ZONA_RM,MUT,49.4,80,Mensual
+Conocimiento,Nov,RM ORIENTE,ZONA_RM,Mall Paseo,35.5,80,Mensual
+Conocimiento,Nov,RM SUR ORIENTE,ZONA_RM,Cenco Malls,51.3,61,Mensual
+Conocimiento,Nov,RM SUR ORIENTE,ZONA_RM,Mallplaza,86.2,61,Mensual
+Conocimiento,Nov,RM SUR ORIENTE,ZONA_RM,Mall Arauco,36.4,61,Mensual
+Conocimiento,Nov,RM SUR ORIENTE,ZONA_RM,Mall Vivo,53.7,61,Mensual
+Conocimiento,Nov,RM SUR ORIENTE,ZONA_RM,Mall Open,16.9,61,Mensual
+Conocimiento,Nov,RM SUR ORIENTE,ZONA_RM,MUT,21.3,61,Mensual
+Conocimiento,Nov,RM SUR ORIENTE,ZONA_RM,Mall Paseo,32.0,61,Mensual
+Conocimiento,Nov,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,32.9,52,Mensual
+Conocimiento,Nov,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,58.5,52,Mensual
+Conocimiento,Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,78.0,52,Mensual
+Conocimiento,Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,44.5,52,Mensual
+Conocimiento,Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Open,13.2,52,Mensual
+Conocimiento,Nov,RM CENTRO PONIENTE,ZONA_RM,MUT,27.5,52,Mensual
+Conocimiento,Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,15.8,52,Mensual
+Conocimiento,Nov,RM,ZONA2,Cenco Malls,54.7,193,Mensual
+Conocimiento,Nov,RM,ZONA2,Mallplaza,69.1,193,Mensual
+Conocimiento,Nov,RM,ZONA2,Mall Arauco,56.4,193,Mensual
+Conocimiento,Nov,RM,ZONA2,Mall Vivo,47.6,193,Mensual
+Conocimiento,Nov,RM,ZONA2,Mall Open,22.6,193,Mensual
+Conocimiento,Nov,RM,ZONA2,MUT,34.1,193,Mensual
+Conocimiento,Nov,RM,ZONA2,Mall Paseo,28.8,193,Mensual
+Conocimiento,Nov,Regiones,ZONA2,Cenco Malls,59.0,190,Mensual
+Conocimiento,Nov,Regiones,ZONA2,Mallplaza,54.0,190,Mensual
+Conocimiento,Nov,Regiones,ZONA2,Mall Arauco,46.8,190,Mensual
+Conocimiento,Nov,Regiones,ZONA2,Mall Vivo,44.8,190,Mensual
+Conocimiento,Nov,Regiones,ZONA2,Mall Open,27.1,190,Mensual
+Conocimiento,Nov,Regiones,ZONA2,MUT,0.0,190,Mensual
+Conocimiento,Nov,Regiones,ZONA2,Mall Paseo,30.3,190,Mensual
+Conocimiento,Nov,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,49.7,56,Mensual
+Conocimiento,Nov,Gran Valparaíso,ZONA_REGIONES,Mallplaza,63.8,56,Mensual
+Conocimiento,Nov,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,77.3,56,Mensual
+Conocimiento,Nov,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,30.6,56,Mensual
+Conocimiento,Nov,Gran Valparaíso,ZONA_REGIONES,Mall Open,28.8,56,Mensual
+Conocimiento,Nov,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,56,Mensual
+Conocimiento,Nov,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,49.1,56,Mensual
+Conocimiento,Nov,Antofagasta,ZONA_REGIONES,Cenco Malls,36.0,21,Mensual
+Conocimiento,Nov,Antofagasta,ZONA_REGIONES,Mallplaza,100.0,21,Mensual
+Conocimiento,Nov,Antofagasta,ZONA_REGIONES,Mall Arauco,39.8,21,Mensual
+Conocimiento,Nov,Antofagasta,ZONA_REGIONES,Mall Vivo,28.4,21,Mensual
+Conocimiento,Nov,Antofagasta,ZONA_REGIONES,Mall Open,5.7,21,Mensual
+Conocimiento,Nov,Antofagasta,ZONA_REGIONES,MUT,0.0,21,Mensual
+Conocimiento,Nov,Antofagasta,ZONA_REGIONES,Mall Paseo,16.6,21,Mensual
+Conocimiento,Nov,Rancagua,ZONA_REGIONES,Cenco Malls,52.5,34,Mensual
+Conocimiento,Nov,Rancagua,ZONA_REGIONES,Mallplaza,52.3,34,Mensual
+Conocimiento,Nov,Rancagua,ZONA_REGIONES,Mall Arauco,27.3,34,Mensual
+Conocimiento,Nov,Rancagua,ZONA_REGIONES,Mall Vivo,62.3,34,Mensual
+Conocimiento,Nov,Rancagua,ZONA_REGIONES,Mall Open,65.8,34,Mensual
+Conocimiento,Nov,Rancagua,ZONA_REGIONES,MUT,0.0,34,Mensual
+Conocimiento,Nov,Rancagua,ZONA_REGIONES,Mall Paseo,28.3,34,Mensual
+Conocimiento,Nov,Temuco,ZONA_REGIONES,Cenco Malls,76.2,67,Mensual
+Conocimiento,Nov,Temuco,ZONA_REGIONES,Mallplaza,34.2,67,Mensual
+Conocimiento,Nov,Temuco,ZONA_REGIONES,Mall Arauco,38.0,67,Mensual
+Conocimiento,Nov,Temuco,ZONA_REGIONES,Mall Vivo,58.2,67,Mensual
+Conocimiento,Nov,Temuco,ZONA_REGIONES,Mall Open,13.0,67,Mensual
+Conocimiento,Nov,Temuco,ZONA_REGIONES,MUT,0.0,67,Mensual
+Conocimiento,Nov,Temuco,ZONA_REGIONES,Mall Paseo,20.9,67,Mensual
+Conocimiento,Nov,Osorno,ZONA_REGIONES,Cenco Malls,76.0,12,Mensual
+Conocimiento,Nov,Osorno,ZONA_REGIONES,Mallplaza,33.3,12,Mensual
+Conocimiento,Nov,Osorno,ZONA_REGIONES,Mall Arauco,26.7,12,Mensual
+Conocimiento,Nov,Osorno,ZONA_REGIONES,Mall Vivo,3.5,12,Mensual
+Conocimiento,Nov,Osorno,ZONA_REGIONES,Mall Open,0.0,12,Mensual
+Conocimiento,Nov,Osorno,ZONA_REGIONES,MUT,0.0,12,Mensual
+Conocimiento,Nov,Osorno,ZONA_REGIONES,Mall Paseo,24.0,12,Mensual
+Conocimiento,Nov,Total,Total,Cenco Malls,56.3,383,Mensual
+Conocimiento,Nov,Total,Total,Mallplaza,63.5,383,Mensual
+Conocimiento,Nov,Total,Total,Mall Arauco,52.8,383,Mensual
+Conocimiento,Nov,Total,Total,Mall Vivo,46.6,383,Mensual
+Conocimiento,Nov,Total,Total,Mall Open,24.2,383,Mensual
+Conocimiento,Nov,Total,Total,MUT,21.5,383,Mensual
+Conocimiento,Nov,Total,Total,Mall Paseo,29.3,383,Mensual

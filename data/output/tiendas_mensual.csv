@@ -1,158 +1,4 @@
 ﻿PREGUNTA,MES_MED,SEGMENTO,TIPO_SEGMENTO,MARCA,FREC_PONDERADO,N,DIMENSION,TIPO_MES
-Se encuentra impecable (Dimensión impecable),Mar,RM ORIENTE,ZONA_RM,Cenco Malls,35.2,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM ORIENTE,ZONA_RM,Mallplaza,31.6,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM ORIENTE,ZONA_RM,Mall Arauco,35.3,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM ORIENTE,ZONA_RM,Mall Vivo,27.3,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM ORIENTE,ZONA_RM,Mall Open,10.5,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM ORIENTE,ZONA_RM,MUT,22.3,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM ORIENTE,ZONA_RM,Mall Paseo,15.2,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM SUR ORIENTE,ZONA_RM,Cenco Malls,36.6,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM SUR ORIENTE,ZONA_RM,Mallplaza,65.1,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM SUR ORIENTE,ZONA_RM,Mall Arauco,17.9,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM SUR ORIENTE,ZONA_RM,Mall Vivo,16.5,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM SUR ORIENTE,ZONA_RM,Mall Open,12.6,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM SUR ORIENTE,ZONA_RM,MUT,21.7,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM SUR ORIENTE,ZONA_RM,Mall Paseo,15.4,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,32.1,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,42.9,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,42.1,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,14.7,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Open,15.2,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM CENTRO PONIENTE,ZONA_RM,MUT,19.7,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,10.7,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM,ZONA2,Cenco Malls,34.7,225,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM,ZONA2,Mallplaza,47.7,225,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM,ZONA2,Mall Arauco,31.2,225,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM,ZONA2,Mall Vivo,19.1,225,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM,ZONA2,Mall Open,12.9,225,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM,ZONA2,MUT,21.2,225,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,RM,ZONA2,Mall Paseo,13.7,225,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Regiones,ZONA2,Cenco Malls,45.4,150,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Regiones,ZONA2,Mallplaza,45.9,150,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Regiones,ZONA2,Mall Arauco,38.4,150,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Regiones,ZONA2,Mall Vivo,22.2,150,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Regiones,ZONA2,Mall Open,16.1,150,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Regiones,ZONA2,MUT,12.1,150,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Regiones,ZONA2,Mall Paseo,23.8,150,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,24.0,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Gran Valparaíso,ZONA_REGIONES,Mallplaza,42.4,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,58.8,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,12.8,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Open,16.2,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Gran Valparaíso,ZONA_REGIONES,MUT,9.1,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,42.8,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Antofagasta,ZONA_REGIONES,Cenco Malls,34.6,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Antofagasta,ZONA_REGIONES,Mallplaza,83.7,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Antofagasta,ZONA_REGIONES,Mall Arauco,51.3,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Antofagasta,ZONA_REGIONES,Mall Vivo,26.5,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Antofagasta,ZONA_REGIONES,Mall Open,13.4,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Antofagasta,ZONA_REGIONES,MUT,4.9,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Antofagasta,ZONA_REGIONES,Mall Paseo,26.4,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Rancagua,ZONA_REGIONES,Cenco Malls,53.8,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Rancagua,ZONA_REGIONES,Mallplaza,31.8,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Rancagua,ZONA_REGIONES,Mall Arauco,14.6,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Rancagua,ZONA_REGIONES,Mall Vivo,19.0,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Rancagua,ZONA_REGIONES,Mall Open,24.4,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Rancagua,ZONA_REGIONES,MUT,12.7,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Rancagua,ZONA_REGIONES,Mall Paseo,3.0,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Temuco,ZONA_REGIONES,Cenco Malls,55.4,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Temuco,ZONA_REGIONES,Mallplaza,35.2,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Temuco,ZONA_REGIONES,Mall Arauco,35.7,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Temuco,ZONA_REGIONES,Mall Vivo,40.5,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Temuco,ZONA_REGIONES,Mall Open,17.5,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Temuco,ZONA_REGIONES,MUT,25.4,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Temuco,ZONA_REGIONES,Mall Paseo,15.8,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Osorno,ZONA_REGIONES,Cenco Malls,66.9,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Osorno,ZONA_REGIONES,Mallplaza,26.4,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Osorno,ZONA_REGIONES,Mall Arauco,23.9,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Osorno,ZONA_REGIONES,Mall Vivo,12.6,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Osorno,ZONA_REGIONES,Mall Open,9.7,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Osorno,ZONA_REGIONES,MUT,11.1,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Osorno,ZONA_REGIONES,Mall Paseo,26.8,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Total,Total,Cenco Malls,38.7,375,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Total,Total,Mallplaza,47.0,375,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Total,Total,Mall Arauco,33.9,375,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Total,Total,Mall Vivo,20.2,375,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Total,Total,Mall Open,14.1,375,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Total,Total,MUT,17.8,375,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Mar,Total,Total,Mall Paseo,17.5,375,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM ORIENTE,ZONA_RM,Cenco Malls,46.2,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM ORIENTE,ZONA_RM,Mallplaza,34.4,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM ORIENTE,ZONA_RM,Mall Arauco,37.7,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM ORIENTE,ZONA_RM,Mall Vivo,14.1,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM ORIENTE,ZONA_RM,Mall Open,10.5,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM ORIENTE,ZONA_RM,MUT,29.3,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM ORIENTE,ZONA_RM,Mall Paseo,6.7,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,26.4,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,53.1,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,15.4,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,15.0,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,8.6,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM SUR ORIENTE,ZONA_RM,MUT,25.9,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,8.2,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,35.3,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,32.0,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,38.4,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,11.8,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,6.4,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,20.9,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,3.2,75,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM,ZONA2,Cenco Malls,35.6,225,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM,ZONA2,Mallplaza,39.8,225,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM,ZONA2,Mall Arauco,30.5,225,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM,ZONA2,Mall Vivo,13.6,225,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM,ZONA2,Mall Open,8.4,225,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM,ZONA2,MUT,25.1,225,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,RM,ZONA2,Mall Paseo,6.0,225,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Regiones,ZONA2,Cenco Malls,38.9,151,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Regiones,ZONA2,Mallplaza,40.2,151,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Regiones,ZONA2,Mall Arauco,26.6,151,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Regiones,ZONA2,Mall Vivo,22.8,151,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Regiones,ZONA2,Mall Open,21.3,151,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Regiones,ZONA2,MUT,11.2,151,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Regiones,ZONA2,Mall Paseo,25.6,151,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,39.5,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,40.7,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,55.4,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,22.7,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,31.5,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Gran Valparaíso,ZONA_REGIONES,MUT,30.4,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,43.8,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,9.0,31,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Antofagasta,ZONA_REGIONES,Mallplaza,72.3,31,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,19.4,31,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,13.9,31,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Antofagasta,ZONA_REGIONES,Mall Open,11.9,31,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Antofagasta,ZONA_REGIONES,MUT,2.9,31,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,32.6,31,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Rancagua,ZONA_REGIONES,Cenco Malls,36.3,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Rancagua,ZONA_REGIONES,Mallplaza,22.7,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Rancagua,ZONA_REGIONES,Mall Arauco,27.6,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Rancagua,ZONA_REGIONES,Mall Vivo,33.3,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Rancagua,ZONA_REGIONES,Mall Open,47.6,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Rancagua,ZONA_REGIONES,MUT,11.6,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Rancagua,ZONA_REGIONES,Mall Paseo,17.8,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Temuco,ZONA_REGIONES,Cenco Malls,65.4,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Temuco,ZONA_REGIONES,Mallplaza,22.7,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Temuco,ZONA_REGIONES,Mall Arauco,13.0,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Temuco,ZONA_REGIONES,Mall Vivo,41.4,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Temuco,ZONA_REGIONES,Mall Open,5.4,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Temuco,ZONA_REGIONES,MUT,5.8,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Temuco,ZONA_REGIONES,Mall Paseo,7.1,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Osorno,ZONA_REGIONES,Cenco Malls,51.7,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Osorno,ZONA_REGIONES,Mallplaza,39.6,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Osorno,ZONA_REGIONES,Mall Arauco,17.3,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Osorno,ZONA_REGIONES,Mall Vivo,5.6,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Osorno,ZONA_REGIONES,Mall Open,5.6,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Osorno,ZONA_REGIONES,MUT,6.1,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Osorno,ZONA_REGIONES,Mall Paseo,25.1,30,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Total,Total,Cenco Malls,36.9,376,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Total,Total,Mallplaza,39.9,376,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Total,Total,Mall Arauco,29.1,376,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Total,Total,Mall Vivo,17.0,376,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Total,Total,Mall Open,13.2,376,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Total,Total,MUT,19.9,376,Tiendas y Servicios,Mensual
-Se encuentra impecable (Dimensión impecable),Abr,Total,Total,Mall Paseo,13.3,376,Tiendas y Servicios,Mensual
 Se encuentra impecable (Dimensión impecable),May,RM ORIENTE,ZONA_RM,Cenco Malls,38.8,77,Tiendas y Servicios,Mensual
 Se encuentra impecable (Dimensión impecable),May,RM ORIENTE,ZONA_RM,Mallplaza,36.9,77,Tiendas y Servicios,Mensual
 Se encuentra impecable (Dimensión impecable),May,RM ORIENTE,ZONA_RM,Mall Arauco,22.3,77,Tiendas y Servicios,Mensual
@@ -615,160 +461,83 @@ Se encuentra impecable (Dimensión impecable),Oct,Total,Total,Mall Vivo,22.4,377
 Se encuentra impecable (Dimensión impecable),Oct,Total,Total,Mall Open,16.1,377,Tiendas y Servicios,Mensual
 Se encuentra impecable (Dimensión impecable),Oct,Total,Total,MUT,16.8,377,Tiendas y Servicios,Mensual
 Se encuentra impecable (Dimensión impecable),Oct,Total,Total,Mall Paseo,17.7,377,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,Cenco Malls,31.2,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,Mallplaza,19.8,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,Mall Arauco,27.4,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,Mall Vivo,14.5,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,Mall Open,3.8,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,MUT,13.6,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,Mall Paseo,12.5,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,Cenco Malls,24.2,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,Mallplaza,50.2,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,Mall Arauco,12.4,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,Mall Vivo,5.3,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,Mall Open,9.2,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,MUT,13.4,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,Mall Paseo,10.3,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,26.2,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,36.8,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,34.0,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,17.4,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Open,12.2,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,MUT,14.9,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,9.9,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM,ZONA2,Cenco Malls,27.0,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM,ZONA2,Mallplaza,36.7,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM,ZONA2,Mall Arauco,24.2,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM,ZONA2,Mall Vivo,12.2,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM,ZONA2,Mall Open,8.7,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM,ZONA2,MUT,14.0,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,RM,ZONA2,Mall Paseo,10.8,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Regiones,ZONA2,Cenco Malls,33.1,150,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Regiones,ZONA2,Mallplaza,43.9,150,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Regiones,ZONA2,Mall Arauco,25.3,150,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Regiones,ZONA2,Mall Vivo,17.2,150,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Regiones,ZONA2,Mall Open,18.6,150,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Regiones,ZONA2,MUT,7.5,150,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Regiones,ZONA2,Mall Paseo,21.1,150,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,19.7,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,Mallplaza,39.1,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,50.2,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,15.2,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,Mall Open,21.6,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,MUT,5.1,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,26.5,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,Cenco Malls,33.2,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,Mallplaza,70.2,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,Mall Arauco,15.5,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,Mall Vivo,12.3,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,Mall Open,7.8,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,MUT,0.0,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,Mall Paseo,29.6,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,Cenco Malls,35.6,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,Mallplaza,26.5,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,Mall Arauco,10.8,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,Mall Vivo,0.0,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,Mall Open,18.1,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,MUT,10.1,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,Mall Paseo,0.0,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,Cenco Malls,41.1,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,Mallplaza,45.6,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,Mall Arauco,27.4,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,Mall Vivo,39.4,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,Mall Open,32.3,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,MUT,21.4,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,Mall Paseo,18.2,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,Cenco Malls,38.6,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,Mallplaza,31.7,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,Mall Arauco,20.4,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,Mall Vivo,20.9,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,Mall Open,15.2,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,MUT,3.3,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,Mall Paseo,28.3,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Total,Total,Cenco Malls,29.2,375,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Total,Total,Mallplaza,39.4,375,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Total,Total,Mall Arauco,24.6,375,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Total,Total,Mall Vivo,14.0,375,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Total,Total,Mall Open,12.3,375,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Total,Total,MUT,11.6,375,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Mar,Total,Total,Mall Paseo,14.6,375,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,Cenco Malls,36.5,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,Mallplaza,33.1,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,Mall Arauco,38.8,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,Mall Vivo,10.8,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,Mall Open,16.1,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,MUT,23.0,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,Mall Paseo,11.8,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,17.8,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,27.5,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,17.7,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,7.6,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,6.0,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,MUT,9.0,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,7.8,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,28.0,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,30.9,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,28.4,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,12.5,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,2.9,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,11.8,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,6.4,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM,ZONA2,Cenco Malls,27.2,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM,ZONA2,Mallplaza,30.4,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM,ZONA2,Mall Arauco,28.0,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM,ZONA2,Mall Vivo,10.3,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM,ZONA2,Mall Open,8.0,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM,ZONA2,MUT,14.3,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,RM,ZONA2,Mall Paseo,8.5,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Regiones,ZONA2,Cenco Malls,26.4,151,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Regiones,ZONA2,Mallplaza,38.4,151,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Regiones,ZONA2,Mall Arauco,20.8,151,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Regiones,ZONA2,Mall Vivo,19.4,151,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Regiones,ZONA2,Mall Open,18.8,151,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Regiones,ZONA2,MUT,5.6,151,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Regiones,ZONA2,Mall Paseo,18.7,151,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,7.7,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,16.4,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,27.9,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,8.3,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,11.4,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,MUT,7.8,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,4.1,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,3.2,31,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,Mallplaza,70.7,31,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,33.8,31,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,11.8,31,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,Mall Open,11.8,31,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,MUT,0.0,31,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,25.4,31,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,Cenco Malls,21.2,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,Mallplaza,32.6,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,Mall Arauco,13.3,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,Mall Vivo,32.5,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,Mall Open,45.8,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,MUT,11.1,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,Mall Paseo,26.0,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,Cenco Malls,53.9,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,Mallplaza,20.6,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,Mall Arauco,9.7,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,Mall Vivo,28.6,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,Mall Open,3.8,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,MUT,3.1,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,Mall Paseo,5.4,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,Cenco Malls,51.7,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,Mallplaza,45.5,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,Mall Arauco,17.9,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,Mall Vivo,15.7,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,Mall Open,15.3,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,MUT,5.5,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,Mall Paseo,28.0,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Total,Total,Cenco Malls,26.9,376,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Total,Total,Mallplaza,33.4,376,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Total,Total,Mall Arauco,25.3,376,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Total,Total,Mall Vivo,13.7,376,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Total,Total,Mall Open,12.0,376,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Total,Total,MUT,11.1,376,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Abr,Total,Total,Mall Paseo,12.3,376,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM ORIENTE,ZONA_RM,Cenco Malls,43.7,80,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM ORIENTE,ZONA_RM,Mallplaza,33.8,80,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM ORIENTE,ZONA_RM,Mall Arauco,24.7,80,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM ORIENTE,ZONA_RM,Mall Vivo,17.8,80,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM ORIENTE,ZONA_RM,Mall Open,26.5,80,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM ORIENTE,ZONA_RM,MUT,38.8,80,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM ORIENTE,ZONA_RM,Mall Paseo,20.6,80,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM SUR ORIENTE,ZONA_RM,Cenco Malls,34.3,61,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM SUR ORIENTE,ZONA_RM,Mallplaza,52.8,61,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM SUR ORIENTE,ZONA_RM,Mall Arauco,22.2,61,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM SUR ORIENTE,ZONA_RM,Mall Vivo,21.3,61,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM SUR ORIENTE,ZONA_RM,Mall Open,8.4,61,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM SUR ORIENTE,ZONA_RM,MUT,23.1,61,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM SUR ORIENTE,ZONA_RM,Mall Paseo,11.5,61,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,23.3,52,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,30.3,52,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,39.2,52,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,38.1,52,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Open,9.8,52,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM CENTRO PONIENTE,ZONA_RM,MUT,22.9,52,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,7.7,52,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM,ZONA2,Cenco Malls,34.9,193,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM,ZONA2,Mallplaza,38.9,193,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM,ZONA2,Mall Arauco,28.0,193,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM,ZONA2,Mall Vivo,24.7,193,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM,ZONA2,Mall Open,15.9,193,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM,ZONA2,MUT,29.2,193,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,RM,ZONA2,Mall Paseo,14.0,193,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Regiones,ZONA2,Cenco Malls,47.6,190,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Regiones,ZONA2,Mallplaza,33.4,190,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Regiones,ZONA2,Mall Arauco,33.1,190,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Regiones,ZONA2,Mall Vivo,24.0,190,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Regiones,ZONA2,Mall Open,20.3,190,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Regiones,ZONA2,MUT,0.0,190,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Regiones,ZONA2,Mall Paseo,18.3,190,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,38.5,56,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Gran Valparaíso,ZONA_REGIONES,Mallplaza,42.4,56,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,53.9,56,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,18.4,56,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Gran Valparaíso,ZONA_REGIONES,Mall Open,27.5,56,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,56,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,26.9,56,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Antofagasta,ZONA_REGIONES,Cenco Malls,14.6,21,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Antofagasta,ZONA_REGIONES,Mallplaza,83.4,21,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Antofagasta,ZONA_REGIONES,Mall Arauco,23.8,21,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Antofagasta,ZONA_REGIONES,Mall Vivo,6.6,21,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Antofagasta,ZONA_REGIONES,Mall Open,3.9,21,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Antofagasta,ZONA_REGIONES,MUT,0.0,21,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Antofagasta,ZONA_REGIONES,Mall Paseo,9.6,21,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Rancagua,ZONA_REGIONES,Cenco Malls,36.9,34,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Rancagua,ZONA_REGIONES,Mallplaza,23.3,34,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Rancagua,ZONA_REGIONES,Mall Arauco,12.9,34,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Rancagua,ZONA_REGIONES,Mall Vivo,22.8,34,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Rancagua,ZONA_REGIONES,Mall Open,34.7,34,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Rancagua,ZONA_REGIONES,MUT,0.0,34,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Rancagua,ZONA_REGIONES,Mall Paseo,19.9,34,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Temuco,ZONA_REGIONES,Cenco Malls,72.1,67,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Temuco,ZONA_REGIONES,Mallplaza,14.9,67,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Temuco,ZONA_REGIONES,Mall Arauco,30.7,67,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Temuco,ZONA_REGIONES,Mall Vivo,38.3,67,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Temuco,ZONA_REGIONES,Mall Open,11.5,67,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Temuco,ZONA_REGIONES,MUT,0.0,67,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Temuco,ZONA_REGIONES,Mall Paseo,13.6,67,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Osorno,ZONA_REGIONES,Cenco Malls,55.1,12,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Osorno,ZONA_REGIONES,Mallplaza,33.3,12,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Osorno,ZONA_REGIONES,Mall Arauco,33.3,12,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Osorno,ZONA_REGIONES,Mall Vivo,6.5,12,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Osorno,ZONA_REGIONES,Mall Open,15.3,12,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Osorno,ZONA_REGIONES,MUT,0.0,12,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Osorno,ZONA_REGIONES,Mall Paseo,13.1,12,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Total,Total,Cenco Malls,39.6,383,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Total,Total,Mallplaza,36.9,383,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Total,Total,Mall Arauco,29.9,383,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Total,Total,Mall Vivo,24.5,383,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Total,Total,Mall Open,17.5,383,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Total,Total,MUT,18.4,383,Tiendas y Servicios,Mensual
+Se encuentra impecable (Dimensión impecable),Nov,Total,Total,Mall Paseo,15.6,383,Tiendas y Servicios,Mensual
 "Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",May,RM ORIENTE,ZONA_RM,Cenco Malls,29.2,77,Tiendas y Servicios,Mensual
 "Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",May,RM ORIENTE,ZONA_RM,Mallplaza,34.4,77,Tiendas y Servicios,Mensual
 "Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",May,RM ORIENTE,ZONA_RM,Mall Arauco,21.8,77,Tiendas y Servicios,Mensual
@@ -1231,160 +1000,83 @@ Se encuentra impecable (Dimensión impecable),Oct,Total,Total,Mall Paseo,17.7,37
 "Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Oct,Total,Total,Mall Open,11.0,377,Tiendas y Servicios,Mensual
 "Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Oct,Total,Total,MUT,10.8,377,Tiendas y Servicios,Mensual
 "Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Oct,Total,Total,Mall Paseo,11.1,377,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,Cenco Malls,29.7,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,Mallplaza,26.7,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,Mall Arauco,33.5,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,Mall Vivo,13.6,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,Mall Open,12.0,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,MUT,20.8,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,Mall Paseo,7.6,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,Cenco Malls,28.9,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,Mallplaza,49.8,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,Mall Arauco,21.7,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,Mall Vivo,7.0,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,Mall Open,7.7,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,MUT,10.9,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,Mall Paseo,7.8,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,24.0,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,47.1,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,35.6,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,11.6,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Open,14.3,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,MUT,17.4,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,8.5,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM,ZONA2,Cenco Malls,27.4,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM,ZONA2,Mallplaza,42.1,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM,ZONA2,Mall Arauco,29.9,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM,ZONA2,Mall Vivo,10.5,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM,ZONA2,Mall Open,11.2,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM,ZONA2,MUT,16.0,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,RM,ZONA2,Mall Paseo,8.0,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Regiones,ZONA2,Cenco Malls,36.6,150,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Regiones,ZONA2,Mallplaza,44.3,150,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Regiones,ZONA2,Mall Arauco,26.8,150,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Regiones,ZONA2,Mall Vivo,11.3,150,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Regiones,ZONA2,Mall Open,18.8,150,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Regiones,ZONA2,MUT,12.9,150,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Regiones,ZONA2,Mall Paseo,21.7,150,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,23.8,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,Mallplaza,40.2,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,52.2,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,10.6,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,Mall Open,18.4,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,MUT,10.6,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,24.0,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,Cenco Malls,30.8,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,Mallplaza,70.0,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,Mall Arauco,22.7,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,Mall Vivo,5.0,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,Mall Open,10.3,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,MUT,10.9,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,Mall Paseo,27.0,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,Cenco Malls,52.7,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,Mallplaza,18.2,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,Mall Arauco,12.8,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,Mall Vivo,4.5,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,Mall Open,30.4,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,MUT,12.1,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,Mall Paseo,4.5,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,Cenco Malls,41.2,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,Mallplaza,54.3,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,Mall Arauco,20.7,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,Mall Vivo,35.1,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,Mall Open,21.3,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,MUT,27.8,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,Mall Paseo,18.9,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,Cenco Malls,38.6,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,Mallplaza,32.5,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,Mall Arauco,21.8,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,Mall Vivo,2.7,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,Mall Open,15.7,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,MUT,3.9,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,Mall Paseo,32.6,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Total,Total,Cenco Malls,30.8,375,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Total,Total,Mallplaza,42.9,375,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Total,Total,Mall Arauco,28.8,375,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Total,Total,Mall Vivo,10.8,375,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Total,Total,Mall Open,14.0,375,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Total,Total,MUT,14.9,375,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Mar,Total,Total,Mall Paseo,13.1,375,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,Cenco Malls,37.7,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,Mallplaza,38.5,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,Mall Arauco,43.4,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,Mall Vivo,15.2,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,Mall Open,13.5,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,MUT,27.9,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,Mall Paseo,9.1,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,21.4,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,30.4,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,16.0,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,11.7,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,8.8,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,MUT,18.3,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,6.4,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,27.0,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,26.1,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,31.0,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,11.8,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,5.7,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,10.8,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,4.6,75,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM,ZONA2,Cenco Malls,28.4,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM,ZONA2,Mallplaza,31.4,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM,ZONA2,Mall Arauco,29.8,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM,ZONA2,Mall Vivo,12.8,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM,ZONA2,Mall Open,9.1,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM,ZONA2,MUT,18.5,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,RM,ZONA2,Mall Paseo,6.6,225,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Regiones,ZONA2,Cenco Malls,36.1,151,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Regiones,ZONA2,Mallplaza,39.6,151,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Regiones,ZONA2,Mall Arauco,20.3,151,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Regiones,ZONA2,Mall Vivo,17.6,151,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Regiones,ZONA2,Mall Open,17.7,151,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Regiones,ZONA2,MUT,5.4,151,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Regiones,ZONA2,Mall Paseo,16.0,151,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,18.1,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,24.1,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,25.5,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,0.0,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,10.9,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,MUT,2.6,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,18.2,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,9.0,31,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,Mallplaza,79.1,31,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,27.5,31,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,12.1,31,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,Mall Open,11.0,31,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,MUT,0.0,31,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,15.6,31,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,Cenco Malls,27.3,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,Mallplaza,30.3,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,Mall Arauco,15.5,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,Mall Vivo,35.0,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,Mall Open,42.1,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,MUT,16.3,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,Mall Paseo,19.0,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,Cenco Malls,64.7,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,Mallplaza,22.4,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,Mall Arauco,16.7,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,Mall Vivo,31.0,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,Mall Open,2.7,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,MUT,3.1,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,Mall Paseo,3.8,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,Cenco Malls,68.2,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,Mallplaza,36.2,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,Mall Arauco,15.9,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,Mall Vivo,9.4,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,Mall Open,16.3,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,MUT,3.4,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,Mall Paseo,20.8,30,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Total,Total,Cenco Malls,31.2,376,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Total,Total,Mallplaza,34.4,376,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Total,Total,Mall Arauco,26.3,376,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Total,Total,Mall Vivo,14.6,376,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Total,Total,Mall Open,12.3,376,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Total,Total,MUT,13.7,376,Tiendas y Servicios,Mensual
-"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Abr,Total,Total,Mall Paseo,10.0,376,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,Cenco Malls,33.1,80,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,Mallplaza,28.9,80,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,Mall Arauco,23.5,80,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,Mall Vivo,9.8,80,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,Mall Open,8.8,80,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,MUT,26.1,80,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,Mall Paseo,9.1,80,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,Cenco Malls,25.5,61,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,Mallplaza,53.6,61,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,Mall Arauco,12.6,61,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,Mall Vivo,4.9,61,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,Mall Open,4.7,61,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,MUT,12.4,61,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,Mall Paseo,12.5,61,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,27.4,52,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,25.7,52,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,24.0,52,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,31.0,52,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Open,5.9,52,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,MUT,22.9,52,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,5.8,52,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM,ZONA2,Cenco Malls,29.0,193,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM,ZONA2,Mallplaza,35.9,193,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM,ZONA2,Mall Arauco,20.1,193,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM,ZONA2,Mall Vivo,14.3,193,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM,ZONA2,Mall Open,6.6,193,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM,ZONA2,MUT,20.8,193,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,RM,ZONA2,Mall Paseo,9.2,193,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Regiones,ZONA2,Cenco Malls,36.5,190,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Regiones,ZONA2,Mallplaza,27.6,190,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Regiones,ZONA2,Mall Arauco,22.2,190,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Regiones,ZONA2,Mall Vivo,19.8,190,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Regiones,ZONA2,Mall Open,18.7,190,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Regiones,ZONA2,MUT,0.0,190,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Regiones,ZONA2,Mall Paseo,13.1,190,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,22.5,56,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,Mallplaza,26.6,56,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,44.8,56,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,12.6,56,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,Mall Open,15.7,56,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,56,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,23.3,56,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,Cenco Malls,13.9,21,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,Mallplaza,71.5,21,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,Mall Arauco,9.6,21,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,Mall Vivo,2.3,21,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,Mall Open,9.6,21,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,MUT,0.0,21,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,Mall Paseo,8.3,21,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,Cenco Malls,34.6,34,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,Mallplaza,29.1,34,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,Mall Arauco,10.9,34,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,Mall Vivo,20.8,34,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,Mall Open,37.1,34,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,MUT,0.0,34,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,Mall Paseo,7.5,34,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,Cenco Malls,52.6,67,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,Mallplaza,9.9,67,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,Mall Arauco,10.4,67,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,Mall Vivo,29.3,67,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,Mall Open,12.1,67,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,MUT,0.0,67,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,Mall Paseo,6.2,67,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,Cenco Malls,68.1,12,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,Mallplaza,44.2,12,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,Mall Arauco,44.2,12,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,Mall Vivo,32.7,12,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,Mall Open,24.0,12,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,MUT,0.0,12,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,Mall Paseo,32.7,12,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Total,Total,Cenco Malls,31.8,383,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Total,Total,Mallplaza,32.8,383,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Total,Total,Mall Arauco,20.9,383,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Total,Total,Mall Vivo,16.3,383,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Total,Total,Mall Open,11.1,383,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Total,Total,MUT,13.1,383,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido fuera (Dimensión impecable)",Nov,Total,Total,Mall Paseo,10.7,383,Tiendas y Servicios,Mensual
 "Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",May,RM ORIENTE,ZONA_RM,Cenco Malls,29.9,77,Tiendas y Servicios,Mensual
 "Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",May,RM ORIENTE,ZONA_RM,Mallplaza,33.6,77,Tiendas y Servicios,Mensual
 "Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",May,RM ORIENTE,ZONA_RM,Mall Arauco,26.2,77,Tiendas y Servicios,Mensual
@@ -1847,160 +1539,83 @@ Se encuentra impecable (Dimensión impecable),Oct,Total,Total,Mall Paseo,17.7,37
 "Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Oct,Total,Total,Mall Open,9.6,377,Tiendas y Servicios,Mensual
 "Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Oct,Total,Total,MUT,11.4,377,Tiendas y Servicios,Mensual
 "Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Oct,Total,Total,Mall Paseo,13.7,377,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM ORIENTE,ZONA_RM,Cenco Malls,26.5,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM ORIENTE,ZONA_RM,Mallplaza,23.7,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM ORIENTE,ZONA_RM,Mall Arauco,21.7,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM ORIENTE,ZONA_RM,Mall Vivo,11.8,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM ORIENTE,ZONA_RM,Mall Open,3.8,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM ORIENTE,ZONA_RM,MUT,21.4,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM ORIENTE,ZONA_RM,Mall Paseo,5.0,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM SUR ORIENTE,ZONA_RM,Cenco Malls,20.9,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM SUR ORIENTE,ZONA_RM,Mallplaza,58.0,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM SUR ORIENTE,ZONA_RM,Mall Arauco,12.0,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM SUR ORIENTE,ZONA_RM,Mall Vivo,10.2,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM SUR ORIENTE,ZONA_RM,Mall Open,5.4,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM SUR ORIENTE,ZONA_RM,MUT,12.0,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM SUR ORIENTE,ZONA_RM,Mall Paseo,5.5,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,27.2,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,41.1,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,41.0,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,18.5,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Open,8.1,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM CENTRO PONIENTE,ZONA_RM,MUT,16.7,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,13.8,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM,ZONA2,Cenco Malls,24.7,225,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM,ZONA2,Mallplaza,42.2,225,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM,ZONA2,Mall Arauco,24.7,225,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM,ZONA2,Mall Vivo,13.5,225,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM,ZONA2,Mall Open,5.8,225,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM,ZONA2,MUT,16.4,225,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,RM,ZONA2,Mall Paseo,8.2,225,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Regiones,ZONA2,Cenco Malls,38.3,150,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Regiones,ZONA2,Mallplaza,41.7,150,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Regiones,ZONA2,Mall Arauco,32.3,150,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Regiones,ZONA2,Mall Vivo,14.6,150,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Regiones,ZONA2,Mall Open,13.6,150,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Regiones,ZONA2,MUT,10.6,150,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Regiones,ZONA2,Mall Paseo,19.3,150,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,26.0,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Gran Valparaíso,ZONA_REGIONES,Mallplaza,45.6,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,62.3,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,7.0,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Open,8.8,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Gran Valparaíso,ZONA_REGIONES,MUT,6.6,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,23.0,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Antofagasta,ZONA_REGIONES,Cenco Malls,31.2,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Antofagasta,ZONA_REGIONES,Mallplaza,73.3,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Antofagasta,ZONA_REGIONES,Mall Arauco,27.4,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Antofagasta,ZONA_REGIONES,Mall Vivo,7.8,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Antofagasta,ZONA_REGIONES,Mall Open,7.4,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Antofagasta,ZONA_REGIONES,MUT,4.9,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Antofagasta,ZONA_REGIONES,Mall Paseo,30.9,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Rancagua,ZONA_REGIONES,Cenco Malls,46.7,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Rancagua,ZONA_REGIONES,Mallplaza,10.6,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Rancagua,ZONA_REGIONES,Mall Arauco,3.0,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Rancagua,ZONA_REGIONES,Mall Vivo,7.9,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Rancagua,ZONA_REGIONES,Mall Open,16.2,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Rancagua,ZONA_REGIONES,MUT,8.8,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Rancagua,ZONA_REGIONES,Mall Paseo,0.0,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Temuco,ZONA_REGIONES,Cenco Malls,44.5,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Temuco,ZONA_REGIONES,Mallplaza,42.5,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Temuco,ZONA_REGIONES,Mall Arauco,34.2,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Temuco,ZONA_REGIONES,Mall Vivo,31.6,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Temuco,ZONA_REGIONES,Mall Open,19.7,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Temuco,ZONA_REGIONES,MUT,27.6,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Temuco,ZONA_REGIONES,Mall Paseo,15.8,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Osorno,ZONA_REGIONES,Cenco Malls,47.7,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Osorno,ZONA_REGIONES,Mallplaza,27.7,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Osorno,ZONA_REGIONES,Mall Arauco,30.0,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Osorno,ZONA_REGIONES,Mall Vivo,22.2,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Osorno,ZONA_REGIONES,Mall Open,18.6,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Osorno,ZONA_REGIONES,MUT,7.2,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Osorno,ZONA_REGIONES,Mall Paseo,23.0,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Total,Total,Cenco Malls,29.8,375,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Total,Total,Mallplaza,42.0,375,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Total,Total,Mall Arauco,27.5,375,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Total,Total,Mall Vivo,13.9,375,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Total,Total,Mall Open,8.7,375,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Total,Total,MUT,14.2,375,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Mar,Total,Total,Mall Paseo,12.3,375,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM ORIENTE,ZONA_RM,Cenco Malls,32.7,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM ORIENTE,ZONA_RM,Mallplaza,29.9,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM ORIENTE,ZONA_RM,Mall Arauco,29.4,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM ORIENTE,ZONA_RM,Mall Vivo,10.6,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM ORIENTE,ZONA_RM,Mall Open,10.2,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM ORIENTE,ZONA_RM,MUT,19.3,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM ORIENTE,ZONA_RM,Mall Paseo,8.3,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,23.9,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,47.5,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,20.3,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,14.5,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,4.3,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM SUR ORIENTE,ZONA_RM,MUT,16.8,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,5.8,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,20.3,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,31.8,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,25.2,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,13.4,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,4.4,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,14.7,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,5.9,75,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM,ZONA2,Cenco Malls,25.3,225,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM,ZONA2,Mallplaza,36.4,225,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM,ZONA2,Mall Arauco,24.9,225,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM,ZONA2,Mall Vivo,12.9,225,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM,ZONA2,Mall Open,6.1,225,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM,ZONA2,MUT,16.8,225,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,RM,ZONA2,Mall Paseo,6.6,225,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Regiones,ZONA2,Cenco Malls,37.0,151,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Regiones,ZONA2,Mallplaza,44.5,151,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Regiones,ZONA2,Mall Arauco,21.0,151,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Regiones,ZONA2,Mall Vivo,14.0,151,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Regiones,ZONA2,Mall Open,16.2,151,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Regiones,ZONA2,MUT,8.5,151,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Regiones,ZONA2,Mall Paseo,22.5,151,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,41.9,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,37.1,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,34.1,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,19.5,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,20.6,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Gran Valparaíso,ZONA_REGIONES,MUT,24.7,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,31.4,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,6.1,31,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Antofagasta,ZONA_REGIONES,Mallplaza,79.0,31,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,19.8,31,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,2.1,31,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Antofagasta,ZONA_REGIONES,Mall Open,2.1,31,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Antofagasta,ZONA_REGIONES,MUT,0.0,31,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,34.0,31,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Rancagua,ZONA_REGIONES,Cenco Malls,26.7,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Rancagua,ZONA_REGIONES,Mallplaza,32.5,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Rancagua,ZONA_REGIONES,Mall Arauco,16.3,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Rancagua,ZONA_REGIONES,Mall Vivo,23.8,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Rancagua,ZONA_REGIONES,Mall Open,36.1,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Rancagua,ZONA_REGIONES,MUT,11.6,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Rancagua,ZONA_REGIONES,Mall Paseo,19.1,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Temuco,ZONA_REGIONES,Cenco Malls,64.7,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Temuco,ZONA_REGIONES,Mallplaza,18.0,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Temuco,ZONA_REGIONES,Mall Arauco,14.0,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Temuco,ZONA_REGIONES,Mall Vivo,20.5,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Temuco,ZONA_REGIONES,Mall Open,3.1,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Temuco,ZONA_REGIONES,MUT,3.1,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Temuco,ZONA_REGIONES,Mall Paseo,3.8,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Osorno,ZONA_REGIONES,Cenco Malls,54.5,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Osorno,ZONA_REGIONES,Mallplaza,49.8,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Osorno,ZONA_REGIONES,Mall Arauco,20.8,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Osorno,ZONA_REGIONES,Mall Vivo,5.5,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Osorno,ZONA_REGIONES,Mall Open,15.5,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Osorno,ZONA_REGIONES,MUT,3.4,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Osorno,ZONA_REGIONES,Mall Paseo,20.9,30,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Total,Total,Cenco Malls,29.7,376,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Total,Total,Mallplaza,39.4,376,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Total,Total,Mall Arauco,23.4,376,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Total,Total,Mall Vivo,13.3,376,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Total,Total,Mall Open,9.9,376,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Total,Total,MUT,13.7,376,Tiendas y Servicios,Mensual
-Da la mejor atención a sus clientes (Dimensión impecable),Abr,Total,Total,Mall Paseo,12.5,376,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,Cenco Malls,34.3,80,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,Mallplaza,27.4,80,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,Mall Arauco,30.5,80,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,Mall Vivo,11.4,80,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,Mall Open,19.2,80,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,MUT,29.7,80,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,Mall Paseo,10.4,80,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,Cenco Malls,32.7,61,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,Mallplaza,55.6,61,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,Mall Arauco,17.5,61,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,Mall Vivo,7.6,61,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,Mall Open,6.7,61,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,MUT,11.3,61,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,Mall Paseo,11.7,61,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,19.7,52,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,30.9,52,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,34.4,52,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,27.0,52,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Open,8.3,52,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,MUT,29.3,52,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,4.6,52,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM,ZONA2,Cenco Malls,29.6,193,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM,ZONA2,Mallplaza,37.4,193,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM,ZONA2,Mall Arauco,27.4,193,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM,ZONA2,Mall Vivo,14.6,193,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM,ZONA2,Mall Open,12.1,193,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM,ZONA2,MUT,23.7,193,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,RM,ZONA2,Mall Paseo,9.2,193,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Regiones,ZONA2,Cenco Malls,39.7,190,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Regiones,ZONA2,Mallplaza,24.6,190,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Regiones,ZONA2,Mall Arauco,30.2,190,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Regiones,ZONA2,Mall Vivo,17.8,190,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Regiones,ZONA2,Mall Open,18.4,190,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Regiones,ZONA2,MUT,0.0,190,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Regiones,ZONA2,Mall Paseo,14.1,190,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,26.1,56,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,Mallplaza,18.8,56,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,54.6,56,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,11.8,56,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,Mall Open,7.4,56,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,56,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,19.7,56,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,Cenco Malls,14.4,21,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,Mallplaza,67.2,21,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,Mall Arauco,24.0,21,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,Mall Vivo,2.3,21,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,Mall Open,3.9,21,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,MUT,0.0,21,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,Mall Paseo,3.9,21,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,Cenco Malls,42.5,34,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,Mallplaza,22.2,34,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,Mall Arauco,10.4,34,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,Mall Vivo,13.6,34,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,Mall Open,37.7,34,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,MUT,0.0,34,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,Mall Paseo,9.4,34,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,Cenco Malls,53.9,67,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,Mallplaza,13.6,67,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,Mall Arauco,21.4,67,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,Mall Vivo,29.8,67,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,Mall Open,18.5,67,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,MUT,0.0,67,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,Mall Paseo,12.6,67,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,Cenco Malls,68.1,12,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,Mallplaza,44.2,12,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,Mall Arauco,44.2,12,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,Mall Vivo,24.0,12,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,Mall Open,32.7,12,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,MUT,0.0,12,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,Mall Paseo,32.7,12,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Total,Total,Cenco Malls,33.4,383,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Total,Total,Mallplaza,32.7,383,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Total,Total,Mall Arauco,28.5,383,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Total,Total,Mall Vivo,15.8,383,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Total,Total,Mall Open,14.4,383,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Total,Total,MUT,14.9,383,Tiendas y Servicios,Mensual
+"Tiene buena seguridad, se siente protegido dentro (Dimensión impecable)",Nov,Total,Total,Mall Paseo,11.0,383,Tiendas y Servicios,Mensual
 Da la mejor atención a sus clientes (Dimensión impecable),May,RM ORIENTE,ZONA_RM,Cenco Malls,32.0,77,Tiendas y Servicios,Mensual
 Da la mejor atención a sus clientes (Dimensión impecable),May,RM ORIENTE,ZONA_RM,Mallplaza,27.2,77,Tiendas y Servicios,Mensual
 Da la mejor atención a sus clientes (Dimensión impecable),May,RM ORIENTE,ZONA_RM,Mall Arauco,17.2,77,Tiendas y Servicios,Mensual
@@ -2463,160 +2078,83 @@ Da la mejor atención a sus clientes (Dimensión impecable),Oct,Total,Total,Mall
 Da la mejor atención a sus clientes (Dimensión impecable),Oct,Total,Total,Mall Open,10.3,377,Tiendas y Servicios,Mensual
 Da la mejor atención a sus clientes (Dimensión impecable),Oct,Total,Total,MUT,8.7,377,Tiendas y Servicios,Mensual
 Da la mejor atención a sus clientes (Dimensión impecable),Oct,Total,Total,Mall Paseo,13.4,377,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,Cenco Malls,19.9,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,Mallplaza,17.3,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,Mall Arauco,12.1,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,Mall Vivo,8.3,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,Mall Open,7.1,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,MUT,13.0,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM ORIENTE,ZONA_RM,Mall Paseo,6.2,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,Cenco Malls,18.7,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,Mallplaza,39.5,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,Mall Arauco,7.6,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,Mall Vivo,12.7,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,Mall Open,9.7,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,MUT,3.7,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM SUR ORIENTE,ZONA_RM,Mall Paseo,6.9,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,24.6,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,36.0,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,27.1,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,11.6,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Open,10.0,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,MUT,9.0,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,9.4,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM,ZONA2,Cenco Malls,21.1,225,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM,ZONA2,Mallplaza,31.8,225,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM,ZONA2,Mall Arauco,15.6,225,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM,ZONA2,Mall Vivo,11.0,225,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM,ZONA2,Mall Open,9.0,225,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM,ZONA2,MUT,8.2,225,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,RM,ZONA2,Mall Paseo,7.5,225,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Regiones,ZONA2,Cenco Malls,32.6,150,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Regiones,ZONA2,Mallplaza,32.5,150,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Regiones,ZONA2,Mall Arauco,29.7,150,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Regiones,ZONA2,Mall Vivo,16.9,150,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Regiones,ZONA2,Mall Open,14.2,150,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Regiones,ZONA2,MUT,4.4,150,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Regiones,ZONA2,Mall Paseo,22.0,150,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,25.4,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,Mallplaza,19.9,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,46.7,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,5.9,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,Mall Open,14.4,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,MUT,2.5,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,18.5,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,Cenco Malls,27.1,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,Mallplaza,51.6,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,Mall Arauco,31.9,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,Mall Vivo,13.5,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,Mall Open,5.0,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,MUT,5.2,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Antofagasta,ZONA_REGIONES,Mall Paseo,35.0,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,Cenco Malls,24.4,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,Mallplaza,12.0,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,Mall Arauco,5.6,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,Mall Vivo,9.4,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,Mall Open,17.9,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,MUT,0.0,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Rancagua,ZONA_REGIONES,Mall Paseo,4.5,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,Cenco Malls,42.4,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,Mallplaza,40.8,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,Mall Arauco,37.9,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,Mall Vivo,44.8,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,Mall Open,27.1,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,MUT,11.5,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Temuco,ZONA_REGIONES,Mall Paseo,21.3,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,Cenco Malls,46.7,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,Mallplaza,36.2,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,Mall Arauco,22.3,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,Mall Vivo,13.9,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,Mall Open,8.8,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,MUT,2.7,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Osorno,ZONA_REGIONES,Mall Paseo,28.0,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Total,Total,Cenco Malls,25.3,375,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Total,Total,Mallplaza,32.0,375,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Total,Total,Mall Arauco,20.8,375,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Total,Total,Mall Vivo,13.2,375,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Total,Total,Mall Open,11.0,375,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Total,Total,MUT,6.8,375,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Mar,Total,Total,Mall Paseo,12.9,375,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,Cenco Malls,33.7,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,Mallplaza,32.8,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,Mall Arauco,14.1,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,Mall Vivo,7.0,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,Mall Open,2.7,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,MUT,11.6,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM ORIENTE,ZONA_RM,Mall Paseo,6.4,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,10.0,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,39.0,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,5.2,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,4.9,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,3.2,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,MUT,7.0,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,6.5,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,16.9,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,19.1,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,23.4,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,11.5,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,1.9,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,11.3,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,4.1,75,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM,ZONA2,Cenco Malls,19.8,225,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM,ZONA2,Mallplaza,29.9,225,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM,ZONA2,Mall Arauco,14.5,225,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM,ZONA2,Mall Vivo,7.9,225,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM,ZONA2,Mall Open,2.6,225,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM,ZONA2,MUT,10.0,225,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,RM,ZONA2,Mall Paseo,5.6,225,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Regiones,ZONA2,Cenco Malls,25.1,151,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Regiones,ZONA2,Mallplaza,31.0,151,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Regiones,ZONA2,Mall Arauco,14.0,151,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Regiones,ZONA2,Mall Vivo,14.4,151,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Regiones,ZONA2,Mall Open,18.1,151,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Regiones,ZONA2,MUT,8.1,151,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Regiones,ZONA2,Mall Paseo,16.1,151,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,3.9,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,19.7,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,14.8,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,14.8,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,8.2,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,MUT,5.0,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,13.2,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,11.8,31,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,Mallplaza,62.9,31,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,12.7,31,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,0.0,31,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,Mall Open,6.9,31,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,MUT,2.9,31,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,25.4,31,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,Cenco Malls,17.9,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,Mallplaza,34.3,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,Mall Arauco,14.7,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,Mall Vivo,30.6,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,Mall Open,48.2,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,MUT,19.8,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Rancagua,ZONA_REGIONES,Mall Paseo,14.5,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,Cenco Malls,56.2,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,Mallplaza,9.2,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,Mall Arauco,6.5,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,Mall Vivo,22.5,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,Mall Open,3.8,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,MUT,8.2,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Temuco,ZONA_REGIONES,Mall Paseo,3.8,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,Cenco Malls,41.9,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,Mallplaza,21.8,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,Mall Arauco,20.1,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,Mall Vivo,4.7,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,Mall Open,17.1,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,MUT,3.4,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Osorno,ZONA_REGIONES,Mall Paseo,20.9,30,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Total,Total,Cenco Malls,21.8,376,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Total,Total,Mallplaza,30.3,376,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Total,Total,Mall Arauco,14.3,376,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Total,Total,Mall Vivo,10.3,376,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Total,Total,Mall Open,8.3,376,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Total,Total,MUT,9.3,376,Tiendas y Servicios,Mensual
-"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Abr,Total,Total,Mall Paseo,9.5,376,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM ORIENTE,ZONA_RM,Cenco Malls,33.9,80,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM ORIENTE,ZONA_RM,Mallplaza,29.5,80,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM ORIENTE,ZONA_RM,Mall Arauco,24.3,80,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM ORIENTE,ZONA_RM,Mall Vivo,11.2,80,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM ORIENTE,ZONA_RM,Mall Open,13.9,80,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM ORIENTE,ZONA_RM,MUT,25.6,80,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM ORIENTE,ZONA_RM,Mall Paseo,11.3,80,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM SUR ORIENTE,ZONA_RM,Cenco Malls,27.8,61,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM SUR ORIENTE,ZONA_RM,Mallplaza,54.0,61,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM SUR ORIENTE,ZONA_RM,Mall Arauco,14.7,61,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM SUR ORIENTE,ZONA_RM,Mall Vivo,13.1,61,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM SUR ORIENTE,ZONA_RM,Mall Open,9.0,61,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM SUR ORIENTE,ZONA_RM,MUT,8.8,61,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM SUR ORIENTE,ZONA_RM,Mall Paseo,6.1,61,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,16.9,52,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,28.7,52,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,33.0,52,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,24.5,52,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Open,8.5,52,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM CENTRO PONIENTE,ZONA_RM,MUT,15.8,52,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,8.4,52,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM,ZONA2,Cenco Malls,27.1,193,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM,ZONA2,Mallplaza,37.1,193,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM,ZONA2,Mall Arauco,23.7,193,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM,ZONA2,Mall Vivo,15.6,193,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM,ZONA2,Mall Open,10.8,193,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM,ZONA2,MUT,17.4,193,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,RM,ZONA2,Mall Paseo,8.8,193,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Regiones,ZONA2,Cenco Malls,36.5,190,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Regiones,ZONA2,Mallplaza,26.6,190,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Regiones,ZONA2,Mall Arauco,25.3,190,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Regiones,ZONA2,Mall Vivo,16.8,190,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Regiones,ZONA2,Mall Open,13.5,190,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Regiones,ZONA2,MUT,0.0,190,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Regiones,ZONA2,Mall Paseo,12.7,190,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,32.2,56,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Gran Valparaíso,ZONA_REGIONES,Mallplaza,22.7,56,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,42.8,56,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,14.4,56,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Gran Valparaíso,ZONA_REGIONES,Mall Open,13.3,56,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,56,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,19.8,56,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Antofagasta,ZONA_REGIONES,Cenco Malls,4.6,21,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Antofagasta,ZONA_REGIONES,Mallplaza,87.8,21,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Antofagasta,ZONA_REGIONES,Mall Arauco,22.0,21,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Antofagasta,ZONA_REGIONES,Mall Vivo,10.4,21,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Antofagasta,ZONA_REGIONES,Mall Open,3.9,21,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Antofagasta,ZONA_REGIONES,MUT,0.0,21,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Antofagasta,ZONA_REGIONES,Mall Paseo,2.3,21,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Rancagua,ZONA_REGIONES,Cenco Malls,31.7,34,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Rancagua,ZONA_REGIONES,Mallplaza,16.9,34,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Rancagua,ZONA_REGIONES,Mall Arauco,8.4,34,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Rancagua,ZONA_REGIONES,Mall Vivo,11.1,34,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Rancagua,ZONA_REGIONES,Mall Open,29.3,34,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Rancagua,ZONA_REGIONES,MUT,0.0,34,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Rancagua,ZONA_REGIONES,Mall Paseo,6.0,34,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Temuco,ZONA_REGIONES,Cenco Malls,52.1,67,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Temuco,ZONA_REGIONES,Mallplaza,12.5,67,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Temuco,ZONA_REGIONES,Mall Arauco,17.4,67,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Temuco,ZONA_REGIONES,Mall Vivo,26.4,67,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Temuco,ZONA_REGIONES,Mall Open,8.3,67,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Temuco,ZONA_REGIONES,MUT,0.0,67,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Temuco,ZONA_REGIONES,Mall Paseo,14.0,67,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Osorno,ZONA_REGIONES,Cenco Malls,48.5,12,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Osorno,ZONA_REGIONES,Mallplaza,44.2,12,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Osorno,ZONA_REGIONES,Mall Arauco,52.9,12,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Osorno,ZONA_REGIONES,Mall Vivo,6.5,12,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Osorno,ZONA_REGIONES,Mall Open,6.5,12,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Osorno,ZONA_REGIONES,MUT,0.0,12,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Osorno,ZONA_REGIONES,Mall Paseo,15.3,12,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Total,Total,Cenco Malls,30.6,383,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Total,Total,Mallplaza,33.2,383,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Total,Total,Mall Arauco,24.3,383,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Total,Total,Mall Vivo,16.1,383,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Total,Total,Mall Open,11.8,383,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Total,Total,MUT,10.9,383,Tiendas y Servicios,Mensual
+Da la mejor atención a sus clientes (Dimensión impecable),Nov,Total,Total,Mall Paseo,10.3,383,Tiendas y Servicios,Mensual
 "En caso de existir problemas, los soluciona rapido (Dimensión impecable)",May,RM ORIENTE,ZONA_RM,Cenco Malls,20.1,77,Tiendas y Servicios,Mensual
 "En caso de existir problemas, los soluciona rapido (Dimensión impecable)",May,RM ORIENTE,ZONA_RM,Mallplaza,28.3,77,Tiendas y Servicios,Mensual
 "En caso de existir problemas, los soluciona rapido (Dimensión impecable)",May,RM ORIENTE,ZONA_RM,Mall Arauco,11.2,77,Tiendas y Servicios,Mensual
@@ -3079,3 +2617,80 @@ Da la mejor atención a sus clientes (Dimensión impecable),Oct,Total,Total,Mall
 "En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Oct,Total,Total,Mall Open,8.3,377,Tiendas y Servicios,Mensual
 "En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Oct,Total,Total,MUT,6.5,377,Tiendas y Servicios,Mensual
 "En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Oct,Total,Total,Mall Paseo,7.9,377,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,Cenco Malls,24.4,80,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,Mallplaza,25.3,80,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,Mall Arauco,18.0,80,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,Mall Vivo,10.8,80,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,Mall Open,4.4,80,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,MUT,17.5,80,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM ORIENTE,ZONA_RM,Mall Paseo,8.2,80,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,Cenco Malls,20.1,61,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,Mallplaza,34.3,61,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,Mall Arauco,6.5,61,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,Mall Vivo,8.1,61,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,Mall Open,9.2,61,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,MUT,5.2,61,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM SUR ORIENTE,ZONA_RM,Mall Paseo,6.4,61,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,15.7,52,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,19.5,52,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,17.0,52,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,16.8,52,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Open,6.7,52,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,MUT,15.3,52,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,7.6,52,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM,ZONA2,Cenco Malls,20.6,193,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM,ZONA2,Mallplaza,26.5,193,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM,ZONA2,Mall Arauco,14.0,193,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM,ZONA2,Mall Vivo,11.6,193,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM,ZONA2,Mall Open,6.6,193,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM,ZONA2,MUT,12.9,193,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,RM,ZONA2,Mall Paseo,7.4,193,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Regiones,ZONA2,Cenco Malls,30.0,190,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Regiones,ZONA2,Mallplaza,18.8,190,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Regiones,ZONA2,Mall Arauco,20.1,190,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Regiones,ZONA2,Mall Vivo,15.2,190,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Regiones,ZONA2,Mall Open,16.2,190,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Regiones,ZONA2,MUT,0.0,190,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Regiones,ZONA2,Mall Paseo,13.4,190,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,26.5,56,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,Mallplaza,19.0,56,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,48.0,56,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,14.9,56,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,Mall Open,11.9,56,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,MUT,0.0,56,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,17.6,56,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,Cenco Malls,8.0,21,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,Mallplaza,48.9,21,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,Mall Arauco,14.0,21,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,Mall Vivo,4.4,21,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,Mall Open,3.9,21,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,MUT,0.0,21,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Antofagasta,ZONA_REGIONES,Mall Paseo,3.9,21,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,Cenco Malls,11.9,34,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,Mallplaza,15.6,34,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,Mall Arauco,0.0,34,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,Mall Vivo,18.8,34,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,Mall Open,48.0,34,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,MUT,0.0,34,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Rancagua,ZONA_REGIONES,Mall Paseo,5.6,34,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,Cenco Malls,48.6,67,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,Mallplaza,9.2,67,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,Mall Arauco,10.4,67,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,Mall Vivo,15.5,67,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,Mall Open,5.9,67,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,MUT,0.0,67,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Temuco,ZONA_REGIONES,Mall Paseo,13.3,67,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,Cenco Malls,50.7,12,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,Mallplaza,26.7,12,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,Mall Arauco,20.2,12,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,Mall Vivo,24.0,12,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,Mall Open,6.5,12,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,MUT,0.0,12,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Osorno,ZONA_REGIONES,Mall Paseo,41.4,12,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Total,Total,Cenco Malls,24.1,383,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Total,Total,Mallplaza,23.7,383,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Total,Total,Mall Arauco,16.3,383,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Total,Total,Mall Vivo,13.0,383,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Total,Total,Mall Open,10.2,383,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Total,Total,MUT,8.1,383,Tiendas y Servicios,Mensual
+"En caso de existir problemas, los soluciona rapido (Dimensión impecable)",Nov,Total,Total,Mall Paseo,9.6,383,Tiendas y Servicios,Mensual
