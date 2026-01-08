@@ -578,3 +578,80 @@ Habitualidad,Nov,MUT,ZONA2,RM,100.0,33,33,Mensual
 Habitualidad,Nov,MUT,NSEXESOMAR_COD,C1,47.9,20,33,Mensual
 Habitualidad,Nov,MUT,NSEXESOMAR_COD,C2,35.6,10,33,Mensual
 Habitualidad,Nov,MUT,NSEXESOMAR_COD,C3,16.5,3,33,Mensual
+Habitualidad,Dic,Cenco Malls,SEXO,Hombre,45.7,48,167,Mensual
+Habitualidad,Dic,Cenco Malls,SEXO,Mujer,54.3,119,167,Mensual
+Habitualidad,Dic,Cenco Malls,RANGOEDAD,18-34 años,33.5,49,167,Mensual
+Habitualidad,Dic,Cenco Malls,RANGOEDAD,35-49 años,35.7,70,167,Mensual
+Habitualidad,Dic,Cenco Malls,RANGOEDAD,50-65 años,30.8,48,167,Mensual
+Habitualidad,Dic,Cenco Malls,ZONA_RM,RM ORIENTE,31.3,39,167,Mensual
+Habitualidad,Dic,Cenco Malls,ZONA_RM,RM SUR ORIENTE,29.3,35,167,Mensual
+Habitualidad,Dic,Cenco Malls,ZONA_RM,RM CENTRO PONIENTE,39.4,56,167,Mensual
+Habitualidad,Dic,Cenco Malls,ZONA2,RM,59.7,130,167,Mensual
+Habitualidad,Dic,Cenco Malls,ZONA2,Regiones,40.3,37,167,Mensual
+Habitualidad,Dic,Cenco Malls,ZONA_REGIONES,Gran Valparaíso,31.5,13,167,Mensual
+Habitualidad,Dic,Cenco Malls,ZONA_REGIONES,Rancagua,40.1,13,167,Mensual
+Habitualidad,Dic,Cenco Malls,ZONA_REGIONES,Temuco,18.4,7,167,Mensual
+Habitualidad,Dic,Cenco Malls,ZONA_REGIONES,Osorno,10.0,4,167,Mensual
+Habitualidad,Dic,Cenco Malls,NSEXESOMAR_COD,C1,30.4,65,167,Mensual
+Habitualidad,Dic,Cenco Malls,NSEXESOMAR_COD,C2,37.0,60,167,Mensual
+Habitualidad,Dic,Cenco Malls,NSEXESOMAR_COD,C3,32.6,42,167,Mensual
+Habitualidad,Dic,Mallplaza,SEXO,Hombre,56.9,66,200,Mensual
+Habitualidad,Dic,Mallplaza,SEXO,Mujer,43.1,134,200,Mensual
+Habitualidad,Dic,Mallplaza,RANGOEDAD,18-34 años,40.7,66,200,Mensual
+Habitualidad,Dic,Mallplaza,RANGOEDAD,35-49 años,35.2,85,200,Mensual
+Habitualidad,Dic,Mallplaza,RANGOEDAD,50-65 años,24.1,49,200,Mensual
+Habitualidad,Dic,Mallplaza,ZONA_RM,RM ORIENTE,14.5,29,200,Mensual
+Habitualidad,Dic,Mallplaza,ZONA_RM,RM SUR ORIENTE,44.4,74,200,Mensual
+Habitualidad,Dic,Mallplaza,ZONA_RM,RM CENTRO PONIENTE,41.1,74,200,Mensual
+Habitualidad,Dic,Mallplaza,ZONA2,RM,71.7,177,200,Mensual
+Habitualidad,Dic,Mallplaza,ZONA2,Regiones,28.3,23,200,Mensual
+Habitualidad,Dic,Mallplaza,ZONA_REGIONES,Gran Valparaíso,18.2,6,200,Mensual
+Habitualidad,Dic,Mallplaza,ZONA_REGIONES,Antofagasta,37.6,8,200,Mensual
+Habitualidad,Dic,Mallplaza,ZONA_REGIONES,Rancagua,44.2,9,200,Mensual
+Habitualidad,Dic,Mallplaza,NSEXESOMAR_COD,C1,22.6,65,200,Mensual
+Habitualidad,Dic,Mallplaza,NSEXESOMAR_COD,C2,38.6,81,200,Mensual
+Habitualidad,Dic,Mallplaza,NSEXESOMAR_COD,C3,38.8,54,200,Mensual
+Habitualidad,Dic,Mall Arauco,SEXO,Hombre,48.9,28,106,Mensual
+Habitualidad,Dic,Mall Arauco,SEXO,Mujer,51.1,78,106,Mensual
+Habitualidad,Dic,Mall Arauco,RANGOEDAD,18-34 años,42.6,36,106,Mensual
+Habitualidad,Dic,Mall Arauco,RANGOEDAD,35-49 años,28.1,43,106,Mensual
+Habitualidad,Dic,Mall Arauco,RANGOEDAD,50-65 años,29.3,27,106,Mensual
+Habitualidad,Dic,Mall Arauco,ZONA_RM,RM ORIENTE,20.1,18,106,Mensual
+Habitualidad,Dic,Mall Arauco,ZONA_RM,RM SUR ORIENTE,9.8,11,106,Mensual
+Habitualidad,Dic,Mall Arauco,ZONA_RM,RM CENTRO PONIENTE,70.1,60,106,Mensual
+Habitualidad,Dic,Mall Arauco,ZONA2,RM,69.1,89,106,Mensual
+Habitualidad,Dic,Mall Arauco,ZONA2,Regiones,30.9,17,106,Mensual
+Habitualidad,Dic,Mall Arauco,ZONA_REGIONES,Gran Valparaíso,72.0,14,106,Mensual
+Habitualidad,Dic,Mall Arauco,ZONA_REGIONES,Antofagasta,2.5,1,106,Mensual
+Habitualidad,Dic,Mall Arauco,ZONA_REGIONES,Rancagua,25.5,2,106,Mensual
+Habitualidad,Dic,Mall Arauco,NSEXESOMAR_COD,C1,29.5,41,106,Mensual
+Habitualidad,Dic,Mall Arauco,NSEXESOMAR_COD,C2,44.2,42,106,Mensual
+Habitualidad,Dic,Mall Arauco,NSEXESOMAR_COD,C3,26.3,23,106,Mensual
+Habitualidad,Dic,Mall Vivo,SEXO,Hombre,55.8,29,87,Mensual
+Habitualidad,Dic,Mall Vivo,SEXO,Mujer,44.2,58,87,Mensual
+Habitualidad,Dic,Mall Vivo,RANGOEDAD,18-34 años,42.7,30,87,Mensual
+Habitualidad,Dic,Mall Vivo,RANGOEDAD,35-49 años,32.0,36,87,Mensual
+Habitualidad,Dic,Mall Vivo,RANGOEDAD,50-65 años,25.3,21,87,Mensual
+Habitualidad,Dic,Mall Vivo,ZONA_RM,RM ORIENTE,14.4,11,87,Mensual
+Habitualidad,Dic,Mall Vivo,ZONA_RM,RM SUR ORIENTE,36.2,24,87,Mensual
+Habitualidad,Dic,Mall Vivo,ZONA_RM,RM CENTRO PONIENTE,49.4,39,87,Mensual
+Habitualidad,Dic,Mall Vivo,ZONA2,RM,71.6,74,87,Mensual
+Habitualidad,Dic,Mall Vivo,ZONA2,Regiones,28.4,13,87,Mensual
+Habitualidad,Dic,Mall Vivo,ZONA_REGIONES,Gran Valparaíso,21.1,2,87,Mensual
+Habitualidad,Dic,Mall Vivo,ZONA_REGIONES,Rancagua,65.0,8,87,Mensual
+Habitualidad,Dic,Mall Vivo,ZONA_REGIONES,Temuco,13.9,3,87,Mensual
+Habitualidad,Dic,Mall Vivo,NSEXESOMAR_COD,C1,22.2,27,87,Mensual
+Habitualidad,Dic,Mall Vivo,NSEXESOMAR_COD,C2,40.4,33,87,Mensual
+Habitualidad,Dic,Mall Vivo,NSEXESOMAR_COD,C3,37.4,27,87,Mensual
+Habitualidad,Dic,MUT,SEXO,Hombre,37.3,11,56,Mensual
+Habitualidad,Dic,MUT,SEXO,Mujer,62.7,45,56,Mensual
+Habitualidad,Dic,MUT,RANGOEDAD,18-34 años,41.7,23,56,Mensual
+Habitualidad,Dic,MUT,RANGOEDAD,35-49 años,27.6,18,56,Mensual
+Habitualidad,Dic,MUT,RANGOEDAD,50-65 años,30.7,15,56,Mensual
+Habitualidad,Dic,MUT,ZONA_RM,RM ORIENTE,35.5,17,56,Mensual
+Habitualidad,Dic,MUT,ZONA_RM,RM SUR ORIENTE,14.9,11,56,Mensual
+Habitualidad,Dic,MUT,ZONA_RM,RM CENTRO PONIENTE,49.6,28,56,Mensual
+Habitualidad,Dic,MUT,ZONA2,RM,100.0,56,56,Mensual
+Habitualidad,Dic,MUT,NSEXESOMAR_COD,C1,44.2,25,56,Mensual
+Habitualidad,Dic,MUT,NSEXESOMAR_COD,C2,38.6,24,56,Mensual
+Habitualidad,Dic,MUT,NSEXESOMAR_COD,C3,17.2,7,56,Mensual
