@@ -690,6 +690,8 @@ else:
                             "pregunta": netos_pregunta,
                             "tipo_segmento": netos_tipo_segmento
                         }
+
+                        
                         
                         # Generar y mostrar el gráfico de dimensiones
                         fig_netos = grafico_por_marcas(df_netos, **filtros_netos)
@@ -709,7 +711,7 @@ else:
                         # Descripción del gráfico evolutivo de dimensiones
                         st.markdown("""
                         Esta sección muestra la evolución temporal de las dimensiones de las marcas seleccionadas.
-                        Se muestran los últimos 10 períodos disponibles.
+                        Se muestran los últimos 12 períodos disponibles.
                         """)
                         
                         # Filtros para el gráfico evolutivo de dimensiones
@@ -934,7 +936,7 @@ else:
                     # Descripción del gráfico evolutivo
                     st.markdown("""
                     Esta sección muestra la evolución temporal de las marcas seleccionadas para una pregunta específica.
-                    Se muestran los últimos 10 períodos disponibles.
+                    Se muestran los últimos 12 períodos disponibles.
                     """)
                     
                     # Filtros para el gráfico evolutivo
@@ -1121,7 +1123,7 @@ else:
             # Descripción del gráfico evolutivo
             st.markdown("""
             Esta sección muestra la evolución temporal del índice ponderado para las marcas seleccionadas.
-            Se muestran los últimos 10 períodos disponibles.
+            Se muestran los últimos 12 períodos disponibles.
             """)
             
             # Filtros para el gráfico evolutivo del índice

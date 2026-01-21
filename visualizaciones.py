@@ -1081,7 +1081,7 @@ def grafico_evolucion_marcas(dfs, tipo_periodo, pregunta, tipo_segmento, segment
     todos_periodos = ordenar_periodos_cronologicamente(todos_periodos_raw)
     
     # Tomar los últimos 10 períodos (o menos si no hay suficientes)
-    ultimos_periodos = todos_periodos[-10:] if len(todos_periodos) > 10 else todos_periodos
+    ultimos_periodos = todos_periodos[-12:] if len(todos_periodos) > 12 else todos_periodos
     
     # Filtrar para mostrar solo los últimos 10 períodos
     df_combinado = df_combinado[df_combinado['MES_MED'].isin(ultimos_periodos)]
