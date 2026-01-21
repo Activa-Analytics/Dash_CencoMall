@@ -1,4 +1,235 @@
 ﻿PREGUNTA,MES_MED,SEGMENTO,TIPO_SEGMENTO,MARCA,FREC_PONDERADO,N,DIMENSION,TIPO_MES
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Cenco Malls,35.7,151,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mallplaza,35.3,151,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Arauco,49.4,151,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Vivo,18.2,151,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Open,12.5,151,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,MUT,35.8,151,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Paseo,8.5,151,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,41.8,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,65.4,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,29.7,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,30.9,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,16.5,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,MUT,27.8,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,20.6,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,39.7,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,45.5,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,50.2,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,13.8,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,13.5,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,17.0,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,10.7,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM,ZONA2,Cenco Malls,39.4,451,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM,ZONA2,Mallplaza,50.2,451,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM,ZONA2,Mall Arauco,42.3,451,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM,ZONA2,Mall Vivo,21.4,451,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM,ZONA2,Mall Open,14.4,451,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM,ZONA2,MUT,26.1,451,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,RM,ZONA2,Mall Paseo,13.8,451,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Regiones,ZONA2,Cenco Malls,33.6,302,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Regiones,ZONA2,Mallplaza,37.4,302,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Regiones,ZONA2,Mall Arauco,26.4,302,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Regiones,ZONA2,Mall Vivo,13.6,302,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Regiones,ZONA2,Mall Open,10.9,302,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Regiones,ZONA2,MUT,6.9,302,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Regiones,ZONA2,Mall Paseo,15.3,302,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,16.0,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,20.6,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,58.3,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,2.3,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,5.2,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,MUT,5.0,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,19.6,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,16.2,61,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mallplaza,74.6,61,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,25.7,61,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,13.2,61,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Open,11.2,61,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,MUT,6.0,61,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,15.4,61,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Cenco Malls,33.5,61,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mallplaza,39.0,61,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Arauco,13.1,61,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Vivo,19.6,61,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Open,24.1,61,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,MUT,7.2,61,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Paseo,19.7,61,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Cenco Malls,56.2,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mallplaza,14.8,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Arauco,16.2,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Vivo,26.8,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Open,2.8,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,MUT,7.2,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Paseo,10.8,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Cenco Malls,48.5,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mallplaza,32.9,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Arauco,20.1,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Vivo,5.5,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Open,10.1,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,MUT,9.2,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Paseo,10.7,60,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Total,Total,Cenco Malls,37.3,753,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Total,Total,Mallplaza,45.5,753,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Total,Total,Mall Arauco,36.4,753,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Total,Total,Mall Vivo,18.5,753,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Total,Total,Mall Open,13.1,753,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Total,Total,MUT,19.0,753,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Feb,Total,Total,Mall Paseo,14.4,753,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Cenco Malls,37.2,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mallplaza,34.2,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Arauco,38.6,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Vivo,10.2,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Open,2.7,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,MUT,30.6,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Paseo,5.0,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Cenco Malls,30.7,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mallplaza,76.4,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Arauco,24.0,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Vivo,12.6,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Open,9.1,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,MUT,17.0,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Paseo,14.1,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,34.9,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,45.3,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,48.5,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,16.1,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Open,9.5,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,MUT,19.4,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,7.0,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM,ZONA2,Cenco Malls,34.1,225,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM,ZONA2,Mallplaza,53.4,225,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM,ZONA2,Mall Arauco,36.6,225,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM,ZONA2,Mall Vivo,13.1,225,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM,ZONA2,Mall Open,7.4,225,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM,ZONA2,MUT,21.8,225,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,RM,ZONA2,Mall Paseo,9.0,225,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Regiones,ZONA2,Cenco Malls,37.0,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Regiones,ZONA2,Mallplaza,45.9,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Regiones,ZONA2,Mall Arauco,32.4,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Regiones,ZONA2,Mall Vivo,18.3,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Regiones,ZONA2,Mall Open,14.7,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Regiones,ZONA2,MUT,10.9,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Regiones,ZONA2,Mall Paseo,26.7,150,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,20.5,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mallplaza,37.8,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,58.6,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,12.6,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Open,17.5,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,MUT,8.0,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,28.5,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Cenco Malls,30.6,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mallplaza,90.3,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Arauco,22.0,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Vivo,15.2,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Open,2.5,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,MUT,3.8,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Paseo,33.0,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Cenco Malls,23.0,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mallplaza,20.8,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Arauco,20.9,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Vivo,16.6,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Open,28.4,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,MUT,11.0,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Paseo,9.4,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Cenco Malls,51.7,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mallplaza,35.8,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Arauco,33.4,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Vivo,31.4,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Open,22.0,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,MUT,32.2,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Paseo,18.4,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Cenco Malls,65.3,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mallplaza,34.4,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Arauco,24.5,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Vivo,17.8,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Open,5.2,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,MUT,1.3,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Paseo,43.0,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Total,Total,Cenco Malls,35.2,375,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Total,Total,Mallplaza,50.6,375,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Total,Total,Mall Arauco,35.0,375,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Total,Total,Mall Vivo,15.0,375,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Total,Total,Mall Open,10.1,375,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Total,Total,MUT,17.8,375,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Mar,Total,Total,Mall Paseo,15.6,375,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Cenco Malls,50.1,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mallplaza,43.8,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Arauco,45.8,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Vivo,8.8,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Open,12.4,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,MUT,43.0,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Paseo,10.5,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,25.9,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,67.4,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,15.8,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,9.2,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,9.4,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,MUT,26.4,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,8.9,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,27.3,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,41.5,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,38.7,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,9.8,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,5.2,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,26.3,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,5.9,75,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM,ZONA2,Cenco Malls,33.8,225,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM,ZONA2,Mallplaza,50.8,225,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM,ZONA2,Mall Arauco,33.2,225,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM,ZONA2,Mall Vivo,9.3,225,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM,ZONA2,Mall Open,8.8,225,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM,ZONA2,MUT,31.5,225,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,RM,ZONA2,Mall Paseo,8.3,225,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Regiones,ZONA2,Cenco Malls,27.3,151,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Regiones,ZONA2,Mallplaza,40.0,151,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Regiones,ZONA2,Mall Arauco,26.2,151,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Regiones,ZONA2,Mall Vivo,11.0,151,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Regiones,ZONA2,Mall Open,12.4,151,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Regiones,ZONA2,MUT,7.1,151,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Regiones,ZONA2,Mall Paseo,21.9,151,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,11.1,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,15.4,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,58.8,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,2.4,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,8.8,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,MUT,10.6,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,22.3,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,4.9,31,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mallplaza,80.1,31,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,26.9,31,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,13.2,31,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Open,2.1,31,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,MUT,0.0,31,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,26.1,31,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Cenco Malls,29.9,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mallplaza,23.8,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Arauco,14.3,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Vivo,12.8,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Open,31.9,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,MUT,16.1,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Paseo,26.0,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Cenco Malls,60.1,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mallplaza,33.2,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Arauco,13.0,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Vivo,23.0,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Open,5.8,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,MUT,7.6,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Paseo,10.7,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Cenco Malls,36.4,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mallplaza,43.9,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Arauco,19.4,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Vivo,4.7,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Open,10.5,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,MUT,1.2,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Paseo,21.5,30,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Total,Total,Cenco Malls,31.4,376,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Total,Total,Mallplaza,46.8,376,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Total,Total,Mall Arauco,30.6,376,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Total,Total,Mall Vivo,9.9,376,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Total,Total,Mall Open,10.2,376,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Total,Total,MUT,22.4,376,Entretención,Mensual
+Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Abr,Total,Total,Mall Paseo,13.3,376,Entretención,Mensual
 Buenos restaurantes y lugares para ir a comer (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Cenco Malls,38.0,77,Entretención,Mensual
 Buenos restaurantes y lugares para ir a comer (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Mallplaza,48.9,77,Entretención,Mensual
 Buenos restaurantes y lugares para ir a comer (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Mall Arauco,33.6,77,Entretención,Mensual
@@ -615,6 +846,237 @@ Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Dic,Tot
 Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Dic,Total,Total,Mall Open,13.3,374,Entretención,Mensual
 Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Dic,Total,Total,MUT,19.2,374,Entretención,Mensual
 Buenos restaurantes y lugares para ir a comer (Dimensión entretención),Dic,Total,Total,Mall Paseo,16.6,374,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Cenco Malls,27.6,151,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mallplaza,29.9,151,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Arauco,39.3,151,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Vivo,19.7,151,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Open,10.8,151,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,MUT,34.0,151,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Paseo,15.6,151,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,43.9,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,60.5,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,25.1,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,25.2,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,14.2,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,MUT,30.8,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,20.6,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,38.0,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,42.4,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,42.0,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,22.2,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,15.9,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,22.0,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,15.6,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM,ZONA2,Cenco Malls,37.4,451,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM,ZONA2,Mallplaza,45.8,451,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM,ZONA2,Mall Arauco,34.9,451,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM,ZONA2,Mall Vivo,22.7,451,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM,ZONA2,Mall Open,13.9,451,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM,ZONA2,MUT,28.6,451,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,RM,ZONA2,Mall Paseo,17.5,451,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Regiones,ZONA2,Cenco Malls,36.0,302,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Regiones,ZONA2,Mallplaza,37.3,302,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Regiones,ZONA2,Mall Arauco,24.0,302,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Regiones,ZONA2,Mall Vivo,17.6,302,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Regiones,ZONA2,Mall Open,14.4,302,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Regiones,ZONA2,MUT,6.2,302,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Regiones,ZONA2,Mall Paseo,20.4,302,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,27.2,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,31.7,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,50.1,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,8.9,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,8.9,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,MUT,8.8,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,29.8,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,23.3,61,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mallplaza,71.3,61,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,24.2,61,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,12.0,61,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Open,9.8,61,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,MUT,7.6,61,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,28.3,61,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Cenco Malls,25.1,61,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mallplaza,34.8,61,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Arauco,13.6,61,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Vivo,22.6,61,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Open,38.1,61,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,MUT,9.5,61,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Paseo,19.5,61,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Cenco Malls,55.6,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mallplaza,15.0,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Arauco,9.7,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Vivo,42.3,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Open,6.3,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,MUT,3.8,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Paseo,8.4,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Cenco Malls,51.6,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mallplaza,29.4,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Arauco,23.6,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Vivo,1.9,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Open,7.2,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,MUT,0.9,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Paseo,15.0,60,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Total,Total,Cenco Malls,36.9,753,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Total,Total,Mallplaza,42.6,753,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Total,Total,Mall Arauco,30.9,753,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Total,Total,Mall Vivo,20.8,753,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Total,Total,Mall Open,14.1,753,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Total,Total,MUT,20.3,753,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Feb,Total,Total,Mall Paseo,18.6,753,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Cenco Malls,23.7,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mallplaza,30.9,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Arauco,21.8,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Vivo,14.5,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Open,3.9,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,MUT,32.2,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Paseo,8.7,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Cenco Malls,29.6,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mallplaza,53.7,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Arauco,18.4,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Vivo,10.4,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Open,12.6,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,MUT,15.9,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Paseo,11.7,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,18.6,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,45.8,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,36.1,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,9.4,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Open,6.0,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,MUT,13.4,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,10.4,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM,ZONA2,Cenco Malls,24.2,225,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM,ZONA2,Mallplaza,44.3,225,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM,ZONA2,Mall Arauco,25.5,225,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM,ZONA2,Mall Vivo,11.3,225,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM,ZONA2,Mall Open,7.8,225,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM,ZONA2,MUT,19.8,225,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,RM,ZONA2,Mall Paseo,10.4,225,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Regiones,ZONA2,Cenco Malls,38.5,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Regiones,ZONA2,Mallplaza,49.7,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Regiones,ZONA2,Mall Arauco,31.2,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Regiones,ZONA2,Mall Vivo,15.6,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Regiones,ZONA2,Mall Open,21.2,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Regiones,ZONA2,MUT,13.3,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Regiones,ZONA2,Mall Paseo,24.9,150,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,26.1,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mallplaza,36.1,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,54.9,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,8.4,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Open,24.0,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,MUT,5.8,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,38.7,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Cenco Malls,26.5,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mallplaza,93.5,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Arauco,27.2,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Vivo,12.6,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Open,12.6,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,MUT,9.8,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Paseo,22.6,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Cenco Malls,48.4,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mallplaza,29.1,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Arauco,20.0,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Vivo,8.3,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Open,35.5,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,MUT,17.3,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Paseo,8.3,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Cenco Malls,43.3,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mallplaza,45.8,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Arauco,26.3,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Vivo,36.1,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Open,23.3,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,MUT,27.6,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Paseo,18.9,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Cenco Malls,54.2,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mallplaza,35.1,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Arauco,24.1,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Vivo,14.7,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Open,11.7,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,MUT,8.4,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Paseo,34.2,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Total,Total,Cenco Malls,29.5,375,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Total,Total,Mallplaza,46.3,375,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Total,Total,Mall Arauco,27.6,375,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Total,Total,Mall Vivo,12.9,375,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Total,Total,Mall Open,12.7,375,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Total,Total,MUT,17.4,375,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Mar,Total,Total,Mall Paseo,15.8,375,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Cenco Malls,37.5,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mallplaza,32.3,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Arauco,39.9,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Vivo,9.3,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Open,16.6,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,MUT,39.9,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Paseo,14.5,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,26.5,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,62.1,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,17.3,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,16.6,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,4.7,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,MUT,17.9,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,7.9,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,25.8,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,40.1,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,40.3,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,15.7,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,6.4,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,22.5,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,18.1,75,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM,ZONA2,Cenco Malls,29.6,225,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM,ZONA2,Mallplaza,45.0,225,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM,ZONA2,Mall Arauco,32.5,225,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM,ZONA2,Mall Vivo,14.0,225,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM,ZONA2,Mall Open,9.0,225,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM,ZONA2,MUT,26.3,225,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,RM,ZONA2,Mall Paseo,13.6,225,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Regiones,ZONA2,Cenco Malls,30.0,151,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Regiones,ZONA2,Mallplaza,40.9,151,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Regiones,ZONA2,Mall Arauco,22.6,151,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Regiones,ZONA2,Mall Vivo,24.3,151,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Regiones,ZONA2,Mall Open,17.7,151,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Regiones,ZONA2,MUT,9.7,151,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Regiones,ZONA2,Mall Paseo,27.3,151,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,28.7,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,34.2,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,19.8,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,34.7,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,20.1,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,MUT,25.2,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,33.4,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,10.3,31,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mallplaza,80.3,31,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,27.1,31,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,6.3,31,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Open,4.9,31,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,MUT,0.0,31,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,39.1,31,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Cenco Malls,21.7,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mallplaza,30.0,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Arauco,18.8,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Vivo,34.7,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Open,39.3,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,MUT,11.6,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Paseo,19.1,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Cenco Malls,55.6,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mallplaza,26.7,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Arauco,21.8,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Vivo,31.7,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Open,10.0,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,MUT,3.1,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Paseo,16.4,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Cenco Malls,40.3,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mallplaza,28.9,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Arauco,25.0,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Vivo,16.2,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Open,11.3,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,MUT,8.9,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Paseo,27.2,30,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Total,Total,Cenco Malls,29.8,376,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Total,Total,Mallplaza,43.5,376,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Total,Total,Mall Arauco,28.8,376,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Total,Total,Mall Vivo,17.8,376,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Total,Total,Mall Open,12.2,376,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Total,Total,MUT,20.1,376,Entretención,Mensual
+Favorece reunión social (Dimensión entretención),Abr,Total,Total,Mall Paseo,18.7,376,Entretención,Mensual
 Favorece reunión social (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Cenco Malls,35.7,77,Entretención,Mensual
 Favorece reunión social (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Mallplaza,36.0,77,Entretención,Mensual
 Favorece reunión social (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Mall Arauco,28.4,77,Entretención,Mensual
@@ -1231,6 +1693,237 @@ Favorece reunión social (Dimensión entretención),Dic,Total,Total,Mall Vivo,15
 Favorece reunión social (Dimensión entretención),Dic,Total,Total,Mall Open,15.5,374,Entretención,Mensual
 Favorece reunión social (Dimensión entretención),Dic,Total,Total,MUT,16.9,374,Entretención,Mensual
 Favorece reunión social (Dimensión entretención),Dic,Total,Total,Mall Paseo,20.0,374,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Cenco Malls,25.3,151,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mallplaza,35.2,151,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Arauco,34.6,151,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Vivo,11.7,151,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Open,9.4,151,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,MUT,16.1,151,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Paseo,10.6,151,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,38.5,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,51.8,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,24.4,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,15.1,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,12.8,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,MUT,23.5,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,12.8,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,33.6,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,43.7,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,37.5,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,11.7,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,9.7,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,8.1,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,11.0,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM,ZONA2,Cenco Malls,33.2,451,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM,ZONA2,Mallplaza,44.4,451,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM,ZONA2,Mall Arauco,31.8,451,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM,ZONA2,Mall Vivo,13.0,451,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM,ZONA2,Mall Open,10.8,451,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM,ZONA2,MUT,16.1,451,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,RM,ZONA2,Mall Paseo,11.6,451,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Regiones,ZONA2,Cenco Malls,34.0,302,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Regiones,ZONA2,Mallplaza,35.6,302,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Regiones,ZONA2,Mall Arauco,24.4,302,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Regiones,ZONA2,Mall Vivo,16.6,302,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Regiones,ZONA2,Mall Open,11.2,302,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Regiones,ZONA2,MUT,5.0,302,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Regiones,ZONA2,Mall Paseo,16.8,302,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,23.0,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,30.9,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,48.5,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,8.2,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,6.5,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,MUT,6.2,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,27.9,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,16.0,61,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mallplaza,60.4,61,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,19.5,61,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,14.6,61,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Open,10.6,61,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,MUT,6.3,61,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,18.5,61,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Cenco Malls,35.9,61,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mallplaza,39.1,61,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Arauco,21.4,61,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Vivo,11.6,61,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Open,33.2,61,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,MUT,4.5,61,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Paseo,22.5,61,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Cenco Malls,48.7,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mallplaza,13.3,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Arauco,11.9,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Vivo,42.6,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Open,1.9,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,MUT,6.9,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Paseo,7.0,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Cenco Malls,48.6,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mallplaza,31.1,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Arauco,21.6,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Vivo,6.1,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Open,1.9,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,MUT,0.9,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Paseo,7.4,60,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Total,Total,Cenco Malls,33.5,753,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Total,Total,Mallplaza,41.2,753,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Total,Total,Mall Arauco,29.0,753,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Total,Total,Mall Vivo,14.3,753,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Total,Total,Mall Open,11.0,753,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Total,Total,MUT,12.0,753,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Feb,Total,Total,Mall Paseo,13.5,753,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Cenco Malls,33.7,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mallplaza,38.0,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Arauco,28.5,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Vivo,14.6,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Open,5.2,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,MUT,17.4,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Paseo,6.4,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Cenco Malls,29.6,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mallplaza,63.6,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Arauco,14.6,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Vivo,6.4,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Open,3.1,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,MUT,10.3,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Paseo,13.0,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,22.3,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,54.4,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,38.3,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,9.3,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Open,9.8,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,MUT,9.7,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,4.1,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM,ZONA2,Cenco Malls,28.3,225,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM,ZONA2,Mallplaza,52.9,225,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM,ZONA2,Mall Arauco,26.7,225,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM,ZONA2,Mall Vivo,9.8,225,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM,ZONA2,Mall Open,6.0,225,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM,ZONA2,MUT,12.2,225,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,RM,ZONA2,Mall Paseo,8.0,225,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Regiones,ZONA2,Cenco Malls,35.0,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Regiones,ZONA2,Mallplaza,42.1,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Regiones,ZONA2,Mall Arauco,31.9,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Regiones,ZONA2,Mall Vivo,13.7,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Regiones,ZONA2,Mall Open,16.9,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Regiones,ZONA2,MUT,3.7,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Regiones,ZONA2,Mall Paseo,23.0,150,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,30.1,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mallplaza,25.2,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,50.1,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,10.6,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Open,18.4,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,MUT,5.1,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,35.4,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Cenco Malls,34.0,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mallplaza,77.8,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Arauco,28.4,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Vivo,7.4,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Open,5.0,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,MUT,1.3,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Paseo,31.0,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Cenco Malls,36.1,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mallplaza,22.0,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Arauco,9.4,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Vivo,13.4,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Open,23.0,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,MUT,6.4,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Paseo,7.1,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Cenco Malls,28.5,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mallplaza,44.7,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Arauco,34.3,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Vivo,27.7,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Open,29.3,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,MUT,6.0,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Paseo,8.2,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Cenco Malls,47.9,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mallplaza,34.8,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Arauco,35.0,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Vivo,11.7,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Open,11.1,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,MUT,0.0,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Paseo,28.9,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Total,Total,Cenco Malls,30.8,375,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Total,Total,Mallplaza,48.9,375,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Total,Total,Mall Arauco,28.7,375,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Total,Total,Mall Vivo,11.3,375,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Total,Total,Mall Open,10.0,375,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Total,Total,MUT,9.0,375,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Mar,Total,Total,Mall Paseo,13.6,375,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Cenco Malls,43.4,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mallplaza,49.0,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Arauco,38.1,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Vivo,2.4,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Open,2.8,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,MUT,20.7,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Paseo,12.8,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,23.0,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,54.1,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,7.1,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,15.1,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,6.4,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,MUT,9.0,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,4.9,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,17.9,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,45.4,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,35.0,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,3.8,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,5.7,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,13.4,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,5.3,75,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM,ZONA2,Cenco Malls,27.4,225,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM,ZONA2,Mallplaza,49.4,225,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM,ZONA2,Mall Arauco,26.7,225,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM,ZONA2,Mall Vivo,7.1,225,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM,ZONA2,Mall Open,5.0,225,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM,ZONA2,MUT,14.2,225,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,RM,ZONA2,Mall Paseo,7.5,225,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Regiones,ZONA2,Cenco Malls,26.0,151,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Regiones,ZONA2,Mallplaza,46.9,151,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Regiones,ZONA2,Mall Arauco,24.4,151,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Regiones,ZONA2,Mall Vivo,18.3,151,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Regiones,ZONA2,Mall Open,15.9,151,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Regiones,ZONA2,MUT,7.4,151,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Regiones,ZONA2,Mall Paseo,21.1,151,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,6.4,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,37.7,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,43.8,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,21.9,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,12.7,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,MUT,13.2,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,19.0,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,8.6,31,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mallplaza,79.8,31,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,21.6,31,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,12.3,31,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Open,15.9,31,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,MUT,0.0,31,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,30.8,31,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Cenco Malls,26.4,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mallplaza,27.7,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Arauco,19.5,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Vivo,12.7,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Open,31.8,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,MUT,18.4,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Paseo,18.6,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Cenco Malls,52.2,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mallplaza,30.2,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Arauco,19.6,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Vivo,32.4,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Open,3.8,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,MUT,3.1,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Paseo,9.0,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Cenco Malls,40.8,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mallplaza,55.3,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Arauco,18.6,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Vivo,16.3,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Open,11.2,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,MUT,1.2,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Paseo,25.1,30,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Total,Total,Cenco Malls,26.9,376,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Total,Total,Mallplaza,48.5,376,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Total,Total,Mall Arauco,25.8,376,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Total,Total,Mall Vivo,11.3,376,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Total,Total,Mall Open,9.1,376,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Total,Total,MUT,11.7,376,Entretención,Mensual
+Ofrece actividades culturales y artisticas (Dimensión entretención),Abr,Total,Total,Mall Paseo,12.5,376,Entretención,Mensual
 Ofrece actividades culturales y artisticas (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Cenco Malls,33.2,77,Entretención,Mensual
 Ofrece actividades culturales y artisticas (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Mallplaza,40.7,77,Entretención,Mensual
 Ofrece actividades culturales y artisticas (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Mall Arauco,28.7,77,Entretención,Mensual
@@ -1847,6 +2540,237 @@ Ofrece actividades culturales y artisticas (Dimensión entretención),Dic,Total,
 Ofrece actividades culturales y artisticas (Dimensión entretención),Dic,Total,Total,Mall Open,14.9,374,Entretención,Mensual
 Ofrece actividades culturales y artisticas (Dimensión entretención),Dic,Total,Total,MUT,10.3,374,Entretención,Mensual
 Ofrece actividades culturales y artisticas (Dimensión entretención),Dic,Total,Total,Mall Paseo,15.1,374,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Cenco Malls,32.0,151,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mallplaza,37.1,151,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Arauco,25.7,151,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Vivo,13.5,151,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Open,10.8,151,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,MUT,12.3,151,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Paseo,12.5,151,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,39.0,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,59.0,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,25.7,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,19.8,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,15.9,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,MUT,15.5,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,15.4,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,26.6,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,47.3,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,37.7,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,17.4,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,10.8,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,9.1,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,12.9,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM,ZONA2,Cenco Malls,32.7,451,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM,ZONA2,Mallplaza,48.9,451,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM,ZONA2,Mall Arauco,29.9,451,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM,ZONA2,Mall Vivo,17.2,451,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM,ZONA2,Mall Open,12.7,451,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM,ZONA2,MUT,12.4,451,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,RM,ZONA2,Mall Paseo,13.7,451,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Regiones,ZONA2,Cenco Malls,35.2,302,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Regiones,ZONA2,Mallplaza,35.3,302,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Regiones,ZONA2,Mall Arauco,23.1,302,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Regiones,ZONA2,Mall Vivo,15.5,302,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Regiones,ZONA2,Mall Open,11.7,302,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Regiones,ZONA2,MUT,3.5,302,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Regiones,ZONA2,Mall Paseo,16.1,302,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,29.4,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,31.4,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,57.9,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,4.2,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,1.8,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,MUT,2.3,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,23.7,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,17.7,61,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mallplaza,56.1,61,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,24.7,61,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,14.4,61,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Open,9.0,61,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,MUT,6.0,61,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,24.7,61,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Cenco Malls,32.4,61,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mallplaza,30.7,61,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Arauco,8.3,61,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Vivo,10.7,61,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Open,35.9,61,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,MUT,3.5,61,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Paseo,18.6,61,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Cenco Malls,52.4,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mallplaza,18.0,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Arauco,10.8,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Vivo,43.1,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Open,2.9,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,MUT,0.7,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Paseo,5.4,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Cenco Malls,46.6,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mallplaza,38.4,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Arauco,14.8,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Vivo,5.5,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Open,7.1,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,MUT,4.5,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Paseo,6.8,60,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Total,Total,Cenco Malls,33.6,753,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Total,Total,Mallplaza,43.9,753,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Total,Total,Mall Arauco,27.4,753,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Total,Total,Mall Vivo,16.6,753,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Total,Total,Mall Open,12.3,753,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Total,Total,MUT,9.1,753,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Feb,Total,Total,Mall Paseo,14.6,753,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Cenco Malls,24.8,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mallplaza,35.3,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Arauco,20.3,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Vivo,11.5,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Open,3.5,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,MUT,15.8,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Paseo,9.9,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Cenco Malls,23.6,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mallplaza,66.6,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Arauco,13.3,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Vivo,8.4,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Open,5.0,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,MUT,6.7,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Paseo,14.7,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,24.0,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,41.1,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,37.5,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,10.9,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Open,6.3,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,MUT,8.3,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,7.6,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM,ZONA2,Cenco Malls,24.1,225,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM,ZONA2,Mallplaza,48.7,225,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM,ZONA2,Mall Arauco,23.6,225,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM,ZONA2,Mall Vivo,10.2,225,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM,ZONA2,Mall Open,5.0,225,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM,ZONA2,MUT,9.9,225,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,RM,ZONA2,Mall Paseo,10.9,225,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Regiones,ZONA2,Cenco Malls,34.7,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Regiones,ZONA2,Mallplaza,42.9,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Regiones,ZONA2,Mall Arauco,29.0,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Regiones,ZONA2,Mall Vivo,17.4,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Regiones,ZONA2,Mall Open,18.2,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Regiones,ZONA2,MUT,8.3,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Regiones,ZONA2,Mall Paseo,24.3,150,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,20.4,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mallplaza,34.1,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,38.9,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,8.1,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Open,12.2,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,MUT,5.9,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,39.5,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Cenco Malls,27.1,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mallplaza,83.2,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Arauco,26.5,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Vivo,13.7,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Open,9.8,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,MUT,15.7,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Paseo,32.2,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Cenco Malls,42.9,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mallplaza,19.7,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Arauco,11.4,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Vivo,10.2,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Open,25.5,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,MUT,0.0,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Paseo,2.0,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Cenco Malls,36.0,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mallplaza,40.2,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Arauco,30.7,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Vivo,35.8,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Open,29.9,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,MUT,15.9,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Paseo,15.8,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Cenco Malls,52.1,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mallplaza,28.3,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Arauco,36.6,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Vivo,21.8,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Open,16.8,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,MUT,2.7,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Paseo,27.5,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Total,Total,Cenco Malls,28.0,375,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Total,Total,Mallplaza,46.6,375,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Total,Total,Mall Arauco,25.6,375,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Total,Total,Mall Vivo,12.8,375,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Total,Total,Mall Open,9.9,375,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Total,Total,MUT,9.3,375,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Mar,Total,Total,Mall Paseo,15.9,375,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Cenco Malls,28.8,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mallplaza,46.2,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Arauco,26.5,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Vivo,4.4,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Open,7.7,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,MUT,16.7,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Paseo,10.0,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,21.2,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,51.2,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,8.1,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,12.0,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,4.1,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,MUT,8.2,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,6.0,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,25.4,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,41.8,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,29.2,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,14.9,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,1.5,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,6.8,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,4.3,75,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM,ZONA2,Cenco Malls,25.0,225,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM,ZONA2,Mallplaza,46.3,225,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM,ZONA2,Mall Arauco,21.3,225,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM,ZONA2,Mall Vivo,10.7,225,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM,ZONA2,Mall Open,4.3,225,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM,ZONA2,MUT,10.3,225,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,RM,ZONA2,Mall Paseo,6.6,225,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Regiones,ZONA2,Cenco Malls,28.3,151,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Regiones,ZONA2,Mallplaza,46.8,151,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Regiones,ZONA2,Mall Arauco,18.4,151,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Regiones,ZONA2,Mall Vivo,12.4,151,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Regiones,ZONA2,Mall Open,15.5,151,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Regiones,ZONA2,MUT,7.0,151,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Regiones,ZONA2,Mall Paseo,22.0,151,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,16.8,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,53.6,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,36.5,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,15.9,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,14.3,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,MUT,10.5,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,24.3,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,13.9,31,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mallplaza,70.3,31,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,19.7,31,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,0.0,31,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Open,8.9,31,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,MUT,0.0,31,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,29.4,31,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Cenco Malls,18.4,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mallplaza,41.4,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Arauco,4.7,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Vivo,20.4,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Open,31.6,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,MUT,18.4,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Paseo,22.3,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Cenco Malls,52.9,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mallplaza,27.1,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Arauco,14.3,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Vivo,16.2,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Open,6.5,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,MUT,3.8,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Paseo,8.2,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Cenco Malls,45.6,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mallplaza,37.5,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Arauco,18.8,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Vivo,10.5,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Open,13.1,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,MUT,1.2,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Paseo,22.8,30,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Total,Total,Cenco Malls,26.3,376,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Total,Total,Mallplaza,46.5,376,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Total,Total,Mall Arauco,20.2,376,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Total,Total,Mall Vivo,11.4,376,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Total,Total,Mall Open,8.4,376,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Total,Total,MUT,9.1,376,Entretención,Mensual
+Actividades para niños (Dimensión entretención),Abr,Total,Total,Mall Paseo,12.3,376,Entretención,Mensual
 Actividades para niños (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Cenco Malls,37.6,77,Entretención,Mensual
 Actividades para niños (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Mallplaza,35.9,77,Entretención,Mensual
 Actividades para niños (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Mall Arauco,28.7,77,Entretención,Mensual
@@ -2463,6 +3387,237 @@ Actividades para niños (Dimensión entretención),Dic,Total,Total,Mall Vivo,13.
 Actividades para niños (Dimensión entretención),Dic,Total,Total,Mall Open,12.5,374,Entretención,Mensual
 Actividades para niños (Dimensión entretención),Dic,Total,Total,MUT,8.3,374,Entretención,Mensual
 Actividades para niños (Dimensión entretención),Dic,Total,Total,Mall Paseo,13.9,374,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Cenco Malls,24.6,151,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mallplaza,32.5,151,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Arauco,24.6,151,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Vivo,14.0,151,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Open,10.0,151,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,MUT,11.8,151,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Paseo,11.1,151,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,38.0,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,56.7,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,26.1,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,22.4,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,13.7,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,MUT,14.1,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,14.8,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,29.6,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,38.0,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,36.3,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,13.0,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,6.9,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,5.6,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,7.7,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM,ZONA2,Cenco Malls,31.4,451,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM,ZONA2,Mallplaza,43.5,451,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM,ZONA2,Mall Arauco,29.3,451,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM,ZONA2,Mall Vivo,16.8,451,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM,ZONA2,Mall Open,10.3,451,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM,ZONA2,MUT,10.5,451,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,RM,ZONA2,Mall Paseo,11.3,451,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Regiones,ZONA2,Cenco Malls,38.0,302,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Regiones,ZONA2,Mallplaza,35.2,302,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Regiones,ZONA2,Mall Arauco,23.6,302,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Regiones,ZONA2,Mall Vivo,19.4,302,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Regiones,ZONA2,Mall Open,12.4,302,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Regiones,ZONA2,MUT,3.8,302,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Regiones,ZONA2,Mall Paseo,16.1,302,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,35.1,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,28.8,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,52.4,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,11.1,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,7.2,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,MUT,7.0,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,24.8,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,28.6,61,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mallplaza,62.7,61,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,23.6,61,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,16.0,61,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Open,7.6,61,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,MUT,6.0,61,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,21.7,61,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Cenco Malls,28.5,61,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mallplaza,40.0,61,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Arauco,11.3,61,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Vivo,18.0,61,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Open,36.7,61,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,MUT,4.2,61,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Paseo,13.0,61,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Cenco Malls,45.5,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mallplaza,13.1,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Arauco,8.5,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Vivo,46.3,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Open,4.0,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,MUT,1.6,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Paseo,8.8,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Cenco Malls,54.4,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mallplaza,27.3,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Arauco,23.4,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Vivo,5.7,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Open,4.6,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,MUT,0.0,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Paseo,11.6,60,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Total,Total,Cenco Malls,33.8,753,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Total,Total,Mallplaza,40.4,753,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Total,Total,Mall Arauco,27.2,753,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Total,Total,Mall Vivo,17.8,753,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Total,Total,Mall Open,11.1,753,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Total,Total,MUT,8.0,753,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Feb,Total,Total,Mall Paseo,13.1,753,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Cenco Malls,21.9,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mallplaza,41.0,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Arauco,21.3,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Vivo,14.7,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Open,6.4,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,MUT,11.6,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Paseo,12.3,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Cenco Malls,25.7,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mallplaza,61.8,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Arauco,16.9,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Vivo,13.0,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Open,6.2,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,MUT,9.4,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Paseo,21.3,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,27.3,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,46.4,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,44.3,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,16.3,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Open,8.3,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,MUT,10.8,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,10.2,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM,ZONA2,Cenco Malls,25.2,225,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM,ZONA2,Mallplaza,50.5,225,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM,ZONA2,Mall Arauco,27.5,225,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM,ZONA2,Mall Vivo,14.6,225,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM,ZONA2,Mall Open,7.0,225,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM,ZONA2,MUT,10.6,225,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,RM,ZONA2,Mall Paseo,14.9,225,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Regiones,ZONA2,Cenco Malls,32.8,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Regiones,ZONA2,Mallplaza,46.6,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Regiones,ZONA2,Mall Arauco,31.8,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Regiones,ZONA2,Mall Vivo,23.1,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Regiones,ZONA2,Mall Open,15.1,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Regiones,ZONA2,MUT,11.5,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Regiones,ZONA2,Mall Paseo,20.3,150,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,25.6,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mallplaza,38.0,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,43.0,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,12.2,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Open,14.9,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,MUT,2.5,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,31.7,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Cenco Malls,28.6,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mallplaza,69.0,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Arauco,27.2,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Vivo,20.0,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Open,4.9,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,MUT,10.9,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Paseo,25.0,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Cenco Malls,29.7,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mallplaza,27.6,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Arauco,13.4,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Vivo,28.7,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Open,32.7,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,MUT,10.4,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Paseo,0.0,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Cenco Malls,40.0,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mallplaza,43.3,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Arauco,42.0,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Vivo,41.5,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Open,13.8,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,MUT,26.7,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Paseo,13.8,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Cenco Malls,43.1,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mallplaza,51.3,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Arauco,32.6,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Vivo,16.0,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Open,11.8,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,MUT,8.6,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Paseo,28.2,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Total,Total,Cenco Malls,28.0,375,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Total,Total,Mallplaza,49.0,375,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Total,Total,Mall Arauco,29.1,375,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Total,Total,Mall Vivo,17.8,375,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Total,Total,Mall Open,10.0,375,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Total,Total,MUT,10.9,375,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Mar,Total,Total,Mall Paseo,16.9,375,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Cenco Malls,34.1,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mallplaza,38.3,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Arauco,28.0,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Vivo,6.6,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Open,4.5,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,MUT,7.3,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Paseo,6.4,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,28.7,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,61.9,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,11.3,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,17.3,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,5.0,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,MUT,2.9,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,19.2,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,21.6,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,38.4,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,38.2,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,15.4,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,5.3,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,5.3,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,9.1,75,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM,ZONA2,Cenco Malls,27.8,225,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM,ZONA2,Mallplaza,46.2,225,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM,ZONA2,Mall Arauco,26.1,225,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM,ZONA2,Mall Vivo,13.4,225,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM,ZONA2,Mall Open,5.0,225,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM,ZONA2,MUT,5.1,225,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,RM,ZONA2,Mall Paseo,11.6,225,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Regiones,ZONA2,Cenco Malls,32.2,151,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Regiones,ZONA2,Mallplaza,46.6,151,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Regiones,ZONA2,Mall Arauco,26.8,151,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Regiones,ZONA2,Mall Vivo,24.4,151,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Regiones,ZONA2,Mall Open,16.5,151,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Regiones,ZONA2,MUT,5.8,151,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Regiones,ZONA2,Mall Paseo,23.3,151,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,34.9,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,43.5,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,55.7,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,22.7,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,26.8,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,MUT,16.8,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,42.7,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,10.3,31,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mallplaza,72.0,31,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,26.9,31,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,13.7,31,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Open,8.9,31,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,MUT,0.0,31,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,27.7,31,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Cenco Malls,27.5,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mallplaza,36.6,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Arauco,5.9,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Vivo,24.9,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Open,22.3,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,MUT,7.7,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Paseo,16.8,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Cenco Malls,48.7,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mallplaza,36.4,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Arauco,25.2,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Vivo,43.3,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Open,12.4,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,MUT,3.8,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Paseo,12.8,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Cenco Malls,45.1,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mallplaza,41.8,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Arauco,24.4,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Vivo,21.5,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Open,12.1,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,MUT,1.2,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Paseo,16.4,30,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Total,Total,Cenco Malls,29.4,376,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Total,Total,Mallplaza,46.3,376,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Total,Total,Mall Arauco,26.4,376,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Total,Total,Mall Vivo,17.5,376,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Total,Total,Mall Open,9.3,376,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Total,Total,MUT,5.4,376,Entretención,Mensual
+Zona de juegos para niños (Dimensión entretención),Abr,Total,Total,Mall Paseo,16.0,376,Entretención,Mensual
 Zona de juegos para niños (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Cenco Malls,28.6,77,Entretención,Mensual
 Zona de juegos para niños (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Mallplaza,41.0,77,Entretención,Mensual
 Zona de juegos para niños (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Mall Arauco,22.0,77,Entretención,Mensual
@@ -3079,6 +4234,237 @@ Zona de juegos para niños (Dimensión entretención),Dic,Total,Total,Mall Vivo,
 Zona de juegos para niños (Dimensión entretención),Dic,Total,Total,Mall Open,12.0,374,Entretención,Mensual
 Zona de juegos para niños (Dimensión entretención),Dic,Total,Total,MUT,6.8,374,Entretención,Mensual
 Zona de juegos para niños (Dimensión entretención),Dic,Total,Total,Mall Paseo,15.6,374,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Cenco Malls,25.1,151,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mallplaza,24.9,151,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Arauco,30.3,151,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Vivo,13.0,151,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Open,12.8,151,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,MUT,41.0,151,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Paseo,11.3,151,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,40.1,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,56.7,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,28.0,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,24.9,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,17.3,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,MUT,25.7,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,23.4,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,34.5,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,42.2,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,39.5,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,13.1,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,12.0,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,17.9,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,17.6,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM,ZONA2,Cenco Malls,34.0,451,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM,ZONA2,Mallplaza,43.0,451,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM,ZONA2,Mall Arauco,32.7,451,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM,ZONA2,Mall Vivo,17.5,451,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM,ZONA2,Mall Open,14.2,451,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM,ZONA2,MUT,27.1,451,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,RM,ZONA2,Mall Paseo,18.1,451,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Regiones,ZONA2,Cenco Malls,36.1,302,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Regiones,ZONA2,Mallplaza,33.1,302,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Regiones,ZONA2,Mall Arauco,26.7,302,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Regiones,ZONA2,Mall Vivo,17.5,302,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Regiones,ZONA2,Mall Open,16.0,302,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Regiones,ZONA2,MUT,5.9,302,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Regiones,ZONA2,Mall Paseo,19.3,302,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,25.6,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,16.5,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,53.8,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,11.4,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,10.6,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,MUT,6.2,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,27.9,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,21.4,61,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mallplaza,71.7,61,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,19.5,61,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,12.9,61,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Open,10.8,61,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,MUT,6.8,61,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,22.0,61,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Cenco Malls,36.6,61,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mallplaza,25.1,61,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Arauco,23.3,61,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Vivo,17.9,61,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Open,38.6,61,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,MUT,12.4,61,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Paseo,14.7,61,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Cenco Malls,52.1,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mallplaza,17.0,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Arauco,15.2,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Vivo,37.6,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Open,7.3,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,MUT,3.3,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Paseo,11.8,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Cenco Malls,46.9,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mallplaza,31.0,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Arauco,23.0,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Vivo,7.7,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Open,11.1,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,MUT,0.0,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Paseo,20.5,60,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Total,Total,Cenco Malls,34.8,753,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Total,Total,Mallplaza,39.3,753,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Total,Total,Mall Arauco,30.5,753,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Total,Total,Mall Vivo,17.5,753,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Total,Total,Mall Open,14.9,753,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Total,Total,MUT,19.2,753,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Feb,Total,Total,Mall Paseo,18.5,753,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Cenco Malls,31.2,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mallplaza,28.4,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Arauco,22.2,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Vivo,9.1,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Open,5.3,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,MUT,31.7,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Paseo,11.1,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Cenco Malls,25.9,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mallplaza,63.0,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Arauco,15.2,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Vivo,17.4,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Open,8.4,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,MUT,15.8,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Paseo,12.0,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,24.3,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,48.3,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,39.9,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,16.2,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Open,11.5,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,MUT,23.4,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,7.7,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM,ZONA2,Cenco Malls,26.9,225,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM,ZONA2,Mallplaza,47.8,225,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM,ZONA2,Mall Arauco,25.7,225,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM,ZONA2,Mall Vivo,14.6,225,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM,ZONA2,Mall Open,8.6,225,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM,ZONA2,MUT,23.0,225,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,RM,ZONA2,Mall Paseo,10.3,225,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Regiones,ZONA2,Cenco Malls,44.9,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Regiones,ZONA2,Mallplaza,41.5,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Regiones,ZONA2,Mall Arauco,30.1,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Regiones,ZONA2,Mall Vivo,13.5,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Regiones,ZONA2,Mall Open,19.6,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Regiones,ZONA2,MUT,10.1,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Regiones,ZONA2,Mall Paseo,29.2,150,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,23.4,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mallplaza,42.2,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,53.5,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,7.3,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Open,18.4,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,MUT,10.6,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,36.7,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Cenco Malls,41.8,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mallplaza,78.2,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Arauco,21.4,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Vivo,10.3,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Open,18.1,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,MUT,6.2,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Paseo,35.5,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Cenco Malls,47.6,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mallplaza,22.5,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Arauco,11.3,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Vivo,8.2,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Open,18.0,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,MUT,12.7,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Paseo,9.2,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Cenco Malls,52.8,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mallplaza,26.4,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Arauco,30.7,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Vivo,34.6,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Open,28.4,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,MUT,17.4,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Paseo,29.9,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Cenco Malls,64.6,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mallplaza,27.8,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Arauco,31.7,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Vivo,9.3,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Open,15.5,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,MUT,4.1,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Paseo,31.6,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Total,Total,Cenco Malls,33.6,375,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Total,Total,Mallplaza,45.4,375,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Total,Total,Mall Arauco,27.3,375,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Total,Total,Mall Vivo,14.2,375,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Total,Total,Mall Open,12.6,375,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Total,Total,MUT,18.2,375,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Mar,Total,Total,Mall Paseo,17.3,375,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Cenco Malls,35.0,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mallplaza,38.0,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Arauco,36.3,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Vivo,14.3,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Open,7.9,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,MUT,29.6,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Paseo,15.4,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,24.4,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,48.0,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,12.4,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,9.6,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,10.7,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,MUT,21.7,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,9.8,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,18.8,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,35.0,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,29.2,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,8.4,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,6.7,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,24.6,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,12.3,75,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM,ZONA2,Cenco Malls,25.6,225,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM,ZONA2,Mallplaza,40.3,225,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM,ZONA2,Mall Arauco,25.8,225,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM,ZONA2,Mall Vivo,10.6,225,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM,ZONA2,Mall Open,8.4,225,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM,ZONA2,MUT,25.2,225,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,RM,ZONA2,Mall Paseo,12.4,225,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Regiones,ZONA2,Cenco Malls,38.6,151,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Regiones,ZONA2,Mallplaza,39.4,151,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Regiones,ZONA2,Mall Arauco,21.2,151,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Regiones,ZONA2,Mall Vivo,18.6,151,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Regiones,ZONA2,Mall Open,15.5,151,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Regiones,ZONA2,MUT,8.6,151,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Regiones,ZONA2,Mall Paseo,21.7,151,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,10.6,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,21.5,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,48.0,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,5.2,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,9.3,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,MUT,14.4,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,15.6,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,23.3,31,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mallplaza,80.5,31,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,5.7,31,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,15.0,31,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Open,10.3,31,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,MUT,2.9,31,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,27.0,31,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Cenco Malls,34.2,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mallplaza,37.9,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Arauco,18.1,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Vivo,27.6,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Open,38.9,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,MUT,14.8,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Paseo,22.3,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Cenco Malls,69.8,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mallplaza,23.7,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Arauco,11.9,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Vivo,34.2,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Open,0.0,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,MUT,4.4,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Paseo,7.0,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Cenco Malls,60.5,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mallplaza,26.8,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Arauco,23.8,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Vivo,11.9,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Open,13.2,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,MUT,5.6,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Paseo,33.1,30,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Total,Total,Cenco Malls,30.4,376,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Total,Total,Mallplaza,40.0,376,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Total,Total,Mall Arauco,24.1,376,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Total,Total,Mall Vivo,13.6,376,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Total,Total,Mall Open,11.1,376,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Total,Total,MUT,19.0,376,Entretención,Mensual
+Paseos de fin de semana (Dimensión entretención),Abr,Total,Total,Mall Paseo,15.9,376,Entretención,Mensual
 Paseos de fin de semana (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Cenco Malls,35.2,77,Entretención,Mensual
 Paseos de fin de semana (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Mallplaza,33.5,77,Entretención,Mensual
 Paseos de fin de semana (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Mall Arauco,28.5,77,Entretención,Mensual
@@ -3695,6 +5081,237 @@ Paseos de fin de semana (Dimensión entretención),Dic,Total,Total,Mall Vivo,17.
 Paseos de fin de semana (Dimensión entretención),Dic,Total,Total,Mall Open,12.7,374,Entretención,Mensual
 Paseos de fin de semana (Dimensión entretención),Dic,Total,Total,MUT,17.0,374,Entretención,Mensual
 Paseos de fin de semana (Dimensión entretención),Dic,Total,Total,Mall Paseo,15.6,374,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Cenco Malls,14.9,151,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mallplaza,25.1,151,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Arauco,17.5,151,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Vivo,8.4,151,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Open,8.2,151,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,MUT,14.1,151,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM ORIENTE,ZONA_RM,Mall Paseo,6.0,151,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Cenco Malls,32.9,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mallplaza,46.2,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Arauco,21.2,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Vivo,17.2,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Open,8.5,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,MUT,20.5,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM SUR ORIENTE,ZONA_RM,Mall Paseo,14.6,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,21.2,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,37.0,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,31.1,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,9.2,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Open,9.8,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,MUT,11.1,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,9.2,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM,ZONA2,Cenco Malls,23.9,451,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM,ZONA2,Mallplaza,37.3,451,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM,ZONA2,Mall Arauco,23.7,451,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM,ZONA2,Mall Vivo,12.0,451,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM,ZONA2,Mall Open,8.9,451,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM,ZONA2,MUT,15.5,451,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,RM,ZONA2,Mall Paseo,10.4,451,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Regiones,ZONA2,Cenco Malls,26.3,302,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Regiones,ZONA2,Mallplaza,29.6,302,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Regiones,ZONA2,Mall Arauco,20.7,302,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Regiones,ZONA2,Mall Vivo,12.9,302,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Regiones,ZONA2,Mall Open,9.0,302,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Regiones,ZONA2,MUT,4.5,302,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Regiones,ZONA2,Mall Paseo,14.5,302,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,23.8,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mallplaza,24.6,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,35.9,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,9.4,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Open,6.8,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,MUT,7.1,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,26.6,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Cenco Malls,14.6,61,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mallplaza,53.8,61,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Arauco,22.1,61,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Vivo,20.1,61,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Open,10.6,61,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,MUT,7.3,61,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Antofagasta,ZONA_REGIONES,Mall Paseo,18.9,61,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Cenco Malls,15.7,61,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mallplaza,17.6,61,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Arauco,12.5,61,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Vivo,7.2,61,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Open,16.5,61,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,MUT,3.9,61,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Rancagua,ZONA_REGIONES,Mall Paseo,16.7,61,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Cenco Malls,46.2,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mallplaza,16.0,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Arauco,10.2,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Vivo,21.4,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Open,4.0,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,MUT,2.7,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Temuco,ZONA_REGIONES,Mall Paseo,5.9,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Cenco Malls,33.8,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mallplaza,34.0,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Arauco,23.7,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Vivo,6.0,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Open,6.1,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,MUT,0.9,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Osorno,ZONA_REGIONES,Mall Paseo,3.5,60,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Total,Total,Cenco Malls,24.8,753,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Total,Total,Mallplaza,34.4,753,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Total,Total,Mall Arauco,22.6,753,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Total,Total,Mall Vivo,12.3,753,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Total,Total,Mall Open,8.9,753,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Total,Total,MUT,11.4,753,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Feb,Total,Total,Mall Paseo,11.9,753,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Cenco Malls,18.3,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mallplaza,23.0,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Arauco,27.6,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Vivo,8.3,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Open,3.6,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,MUT,17.1,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM ORIENTE,ZONA_RM,Mall Paseo,3.2,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Cenco Malls,25.0,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mallplaza,50.2,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Arauco,7.9,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Vivo,7.7,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Open,7.8,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,MUT,11.9,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM SUR ORIENTE,ZONA_RM,Mall Paseo,8.2,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,18.9,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,36.4,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,37.6,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,10.6,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Open,3.7,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,MUT,9.8,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,7.3,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM,ZONA2,Cenco Malls,21.0,225,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM,ZONA2,Mallplaza,37.5,225,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM,ZONA2,Mall Arauco,23.8,225,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM,ZONA2,Mall Vivo,8.9,225,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM,ZONA2,Mall Open,5.2,225,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM,ZONA2,MUT,12.7,225,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,RM,ZONA2,Mall Paseo,6.4,225,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Regiones,ZONA2,Cenco Malls,30.7,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Regiones,ZONA2,Mallplaza,36.3,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Regiones,ZONA2,Mall Arauco,24.7,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Regiones,ZONA2,Mall Vivo,10.8,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Regiones,ZONA2,Mall Open,13.9,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Regiones,ZONA2,MUT,7.8,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Regiones,ZONA2,Mall Paseo,18.2,150,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,12.8,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mallplaza,30.2,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,40.6,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,5.6,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Open,12.4,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,MUT,1.1,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,17.7,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Cenco Malls,34.6,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mallplaza,58.8,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Arauco,36.0,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Vivo,7.8,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Open,4.9,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,MUT,8.6,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Antofagasta,ZONA_REGIONES,Mall Paseo,20.8,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Cenco Malls,24.8,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mallplaza,12.0,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Arauco,4.5,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Vivo,5.6,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Open,16.2,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,MUT,5.2,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Rancagua,ZONA_REGIONES,Mall Paseo,6.9,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Cenco Malls,44.0,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mallplaza,34.9,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Arauco,20.2,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Vivo,27.6,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Open,31.7,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,MUT,17.6,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Temuco,ZONA_REGIONES,Mall Paseo,23.3,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Cenco Malls,40.2,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mallplaza,41.1,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Arauco,16.2,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Vivo,9.2,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Open,6.5,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,MUT,7.9,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Osorno,ZONA_REGIONES,Mall Paseo,22.0,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Total,Total,Cenco Malls,24.6,375,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Total,Total,Mallplaza,37.0,375,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Total,Total,Mall Arauco,24.2,375,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Total,Total,Mall Vivo,9.6,375,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Total,Total,Mall Open,8.4,375,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Total,Total,MUT,10.9,375,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Mar,Total,Total,Mall Paseo,10.8,375,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Cenco Malls,28.6,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mallplaza,32.8,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Arauco,23.9,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Vivo,3.4,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Open,6.7,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,MUT,21.0,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM ORIENTE,ZONA_RM,Mall Paseo,6.7,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Cenco Malls,16.6,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mallplaza,36.9,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Arauco,12.6,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Vivo,6.0,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Open,3.0,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,MUT,12.4,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM SUR ORIENTE,ZONA_RM,Mall Paseo,4.4,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Cenco Malls,14.7,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mallplaza,32.5,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Arauco,26.0,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Vivo,7.3,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Open,4.4,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,MUT,16.4,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM CENTRO PONIENTE,ZONA_RM,Mall Paseo,0.0,75,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM,ZONA2,Cenco Malls,19.6,225,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM,ZONA2,Mallplaza,34.1,225,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM,ZONA2,Mall Arauco,20.9,225,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM,ZONA2,Mall Vivo,5.7,225,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM,ZONA2,Mall Open,4.6,225,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM,ZONA2,MUT,16.5,225,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,RM,ZONA2,Mall Paseo,3.5,225,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Regiones,ZONA2,Cenco Malls,23.0,151,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Regiones,ZONA2,Mallplaza,29.5,151,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Regiones,ZONA2,Mall Arauco,17.7,151,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Regiones,ZONA2,Mall Vivo,18.3,151,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Regiones,ZONA2,Mall Open,13.5,151,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Regiones,ZONA2,MUT,7.2,151,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Regiones,ZONA2,Mall Paseo,17.6,151,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Cenco Malls,4.1,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mallplaza,16.1,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Arauco,30.1,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Vivo,2.7,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Open,1.5,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,MUT,6.5,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Gran Valparaíso,ZONA_REGIONES,Mall Paseo,7.2,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Cenco Malls,17.9,31,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mallplaza,66.0,31,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Arauco,13.3,31,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Vivo,8.9,31,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Open,8.9,31,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,MUT,0.0,31,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Antofagasta,ZONA_REGIONES,Mall Paseo,26.5,31,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Cenco Malls,12.6,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mallplaza,12.9,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Arauco,12.2,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Vivo,31.8,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Open,23.8,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,MUT,19.8,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Rancagua,ZONA_REGIONES,Mall Paseo,18.8,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Cenco Malls,46.7,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mallplaza,17.3,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Arauco,14.7,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Vivo,22.5,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Open,12.2,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,MUT,7.6,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Temuco,ZONA_REGIONES,Mall Paseo,6.3,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Cenco Malls,38.3,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mallplaza,31.7,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Arauco,19.5,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Vivo,24.1,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Open,19.2,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,MUT,1.2,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Osorno,ZONA_REGIONES,Mall Paseo,25.7,30,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Total,Total,Cenco Malls,20.9,376,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Total,Total,Mallplaza,32.4,376,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Total,Total,Mall Arauco,19.7,376,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Total,Total,Mall Vivo,10.3,376,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Total,Total,Mall Open,7.9,376,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Total,Total,MUT,13.0,376,Entretención,Mensual
+Tiene actividades memorables (Dimensión entretención),Abr,Total,Total,Mall Paseo,8.8,376,Entretención,Mensual
 Tiene actividades memorables (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Cenco Malls,19.7,77,Entretención,Mensual
 Tiene actividades memorables (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Mallplaza,23.3,77,Entretención,Mensual
 Tiene actividades memorables (Dimensión entretención),May,RM ORIENTE,ZONA_RM,Mall Arauco,20.4,77,Entretención,Mensual
